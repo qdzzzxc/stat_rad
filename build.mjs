@@ -217,7 +217,29 @@ function buildSeries(seriesDir) {
     `${intro}${tocHtml}${sections.join('')}<a class="totop" href="#toc" aria-label="К оглавлению">☰</a>\n`);
 }
 
+// Порядок ответов совпадает с порядком ссылок в экзаменационном оглавлении.
+function buildExam(dir) {
+  const index = fs.readFileSync(path.join(dir, '_index.md'), 'utf8');
+  const files = [...index.matchAll(/^- \[[ x]\] (\d+)\. \[.*?\]\(([^)]+\.md)\)$/gm)]
+    .map(([, number, href]) => ({ file: path.resolve(dir, href), id: `question-${number}` }));
+  const anchors = new Map(files.map(({ file, id }) => [file, id]));
+  const sections = files.map(({ file, id }) => {
+    const marked = makeMarked(path.dirname(file));
+    marked.use({ walkTokens(token) {
+      if (token.type === 'link') {
+        const anchor = anchors.get(path.resolve(path.dirname(file), token.href));
+        if (anchor) token.href = `#${anchor}`;
+      }
+    } });
+    return `<section class="lecture" id="${id}">${marked.parse(fs.readFileSync(file, 'utf8'))}</section>`;
+  });
+  const toc = files.map(({ file, id }) => ({ id, html: makeMarked(dir).parseInline(
+    fs.readFileSync(file, 'utf8').match(/^# (.+)$/m)[1]), children: [] }));
+  write('exam', 'Ответы к экзамену', renderToc(toc) + sections.join('\n'));
+}
+
 function build(target) {
+  if (path.normalize(target) === 'exam') return buildExam('exam');
   if (path.normalize(target).startsWith(`quizzes${path.sep}`)) {
     const outDir = path.join('html', 'quizzes');
     if (/^# /m.test(fs.readFileSync(target, 'utf8'))) buildReading(target, outDir, 'study');
@@ -231,6 +253,7 @@ function build(target) {
 
 const targets = process.argv.slice(2);
 const all = () => [
+  'exam',
   ...fs.readdirSync('lectures').sort().map(d => path.join('lectures', d))
     .filter(d => fs.existsSync(path.join(d, 'index.md')) || fs.existsSync(path.join(d, `${path.basename(d)}.md`))),
   ...(fs.existsSync('quizzes') ? fs.readdirSync('quizzes').sort().filter(f => f.endsWith('.md')).map(f => path.join('quizzes', f)) : []),
