@@ -247,14 +247,17 @@ function build(target) {
   }
   else if (path.normalize(target).startsWith(`readings${path.sep}`)) buildReading(target);
   else if (fs.existsSync(path.join(target, 'index.md'))) buildSeries(target);
-  else if (target.endsWith('.md')) buildLecture(target);
-  else buildLecture(path.join(target, `${path.basename(target)}.md`));
+  else {
+    const file = target.endsWith('.md') ? target : path.join(target, `${path.basename(target)}.md`);
+    const outDir = path.normalize(target).startsWith(`seminars${path.sep}`) ? 'html/seminars' : 'html';
+    buildLecture(file, outDir);
+  }
 }
 
 const targets = process.argv.slice(2);
 const all = () => [
   'exam',
-  ...fs.readdirSync('lectures').sort().map(d => path.join('lectures', d))
+  ...['lectures', 'seminars'].flatMap(dir => fs.readdirSync(dir).sort().map(d => path.join(dir, d)))
     .filter(d => fs.existsSync(path.join(d, 'index.md')) || fs.existsSync(path.join(d, `${path.basename(d)}.md`))),
   ...(fs.existsSync('quizzes') ? fs.readdirSync('quizzes').sort().filter(f => f.endsWith('.md')).map(f => path.join('quizzes', f)) : []),
   ...(fs.existsSync('readings') ? fs.readdirSync('readings').sort().filter(f => f.endsWith('.md')).map(f => path.join('readings', f)) : []),
