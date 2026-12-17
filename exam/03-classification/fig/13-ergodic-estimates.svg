@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q13-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Correlation decay condition -->
+  <rect x="8" y="8" width="336" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Условие эргодичности: затухание R_x(τ) при τ → ∞</text>
+
+  <!-- Axes -->
+  <line x1="38" y1="152" x2="328" y2="152" stroke="#475569" stroke-width="1.2" marker-end="url(#q13-arr)"/>
+  <line x1="38" y1="152" x2="38" y2="40" stroke="#475569" stroke-width="1.2" marker-end="url(#q13-arr)"/>
+  <text x="321" y="165" font-size="9" fill="#475569">τ</text>
+  <text x="16" y="47" font-size="9" fill="#475569">R_x(τ)</text>
+  <text x="28" y="165" font-size="8.5" fill="#475569">0</text>
+  <text x="275" y="165" font-size="8.5" fill="#2563eb">T</text>
+
+  <!-- Weight function (1 - tau/T) -->
+  <line x1="38" y1="56" x2="280" y2="152" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <text x="202" y="114" font-size="8" fill="#1d4ed8">вес (1 − τ/T)</text>
+
+  <!-- Non-decaying R_x (non-ergodic) -->
+  <line x1="38" y1="78" x2="318" y2="78" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="152" y="72" font-size="8.5" font-weight="700" fill="#b91c1c">R_x(τ) = const &gt; 0 (неэргодичный)</text>
+
+  <!-- Decaying R_x (ergodic) -->
+  <path d="M38,56 C58,58 76,120 102,138 C126,154 152,146 184,151 C216,152 260,152 318,152" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="72" y="102" font-size="8.5" font-weight="700" fill="#047857">R_x(τ) → 0</text>
+  <text x="72" y="113" font-size="8" fill="#047857">(эргодичный)</text>
+
+  <!-- Formula pill -->
+  <rect x="44" y="167" width="286" height="15" rx="3" fill="#ecfdf5"/>
+  <text x="187" y="178" font-size="8" font-weight="700" fill="#047857" text-anchor="middle">D{m̂_x} = (2/T) ∫₀ᵀ (1 − τ/T) R_x(τ) dτ → 0</text>
+
+  <!-- Right panel: Convergence of estimates -->
+  <rect x="356" y="8" width="336" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="368" y="25" font-size="10" font-weight="700" fill="#0f172a">Сходимость временной оценки m̂_x(T) при T → ∞</text>
+
+  <!-- Axes -->
+  <line x1="390" y1="152" x2="678" y2="152" stroke="#475569" stroke-width="1.2" marker-end="url(#q13-arr)"/>
+  <line x1="390" y1="152" x2="390" y2="40" stroke="#475569" stroke-width="1.2" marker-end="url(#q13-arr)"/>
+  <text x="670" y="165" font-size="9" fill="#475569">T</text>
+  <text x="366" y="48" font-size="9" fill="#475569">m̂_x</text>
+
+  <!-- Confidence funnel -->
+  <path d="M402,48 Q470,74 666,90 L666,102 Q470,118 402,144 Z" fill="#eff6ff" stroke="none"/>
+  <path d="M402,48 Q470,74 666,90" fill="none" stroke="#93c5fd" stroke-width="1" stroke-dasharray="3,2"/>
+  <path d="M402,144 Q470,118 666,102" fill="none" stroke="#93c5fd" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- True mean line -->
+  <line x1="390" y1="96" x2="670" y2="96" stroke="#059669" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="365" y="99" font-size="9" font-weight="700" fill="#047857">m_x</text>
+
+  <!-- Realization 1 estimate -->
+  <path d="M402,60 C422,82 440,68 462,88 C484,104 510,86 538,94 C570,101 612,93 666,96" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <!-- Realization 2 estimate -->
+  <path d="M402,134 C424,110 444,122 468,104 C492,90 518,108 548,99 C580,92 618,99 666,96" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+
+  <!-- Legend -->
+  <text x="488" y="54" font-size="8.5" font-weight="700" fill="#1d4ed8">реализация x⁽¹⁾(t)</text>
+  <text x="488" y="138" font-size="8.5" font-weight="700" fill="#6d28d9">реализация x⁽²⁾(t)</text>
+  <text x="580" y="82" font-size="8" font-weight="700" fill="#047857">m̂_x(T) → m_x</text>
+
+  <rect x="394" y="167" width="286" height="15" rx="3" fill="#eff6ff"/>
+  <text x="537" y="178" font-size="8" font-weight="700" fill="#1d4ed8" text-anchor="middle">Сходимость в с.к.с.: M{(m̂_x(T) − m_x)²} → 0</text>
+</svg>

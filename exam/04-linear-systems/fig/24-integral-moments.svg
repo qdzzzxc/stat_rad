@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q24-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Double integral domain [0, t1] x [0, t2] and correlation strip -->
+  <rect x="6" y="6" width="332" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="24" font-size="10" font-weight="700" fill="#0f172a">1. Область интегрирования R_η(t₁, t₂)</text>
+
+  <!-- Axes u, v -->
+  <line x1="46" y1="158" x2="210" y2="158" stroke="#475569" stroke-width="1.2" marker-end="url(#q24-arr)"/>
+  <line x1="46" y1="158" x2="46" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q24-arr)"/>
+  <text x="206" y="170" font-size="9.5" fill="#475569">u</text>
+  <text x="34" y="45" font-size="9.5" fill="#475569">v</text>
+  <text x="36" y="168" font-size="8.8" fill="#475569">0</text>
+
+  <!-- Integration rectangle [0, t1] x [0, t2] -->
+  <rect x="46" y="58" width="132" height="100" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- Correlation strip |v - u| <= tau_k inside rectangle -->
+  <polygon points="46,138 46,158 66,158 166,58 126,58" fill="#fde68a" fill-opacity="0.7" stroke="#d97706" stroke-width="1" stroke-dasharray="3,2"/>
+  <!-- Diagonal v = u -->
+  <line x1="46" y1="158" x2="146" y2="58" stroke="#b45309" stroke-width="1.4"/>
+  <text x="172" y="170" font-size="9" font-weight="700" fill="#1d4ed8">t₁</text>
+  <text x="31" y="62" font-size="9" font-weight="700" fill="#1d4ed8">t₂</text>
+  <text x="86" y="102" font-size="8.2" font-weight="700" fill="#92400e">|v−u| ≤ τ_к</text>
+
+  <!-- Formula box on right side of left panel -->
+  <rect x="204" y="42" width="124" height="104" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="212" y="59" font-size="8.5" font-weight="700" fill="#0f172a">Моменты выхода:</text>
+  <text x="212" y="77" font-size="8.3" fill="#1d4ed8">m_η(t) = ∫ m_ξ du</text>
+  <text x="212" y="96" font-size="8.3" fill="#1d4ed8">R_η = ∬ R_ξ dv du</text>
+  <text x="212" y="115" font-size="8.3" fill="#047857">D_η(T) = R_η(T, T)</text>
+  <text x="212" y="135" font-size="8" fill="#64748b">Вклад даёт полоса</text>
+  <text x="212" y="145" font-size="8" fill="#64748b">шириной ~ 2τ_к</text>
+
+  <!-- Right panel: Variance growth D_eta(T) vs T -->
+  <rect x="348" y="6" width="346" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="360" y="24" font-size="10" font-weight="700" fill="#0f172a">2. Рост дисперсии D_η(T) и роль τ_к</text>
+
+  <!-- Axes -->
+  <line x1="376" y1="158" x2="678" y2="158" stroke="#475569" stroke-width="1.2" marker-end="url(#q24-arr)"/>
+  <line x1="386" y1="168" x2="386" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q24-arr)"/>
+  <text x="670" y="171" font-size="9.5" fill="#475569">T</text>
+  <text x="392" y="47" font-size="9.5" fill="#475569">D_η(T)</text>
+
+  <!-- Mark tau_k -->
+  <line x1="454" y1="158" x2="454" y2="52" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="446" y="171" font-size="9" font-weight="700" fill="#475569">τ_к</text>
+
+  <!-- D_eta(T) curve: quadratic near 0, then linear for T >> tau_k -->
+  <path d="M 386 158 Q 424 154, 454 132 L 660 48" fill="none" stroke="#059669" stroke-width="2.4"/>
+  <!-- Quadratic asymptote dashed -->
+  <path d="M 386 158 Q 428 152, 464 100" fill="none" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+  <!-- Annotations -->
+  <rect x="394" y="54" width="102" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="401" y="67" font-size="8.3" font-weight="700" fill="#1d4ed8">T ≪ τ_к (когерент.)</text>
+  <text x="401" y="80" font-size="8.2" fill="#1e40af">D_η(T) ≈ D_ξ · T²</text>
+
+  <rect x="524" y="106" width="154" height="42" rx="5" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="532" y="120" font-size="8.4" font-weight="700" fill="#047857">T ≫ τ_к (накопление)</text>
+  <text x="532" y="133" font-size="8.3" fill="#065f46">D_η(T) ≈ 2D_ξ τ_к T = S_ξ(0)T</text>
+  <text x="532" y="144" font-size="7.8" fill="#065f46">выход нестационарен!</text>
+</svg>

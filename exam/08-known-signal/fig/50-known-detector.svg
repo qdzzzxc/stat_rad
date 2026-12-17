@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q50-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="q50-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+    <marker id="q50-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="q50-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Top panel: Correlation receiver -->
+  <rect x="4" y="4" width="692" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="16" y="20" font-size="10" font-weight="700" fill="#1d4ed8">1. Корреляционная структурная схема (синхронизация по входу)</text>
+
+  <!-- Input u(t) -->
+  <text x="34" y="51" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">u(t)</text>
+  <line x1="52" y1="48" x2="108" y2="48" stroke="#475569" stroke-width="1.5" marker-end="url(#q50-arr)"/>
+
+  <!-- Multiplier -->
+  <circle cx="126" cy="48" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="126" y="53" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8">×</text>
+
+  <!-- Reference signal s(t) from below -->
+  <line x1="126" y1="84" x2="126" y2="66" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q50-arr-b)"/>
+  <rect x="66" y="74" width="48" height="18" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="0.9"/>
+  <text x="90" y="86" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d4ed8">s(t)</text>
+  <text x="184" y="88" text-anchor="middle" font-size="8" fill="#475569">опорный сигнал (синхр. по входу)</text>
+
+  <!-- Arrow to Integrator -->
+  <line x1="141" y1="48" x2="196" y2="48" stroke="#475569" stroke-width="1.5" marker-end="url(#q50-arr)"/>
+
+  <!-- Integrator -->
+  <rect x="200" y="29" width="144" height="38" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="272" y="45" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">Интегратор (0…T)</text>
+  <text x="272" y="59" text-anchor="middle" font-size="8.5" fill="#334155">(2 / N₀) ∫₀ᵀ u(t)s(t) dt</text>
+
+  <!-- Arrow to PU -->
+  <line x1="344" y1="48" x2="418" y2="48" stroke="#475569" stroke-width="1.5" marker-end="url(#q50-arr)"/>
+  <text x="381" y="42" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">q</text>
+
+  <!-- Threshold device -->
+  <rect x="422" y="29" width="128" height="38" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="486" y="45" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6d28d9">Пороговое устр.</text>
+  <text x="486" y="59" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">q ≷ z₀</text>
+  <line x1="486" y1="86" x2="486" y2="70" stroke="#7c3aed" stroke-width="1.3" marker-end="url(#q50-arr)"/>
+  <text x="536" y="84" text-anchor="middle" font-size="8.2" font-weight="700" fill="#6d28d9">z₀ = ln l₀ + E/N₀</text>
+
+  <!-- Output decisions -->
+  <line x1="550" y1="40" x2="594" y2="40" stroke="#059669" stroke-width="1.4" marker-end="url(#q50-arr-g)"/>
+  <rect x="598" y="28" width="84" height="22" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="640" y="42" text-anchor="middle" font-size="8.8" font-weight="700" fill="#047857">γ₁ (H₁: q ≥ z₀)</text>
+
+  <line x1="550" y1="58" x2="594" y2="58" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q50-arr-b)"/>
+  <rect x="598" y="52" width="84" height="22" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="640" y="66" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1d4ed8">γ₀ (H₀: q &lt; z₀)</text>
+
+  <!-- Bottom panel: Matched Filter receiver -->
+  <rect x="4" y="104" width="692" height="97" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="16" y="120" font-size="10" font-weight="700" fill="#047857">2. Фильтровая структурная схема на согласованном фильтре (синхронизация по выходу)</text>
+
+  <!-- Input u(t) -->
+  <text x="34" y="156" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">u(t)</text>
+  <line x1="52" y1="153" x2="108" y2="153" stroke="#475569" stroke-width="1.5" marker-end="url(#q50-arr)"/>
+
+  <!-- Matched Filter block -->
+  <rect x="112" y="132" width="166" height="42" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="195" y="149" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">Согласованный фильтр (СФ)</text>
+  <text x="195" y="164" text-anchor="middle" font-size="8.8" fill="#334155">h(t) = C · s(T − t)</text>
+
+  <!-- Arrow to Sampler -->
+  <line x1="278" y1="153" x2="316" y2="153" stroke="#475569" stroke-width="1.5" marker-end="url(#q50-arr)"/>
+
+  <!-- Sampler switch box -->
+  <rect x="320" y="135" width="76" height="36" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text x="358" y="150" text-anchor="middle" font-size="8.8" font-weight="700" fill="#b45309">Отсчёт</text>
+  <text x="358" y="163" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0f172a">t₀ = T</text>
+  <line x1="358" y1="191" x2="358" y2="174" stroke="#d97706" stroke-width="1.3" marker-end="url(#q50-arr-a)"/>
+  <text x="275" y="191" text-anchor="middle" font-size="8" fill="#92400e">синхронизация по выходу (строб T)</text>
+
+  <!-- Arrow to PU -->
+  <line x1="396" y1="153" x2="418" y2="153" stroke="#475569" stroke-width="1.5" marker-end="url(#q50-arr)"/>
+
+  <!-- Threshold device -->
+  <rect x="422" y="134" width="128" height="38" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="486" y="150" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6d28d9">Пороговое устр.</text>
+  <text x="486" y="164" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">q(T) ≷ z₀</text>
+  <line x1="486" y1="191" x2="486" y2="175" stroke="#7c3aed" stroke-width="1.3" marker-end="url(#q50-arr)"/>
+  <text x="536" y="189" text-anchor="middle" font-size="8.2" font-weight="700" fill="#6d28d9">порог z₀</text>
+
+  <!-- Output decisions -->
+  <line x1="550" y1="145" x2="594" y2="145" stroke="#059669" stroke-width="1.4" marker-end="url(#q50-arr-g)"/>
+  <rect x="598" y="133" width="84" height="22" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="640" y="147" text-anchor="middle" font-size="8.8" font-weight="700" fill="#047857">γ₁ (H₁: q ≥ z₀)</text>
+
+  <line x1="550" y1="163" x2="594" y2="163" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q50-arr-b)"/>
+  <rect x="598" y="157" width="84" height="22" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="640" y="171" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1d4ed8">γ₀ (H₀: q &lt; z₀)</text>
+</svg>

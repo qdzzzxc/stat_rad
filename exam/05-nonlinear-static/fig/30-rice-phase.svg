@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q30-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="q30-arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="q30-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Panel 1: Signal + Noise vector diagram -->
+  <rect x="6" y="6" width="210" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="16" y="24" font-size="9.6" font-weight="700" fill="#0f172a">1. Сигнал A₀ + узкопол. шум</text>
+
+  <!-- Axes -->
+  <line x1="24" y1="146" x2="202" y2="146" stroke="#475569" stroke-width="1.1" marker-end="url(#q30-arr)"/>
+  <line x1="48" y1="168" x2="48" y2="40" stroke="#475569" stroke-width="1.1" marker-end="url(#q30-arr)"/>
+  <text x="190" y="159" font-size="8.8" fill="#475569">A_c</text>
+  <text x="53" y="48" font-size="8.8" fill="#475569">A_s</text>
+
+  <!-- Noise cloud centered at tip of A0 = (138, 90) -->
+  <circle cx="138" cy="90" r="36" fill="#eff6ff" fill-opacity="0.6" stroke="#93c5fd" stroke-width="1" stroke-dasharray="3,2"/>
+  <circle cx="138" cy="90" r="19" fill="#dbeafe" fill-opacity="0.6" stroke="#60a5fa" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Signal vector A0 -->
+  <line x1="48" y1="146" x2="136" y2="91" stroke="#dc2626" stroke-width="2.2" marker-end="url(#q30-arr-r)"/>
+  <text x="86" y="131" font-size="9" font-weight="700" fill="#b91c1c">A₀</text>
+  <text x="69" y="143" font-size="8.2" fill="#b91c1c">θ₀</text>
+
+  <!-- Noise vector B -->
+  <line x1="138" y1="90" x2="158" y2="66" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="155" y="84" font-size="8.2" fill="#475569">шум</text>
+
+  <!-- Resultant vector A -->
+  <line x1="48" y1="146" x2="156" y2="68" stroke="#2563eb" stroke-width="2.2" marker-end="url(#q30-arr-b)"/>
+  <text x="90" y="96" font-size="9.5" font-weight="700" fill="#1d4ed8">A</text>
+  <text x="56" y="128" font-size="8.2" font-weight="700" fill="#1d4ed8">φ</text>
+
+  <text x="16" y="180" font-size="8" fill="#334155">m_c = A₀cosθ₀,  m_s = A₀sinθ₀</text>
+
+  <!-- Panel 2: Rice density family W(A) -->
+  <rect x="224" y="6" width="254" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="235" y="24" font-size="9.6" font-weight="700" fill="#0f172a">2. Закон Райса W(A) при разных q = A₀/σ</text>
+
+  <!-- Axes -->
+  <line x1="244" y1="152" x2="466" y2="152" stroke="#475569" stroke-width="1.2" marker-end="url(#q30-arr)"/>
+  <line x1="254" y1="162" x2="254" y2="40" stroke="#475569" stroke-width="1.2" marker-end="url(#q30-arr)"/>
+  <text x="454" y="165" font-size="9" fill="#475569">A/σ</text>
+  <text x="260" y="48" font-size="9" fill="#475569">W(A)</text>
+
+  <!-- q = 0 (Rayleigh, gray dashed) -->
+  <path d="M 254 152 C 266 124, 276 68, 288 68 C 302 68, 318 118, 342 146 C 356 151, 372 152, 390 152"
+        fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="275" y="62" font-size="8" font-weight="700" fill="#475569">q=0 (Рэлей)</text>
+
+  <!-- q = 2 (blue) -->
+  <path d="M 254 152 C 276 150, 304 128, 326 86 C 338 66, 350 74, 366 112 C 380 140, 398 151, 424 152"
+        fill="#eff6ff" fill-opacity="0.55" stroke="#2563eb" stroke-width="2.1"/>
+  <text x="332" y="66" font-size="8.2" font-weight="700" fill="#1d4ed8">q = 2</text>
+
+  <!-- q = 4 (green, Gaussian-like around A0) -->
+  <path d="M 340 152 C 362 151, 382 130, 398 86 C 408 60, 418 60, 428 86 C 444 130, 456 150, 464 152"
+        fill="#ecfdf5" fill-opacity="0.6" stroke="#059669" stroke-width="2.1"/>
+  <text x="410" y="56" font-size="8.2" font-weight="700" fill="#047857">q = 4 (≈ГСП)</text>
+  <line x1="413" y1="62" x2="413" y2="152" stroke="#059669" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="403" y="165" font-size="8.2" font-weight="700" fill="#047857">A₀/σ</text>
+
+  <text x="234" y="180" font-size="8" fill="#334155">W(A) = (A/σ²)·exp(−(A²+A₀²)/2σ²)·I₀(AA₀/σ²)</text>
+
+  <!-- Panel 3: Phase density W(phi) narrowing -->
+  <rect x="486" y="6" width="208" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="496" y="24" font-size="9.6" font-weight="700" fill="#0f172a">3. Сужение фазы W(φ)</text>
+
+  <!-- Axes -->
+  <line x1="500" y1="152" x2="684" y2="152" stroke="#475569" stroke-width="1.2" marker-end="url(#q30-arr)"/>
+  <line x1="590" y1="164" x2="590" y2="40" stroke="#475569" stroke-width="1.2" marker-end="url(#q30-arr)"/>
+  <text x="674" y="165" font-size="9" fill="#475569">φ</text>
+  <text x="596" y="48" font-size="9" fill="#475569">W(φ)</text>
+
+  <!-- q=0 uniform (gray dashed) -->
+  <line x1="518" y1="126" x2="662" y2="126" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="634" y="121" font-size="7.8" fill="#475569">q=0</text>
+
+  <!-- q=1 moderate bell -->
+  <path d="M 518 144 C 544 138, 566 102, 590 96 C 614 102, 636 138, 662 144"
+        fill="none" stroke="#d97706" stroke-width="1.8"/>
+  <text x="615" y="102" font-size="8" font-weight="700" fill="#b45309">q=1</text>
+
+  <!-- q=3 narrow peak around theta_0 -->
+  <path d="M 518 151.5 C 552 151, 568 140, 578 96 C 584 64, 588 52, 590 52 C 592 52, 596 64, 602 96 C 612 140, 628 151, 662 151.5"
+        fill="#f5f3ff" fill-opacity="0.7" stroke="#7c3aed" stroke-width="2.1"/>
+  <text x="606" y="64" font-size="8.2" font-weight="700" fill="#6d28d9">q = 3</text>
+
+  <text x="510" y="165" font-size="8" fill="#475569">θ₀−π</text>
+  <text x="586" y="165" font-size="8.4" font-weight="700" fill="#6d28d9">θ₀</text>
+  <text x="646" y="165" font-size="8" fill="#475569">θ₀+π</text>
+  <text x="498" y="180" font-size="8" fill="#334155">При q ≫ 1: σ_φ ≈ 1/q = σ/A₀</text>
+</svg>

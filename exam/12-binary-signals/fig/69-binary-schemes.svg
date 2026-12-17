@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q69-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Two-channel correlation discriminator -->
+  <rect x="8" y="8" width="352" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">1. Корреляционный различитель</text>
+
+  <!-- Input u(t) -->
+  <text x="15" y="104" font-size="9.5" font-weight="700" fill="#0f172a">u(t)</text>
+  <line x1="36" y1="101" x2="54" y2="101" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="54" cy="101" r="2.2" fill="#475569"/>
+  <polyline points="54,101 54,62 72,62" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <polyline points="54,101 54,140 72,140" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+
+  <!-- Upper branch (s1) -->
+  <circle cx="85" cy="62" r="11" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="85" y="65.5" font-size="11" font-weight="700" fill="#1d4ed8" text-anchor="middle">×</text>
+  <line x1="85" y1="36" x2="85" y2="49" stroke="#2563eb" stroke-width="1.2" marker-end="url(#q69-arr)"/>
+  <text x="95" y="43" font-size="8.8" font-weight="700" fill="#1d4ed8">s₁(t)</text>
+
+  <line x1="96" y1="62" x2="116" y2="62" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <rect x="118" y="47" width="56" height="30" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="146" y="66" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">∫₀ᵀ dt</text>
+
+  <!-- Lower branch (s0) -->
+  <circle cx="85" cy="140" r="11" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="85" y="143.5" font-size="11" font-weight="700" fill="#6d28d9" text-anchor="middle">×</text>
+  <line x1="85" y1="166" x2="85" y2="153" stroke="#7c3aed" stroke-width="1.2" marker-end="url(#q69-arr)"/>
+  <text x="95" y="166" font-size="8.8" font-weight="700" fill="#6d28d9">s₀(t)</text>
+
+  <line x1="96" y1="140" x2="116" y2="140" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <rect x="118" y="125" width="56" height="30" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="146" y="144" font-size="10" font-weight="700" fill="#6d28d9" text-anchor="middle">∫₀ᵀ dt</text>
+
+  <!-- Subtractor -->
+  <polyline points="174,62 214,62 214,87" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <polyline points="174,140 214,140 214,115" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <text x="203" y="83" font-size="10" font-weight="700" fill="#047857">+</text>
+  <text x="204" y="127" font-size="11" font-weight="700" fill="#b91c1c">−</text>
+  <circle cx="214" cy="101" r="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="214" y="105" font-size="11" font-weight="700" fill="#047857" text-anchor="middle">Σ</text>
+
+  <!-- PU -->
+  <line x1="226" y1="101" x2="256" y2="101" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <text x="241" y="94" font-size="8.6" font-weight="700" fill="#047857" text-anchor="middle">q</text>
+  <rect x="258" y="84" width="54" height="34" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text x="285" y="99" font-size="9.5" font-weight="700" fill="#b45309" text-anchor="middle">ПУ</text>
+  <text x="285" y="111" font-size="7.8" fill="#b45309" text-anchor="middle">порог c</text>
+
+  <line x1="312" y1="101" x2="332" y2="101" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <text x="336" y="97" font-size="8.8" font-weight="700" fill="#1d4ed8">s₁</text>
+  <text x="336" y="110" font-size="8.8" font-weight="700" fill="#6d28d9">s₀</text>
+
+  <text x="20" y="186" font-size="8.2" fill="#475569">Синхронизация по входу; при E₁=E₀, p₁=p₀ порог c = 0</text>
+
+  <!-- Right panel: Matched filter discriminator -->
+  <rect x="368" y="8" width="324" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="380" y="25" font-size="10" font-weight="700" fill="#0f172a">2. Различитель на согласованных фильтрах</text>
+
+  <!-- Input u(t) -->
+  <text x="375" y="104" font-size="9.5" font-weight="700" fill="#0f172a">u(t)</text>
+  <line x1="396" y1="101" x2="412" y2="101" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="412" cy="101" r="2.2" fill="#475569"/>
+  <polyline points="412,101 412,62 428,62" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <polyline points="412,101 412,140 428,140" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+
+  <!-- SF1 -->
+  <rect x="430" y="45" width="76" height="34" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="468" y="60" font-size="9.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">СФ₁</text>
+  <text x="468" y="72" font-size="7.5" fill="#1d4ed8" text-anchor="middle">h₁(t)=s₁(T−t)</text>
+
+  <!-- Switch 1 -->
+  <line x1="506" y1="62" x2="518" y2="62" stroke="#475569" stroke-width="1.3"/>
+  <line x1="518" y1="62" x2="531" y2="53" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="518" cy="62" r="2" fill="#0f172a"/>
+  <circle cx="533" cy="62" r="2" fill="#0f172a"/>
+  <text x="525" y="79" font-size="7.5" fill="#475569" text-anchor="middle">t=T</text>
+
+  <!-- SF0 -->
+  <rect x="430" y="123" width="76" height="34" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="468" y="138" font-size="9.5" font-weight="700" fill="#6d28d9" text-anchor="middle">СФ₀</text>
+  <text x="468" y="150" font-size="7.5" fill="#6d28d9" text-anchor="middle">h₀(t)=s₀(T−t)</text>
+
+  <!-- Switch 0 -->
+  <line x1="506" y1="140" x2="518" y2="140" stroke="#475569" stroke-width="1.3"/>
+  <line x1="518" y1="140" x2="531" y2="131" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="518" cy="140" r="2" fill="#0f172a"/>
+  <circle cx="533" cy="140" r="2" fill="#0f172a"/>
+  <text x="525" y="157" font-size="7.5" fill="#475569" text-anchor="middle">t=T</text>
+
+  <!-- Subtractor -->
+  <polyline points="535,62 560,62 560,87" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <polyline points="535,140 560,140 560,115" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <text x="549" y="83" font-size="10" font-weight="700" fill="#047857">+</text>
+  <text x="550" y="127" font-size="11" font-weight="700" fill="#b91c1c">−</text>
+  <circle cx="560" cy="101" r="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="560" y="105" font-size="11" font-weight="700" fill="#047857" text-anchor="middle">Σ</text>
+
+  <!-- PU -->
+  <line x1="572" y1="101" x2="594" y2="101" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <rect x="596" y="84" width="52" height="34" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text x="622" y="99" font-size="9.5" font-weight="700" fill="#b45309" text-anchor="middle">ПУ</text>
+  <text x="622" y="111" font-size="7.8" fill="#b45309" text-anchor="middle">порог c</text>
+
+  <line x1="648" y1="101" x2="666" y2="101" stroke="#475569" stroke-width="1.3" marker-end="url(#q69-arr)"/>
+  <text x="670" y="97" font-size="8.8" font-weight="700" fill="#1d4ed8">s₁</text>
+  <text x="670" y="110" font-size="8.8" font-weight="700" fill="#6d28d9">s₀</text>
+
+  <text x="380" y="186" font-size="8.2" fill="#475569">Синхронизация по выходу (отсчёт в t = T)</text>
+</svg>

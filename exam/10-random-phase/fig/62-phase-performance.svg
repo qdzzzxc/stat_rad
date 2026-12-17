@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q62-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Rayleigh (H0) and Rice (H1) distributions -->
+  <rect x="6" y="6" width="388" height="193" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="24" font-size="10" font-weight="700" fill="#0f172a">Плотности нормированной огибающей v = z / σ</text>
+
+  <!-- Shaded regions (threshold h at x=156, v=2.4) -->
+  <!-- D region under Rice (H1) for x >= 156 -->
+  <path d="M156,166 L156,139 C174,124 192,98 214,96 C236,94 256,116 278,140 C298,158 320,164 352,166 Z" fill="#059669" fill-opacity="0.18"/>
+  <!-- beta region under Rice (H1) for x <= 156 -->
+  <path d="M96,166 C118,164 138,154 156,139 L156,166 Z" fill="#d97706" fill-opacity="0.22"/>
+  <!-- alpha (F) region under Rayleigh (H0) for x >= 156 -->
+  <path d="M156,166 L156,144 C172,154 190,162 214,165 L230,166 Z" fill="#dc2626" fill-opacity="0.32"/>
+
+  <!-- Axes -->
+  <line x1="28" y1="166" x2="380" y2="166" stroke="#475569" stroke-width="1.2" marker-end="url(#q62-arr)"/>
+  <line x1="36" y1="172" x2="36" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q62-arr)"/>
+  <text x="372" y="180" font-size="9.5" fill="#0f172a">v</text>
+  <text x="44" y="45" font-size="9.5" fill="#0f172a">W(v)</text>
+
+  <!-- Rayleigh H0 curve: v*exp(-v^2/2), peak at v=1 (x=86, y=60) -->
+  <path d="M36,166 C52,118 68,60 86,60 C104,60 124,110 156,144 C174,156 198,164 236,166" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <!-- Rice H1 curve: peak near a0=3.5 (x=214, y=96) -->
+  <path d="M36,166 C82,166 118,163 156,139 C174,124 192,98 214,96 C236,94 256,116 278,140 C298,158 322,164 358,166" fill="none" stroke="#059669" stroke-width="2"/>
+
+  <!-- Peak marker for Rice (a0) -->
+  <line x1="214" y1="96" x2="214" y2="166" stroke="#059669" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Threshold line h -->
+  <line x1="156" y1="48" x2="156" y2="170" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="156" y="183" font-size="9.2" font-weight="700" fill="#dc2626" text-anchor="middle">h</text>
+  <text x="36" y="183" font-size="9" fill="#475569" text-anchor="middle">0</text>
+  <text x="214" y="183" font-size="9" font-weight="700" fill="#047857" text-anchor="middle">a₀ = √(2E/N₀)</text>
+
+  <!-- Labels -->
+  <text x="98" y="64" font-size="8.8" font-weight="700" fill="#1d4ed8">W(v|H₀) — Рэлея</text>
+  <text x="242" y="88" font-size="8.8" font-weight="700" fill="#047857">W(v|H₁) — Райса</text>
+  <text x="228" y="138" font-size="9.5" font-weight="700" fill="#047857">D = Q₁(a₀, h)</text>
+  <text x="136" y="160" font-size="9" font-weight="700" fill="#b45309">β</text>
+  <text x="169" y="161" font-size="8.5" font-weight="700" fill="#b91c1c">α (F)</text>
+
+  <!-- Right panel: Step-by-step calculation -->
+  <rect x="404" y="6" width="290" height="193" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="416" y="24" font-size="10" font-weight="700" fill="#0f172a">Методика расчёта α (F) и D</text>
+
+  <!-- Step 1 -->
+  <rect x="416" y="34" width="266" height="31" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="424" y="47" font-size="8.6" font-weight="700" fill="#1d4ed8">1. Нормировка огибающей v = z / σ</text>
+  <text x="424" y="59" font-size="8.1" fill="#0f172a">σ² = E·N₀ / 2,    a₀ = E / σ = √(2E/N₀)</text>
+
+  <line x1="549" y1="65" x2="549" y2="75" stroke="#475569" stroke-width="1.2" marker-end="url(#q62-arr)"/>
+
+  <!-- Step 2 -->
+  <rect x="416" y="77" width="266" height="31" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="424" y="90" font-size="8.6" font-weight="700" fill="#6d28d9">2. При H₀ — распределение Рэлея</text>
+  <text x="424" y="102" font-size="8.1" fill="#0f172a">W(v|H₀) = v · exp(−v²/2),   v ≥ 0</text>
+
+  <line x1="549" y1="108" x2="549" y2="118" stroke="#475569" stroke-width="1.2" marker-end="url(#q62-arr)"/>
+
+  <!-- Step 3 -->
+  <rect x="416" y="120" width="266" height="31" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="424" y="133" font-size="8.6" font-weight="700" fill="#b91c1c">3. Порог h из ложной тревоги α (F)</text>
+  <text x="424" y="145" font-size="8.1" font-weight="700" fill="#0f172a">α = exp(−h²/2)   ⇒   h = √(−2·ln α)</text>
+
+  <line x1="549" y1="151" x2="549" y2="161" stroke="#475569" stroke-width="1.2" marker-end="url(#q62-arr)"/>
+
+  <!-- Step 4 -->
+  <rect x="416" y="163" width="266" height="30" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="424" y="176" font-size="8.6" font-weight="700" fill="#047857">4. При H₁ — закон Райса (Q-функция Маркума)</text>
+  <text x="424" y="188" font-size="8" font-weight="700" fill="#0f172a">D = ∫_h^∞ v·e^(-(v²+a₀²)/2)·I₀(va₀) dv = Q₁(a₀, h)</text>
+</svg>

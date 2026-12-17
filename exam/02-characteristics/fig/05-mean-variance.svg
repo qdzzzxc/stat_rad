@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q05-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+    <marker id="q05-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Realization, mean m_x(t) and +-sigma corridor -->
+  <rect x="8" y="8" width="406" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Реализация x(t), среднее m_x(t) и коридор ±σ_x(t)</text>
+
+  <!-- Axes -->
+  <line x1="40" y1="165" x2="396" y2="165" stroke="#475569" stroke-width="1.2" marker-end="url(#q05-arr)"/>
+  <line x1="40" y1="173" x2="40" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q05-arr)"/>
+  <text x="390" y="179" font-size="9.5" font-weight="700" fill="#475569">t</text>
+  <text x="25" y="46" font-size="9.5" font-weight="700" fill="#475569">x</text>
+
+  <!-- +-sigma shaded corridor around m_x(t) -->
+  <path d="M 46 84 C 110 64, 180 62, 245 78 C 300 92, 348 80, 386 64 L 386 124 C 348 140, 300 152, 245 138 C 180 122, 110 124, 46 144 Z" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- Mean curve m_x(t) -->
+  <path d="M 46 114 C 110 94, 180 92, 245 108 C 300 122, 348 110, 386 94" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="342" y="102" font-size="8.8" font-weight="700" fill="#1d4ed8">m_x(t)</text>
+  <text x="336" y="65" font-size="8.2" fill="#2563eb">m_x + σ_x</text>
+  <text x="336" y="148" font-size="8.2" fill="#2563eb">m_x − σ_x</text>
+
+  <!-- Fluctuating realization x(t) -->
+  <path d="M 46 128 C 66 88, 86 132, 108 82 C 128 52, 146 118, 168 78 C 190 126, 212 76, 236 124 C 258 148, 278 96, 300 132 C 322 146, 346 80, 372 98 L 386 84" fill="none" stroke="#d97706" stroke-width="1.6"/>
+  <text x="66" y="64" font-size="8.8" font-weight="700" fill="#b45309">x(t)</text>
+
+  <!-- t1 and t2 deviations -->
+  <line x1="168" y1="78" x2="168" y2="165" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="258" y1="108" x2="258" y2="165" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <text x="168" y="178" text-anchor="middle" font-size="8.8" font-weight="700" fill="#475569">t₁</text>
+  <text x="258" y="178" text-anchor="middle" font-size="8.8" font-weight="700" fill="#475569">t₂</text>
+
+  <!-- Deviation arrows -->
+  <line x1="168" y1="96" x2="168" y2="80" stroke="#059669" stroke-width="1.8" marker-end="url(#q05-arr-g)"/>
+  <circle cx="168" cy="78" r="2.8" fill="#d97706"/>
+  <text x="175" y="88" font-size="8" font-weight="700" fill="#047857">Δx₁</text>
+
+  <line x1="258" y1="112" x2="258" y2="136" stroke="#059669" stroke-width="1.8" marker-end="url(#q05-arr-g)"/>
+  <circle cx="258" cy="138" r="2.8" fill="#d97706"/>
+  <text x="265" y="132" font-size="8" font-weight="700" fill="#047857">Δx₂</text>
+
+  <!-- Right Panel: Physical meaning of powers -->
+  <rect x="424" y="8" width="268" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="436" y="25" font-size="10" font-weight="700" fill="#0f172a">Физический смысл (на нагрузке 1 Ом)</text>
+
+  <!-- Stacked power bar -->
+  <rect x="438" y="42" width="240" height="32" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="558" y="56" text-anchor="middle" font-size="8.8" font-weight="700" fill="#b45309">Полная средняя мощность: K_x(t,t) = M{x²}</text>
+  <text x="558" y="68" text-anchor="middle" font-size="8" fill="#475569">P_полн = P_пост + P_флукт</text>
+
+  <!-- Split into two boxes -->
+  <rect x="438" y="82" width="114" height="46" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="495" y="97" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1d4ed8">m_x²(t)</text>
+  <text x="495" y="110" text-anchor="middle" font-size="7.8" fill="#475569">мощность постоянной</text>
+  <text x="495" y="121" text-anchor="middle" font-size="7.8" fill="#475569">составляющей</text>
+
+  <text x="558" y="109" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">+</text>
+
+  <rect x="564" y="82" width="114" height="46" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.1"/>
+  <text x="621" y="97" text-anchor="middle" font-size="8.8" font-weight="700" fill="#047857">D_x(t) = R_x(t,t)</text>
+  <text x="621" y="110" text-anchor="middle" font-size="7.8" fill="#475569">мощность случайных</text>
+  <text x="621" y="121" text-anchor="middle" font-size="7.8" fill="#475569">флуктуаций</text>
+
+  <!-- Bottom formula card -->
+  <rect x="438" y="138" width="240" height="38" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="558" y="154" text-anchor="middle" font-size="8.8" font-weight="700" fill="#0f172a">R_x(t₁,t₂) = K_x(t₁,t₂) − m_x(t₁)m_x(t₂)</text>
+  <text x="558" y="168" text-anchor="middle" font-size="7.9" fill="#475569">степень линейной связи флуктуаций Δx₁ и Δx₂</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q49-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="q49-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Comparison graph E[n] vs fixed T_NP -->
+  <rect x="4" y="4" width="424" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="216" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Средняя длительность M{n}: Вальд vs Нейман–Пирсон</text>
+
+  <!-- Axes -->
+  <line x1="48" y1="158" x2="408" y2="158" stroke="#475569" stroke-width="1.2" marker-end="url(#q49-arr)"/>
+  <line x1="48" y1="160" x2="48" y2="34" stroke="#475569" stroke-width="1.2" marker-end="url(#q49-arr)"/>
+  <text x="412" y="162" font-size="9" font-weight="700" fill="#334155">s</text>
+  <text x="54" y="40" font-size="8.8" font-weight="700" fill="#334155">M{n} (число отсчётов)</text>
+
+  <!-- Fixed Neyman-Pearson line at y=62 (100% = n_NP) -->
+  <line x1="48" y1="62" x2="394" y2="62" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="392" y="54" text-anchor="end" font-size="8.8" font-weight="700" fill="#b91c1c">Нейман–Пирсон: n_НП = const (100%)</text>
+  <text x="43" y="65" text-anchor="end" font-size="8.5" font-weight="700" fill="#b91c1c">n_НП</text>
+
+  <!-- Half-level reference line y=110 (50%) -->
+  <line x1="48" y1="110" x2="394" y2="110" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2 3"/>
+  <text x="43" y="113" text-anchor="end" font-size="8" fill="#64748b">0,5 n_НП</text>
+
+  <!-- Wald curve M{n}(s): at H0 (x=96) y=116 (~0.44 n_NP), peak between H0 and H1 (x=216) y=82, at H1 (x=336) y=108 (~0.52 n_NP) -->
+  <path d="M 62 126 C 78 122 86 119 96 116 C 136 104 176 78 216 78 C 256 78 296 98 336 108 C 362 115 380 124 394 132" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="216" y="72" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d4ed8">Критерий Вальда M{n}</text>
+
+  <!-- H0 point -->
+  <line x1="96" y1="116" x2="96" y2="158" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="96" cy="116" r="4" fill="#2563eb"/>
+  <text x="96" y="172" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1d4ed8">H₀ (s = 0)</text>
+  <text x="96" y="184" text-anchor="middle" font-size="8" fill="#475569">m₀ = M{n|H₀}</text>
+
+  <!-- H1 point -->
+  <line x1="336" y1="108" x2="336" y2="158" stroke="#059669" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="336" cy="108" r="4" fill="#059669"/>
+  <text x="336" y="172" text-anchor="middle" font-size="8.8" font-weight="700" fill="#047857">H₁ (s = s₀)</text>
+  <text x="336" y="184" text-anchor="middle" font-size="8" fill="#475569">m₁ = M{n|H₁}</text>
+
+  <!-- Gain arrows at H0 and H1 -->
+  <line x1="96" y1="66" x2="96" y2="110" stroke="#059669" stroke-width="1.5" marker-start="url(#q49-arr-g)" marker-end="url(#q49-arr-g)"/>
+  <rect x="103" y="79" width="74" height="22" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="140" y="93" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">выигрыш ~2×</text>
+
+  <line x1="336" y1="66" x2="336" y2="102" stroke="#059669" stroke-width="1.5" marker-start="url(#q49-arr-g)" marker-end="url(#q49-arr-g)"/>
+  <rect x="260" y="79" width="70" height="22" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="295" y="93" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">экономия ~50%</text>
+
+  <!-- Right panel: Key comparison takeaways -->
+  <rect x="438" y="4" width="258" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="567" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Итоги сравнения правил</text>
+
+  <!-- Card 1 -->
+  <rect x="450" y="31" width="234" height="44" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="567" y="46" text-anchor="middle" font-size="9" font-weight="700" fill="#047857">Выигрыш по времени в ~2 раза</text>
+  <text x="567" y="61" text-anchor="middle" font-size="8.2" fill="#334155">При равных (α, β) Вальд требует вдвое</text>
+  <text x="567" y="71" text-anchor="middle" font-size="8.2" fill="#334155">меньше отсчётов в среднем, чем Нейман–Пирсон</text>
+
+  <!-- Card 2 -->
+  <rect x="450" y="82" width="234" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="567" y="97" text-anchor="middle" font-size="9" font-weight="700" fill="#1d4ed8">Асимметрия при α ≪ β</text>
+  <text x="567" y="112" text-anchor="middle" font-size="8.2" fill="#334155">m₁ / m₀ ≈ −a / b: при малых α и β решение</text>
+  <text x="567" y="122" text-anchor="middle" font-size="8.2" fill="#334155">об отсутствии сигнала (H₀) выносится быстрее</text>
+
+  <!-- Card 3 -->
+  <rect x="450" y="133" width="234" height="47" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="567" y="148" text-anchor="middle" font-size="9" font-weight="700" fill="#b91c1c">Цена выигрыша — случайное n</text>
+  <text x="567" y="163" text-anchor="middle" font-size="8.2" fill="#334155">На отдельной «трудной» реализации n может</text>
+  <text x="567" y="174" text-anchor="middle" font-size="8.2" fill="#334155">превысить n_НП (на практике вводят усечение)</text>
+</svg>

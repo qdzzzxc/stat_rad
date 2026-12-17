@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q07-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+    <marker id="q07-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: r_x(tau), envelope and equivalent rectangle -->
+  <rect x="8" y="8" width="406" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Определение интервала корреляции τ_к</text>
+
+  <!-- Axes -->
+  <line x1="28" y1="146" x2="398" y2="146" stroke="#475569" stroke-width="1.2" marker-end="url(#q07-arr)"/>
+  <line x1="210" y1="176" x2="210" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q07-arr)"/>
+  <text x="392" y="159" font-size="9" font-weight="700" fill="#475569">τ</text>
+  <text x="218" y="45" font-size="9" font-weight="700" fill="#1d4ed8">r_x(τ)</text>
+
+  <!-- Equivalent rectangle of width 2*tau_k and height 1 -->
+  <rect x="148" y="58" width="124" height="88" fill="#ecfdf5" fill-opacity="0.72" stroke="#059669" stroke-width="1.5"/>
+  <text x="197" y="55" font-size="8.5" font-weight="700" fill="#0f172a">1</text>
+
+  <!-- Level 1/e -->
+  <line x1="80" y1="114" x2="342" y2="114" stroke="#d97706" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="346" y="117" font-size="8" font-weight="700" fill="#b45309">1/e ≈ 0,37</text>
+
+  <!-- Envelope |rho(tau)| -->
+  <path d="M 40 145 C 88 143, 126 126, 156 96 C 178 72, 194 58, 210 58 C 226 58, 242 72, 264 96 C 294 126, 332 143, 380 145" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <text x="278" y="75" font-size="8.3" font-weight="700" fill="#1d4ed8">огибающая |ρ(τ)|</text>
+
+  <!-- Oscillatory normalized correlation r_x(tau) inside envelope -->
+  <path d="M 52 146 Q 68 140, 84 146 T 116 146 Q 132 162, 148 146 Q 164 92, 180 146 Q 195 58, 210 58 Q 225 58, 240 146 Q 256 92, 272 146 Q 288 162, 304 146 T 336 146 T 368 146" fill="none" stroke="#475569" stroke-width="1.3"/>
+
+  <!-- tau_k markers -->
+  <text x="148" y="159" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">−τ_к</text>
+  <text x="272" y="159" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">+τ_к</text>
+
+  <!-- Width arrow 2*tau_k -->
+  <line x1="152" y1="170" x2="268" y2="170" stroke="#059669" stroke-width="1.3" marker-start="url(#q07-arr-g)" marker-end="url(#q07-arr-g)"/>
+  <text x="210" y="182" text-anchor="middle" font-size="8.3" font-weight="700" fill="#047857">ширина 2τ_к (S_□ = ∫ |ρ(τ)| dτ)</text>
+
+  <!-- Right Panel: 4 forms of correlation function -->
+  <rect x="424" y="8" width="268" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="436" y="25" font-size="10" font-weight="700" fill="#0f172a">Формы R_x(τ) и их τ_к</text>
+
+  <!-- Mini 1: Low-pass -->
+  <rect x="436" y="35" width="118" height="68" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="495" y="48" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1d4ed8">НЧ-шум (колокол)</text>
+  <line x1="448" y1="88" x2="542" y2="88" stroke="#94a3b8" stroke-width="0.9"/>
+  <path d="M 454 88 C 472 88, 482 58, 495 58 C 508 58, 518 88, 536 88" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="495" y="99" text-anchor="middle" font-size="7.6" fill="#475569">конечное τ_к</text>
+
+  <!-- Mini 2: Band-pass -->
+  <rect x="562" y="35" width="118" height="68" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="621" y="48" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">Полосовой шум</text>
+  <line x1="574" y1="84" x2="668" y2="84" stroke="#94a3b8" stroke-width="0.9"/>
+  <path d="M 578 84 Q 588 78, 596 84 Q 604 94, 610 84 Q 616 58, 621 58 Q 626 58, 632 84 Q 638 94, 646 84 Q 654 78, 664 84" fill="none" stroke="#059669" stroke-width="1.5"/>
+  <text x="621" y="99" text-anchor="middle" font-size="7.6" fill="#475569">τ_к по огибающей</text>
+
+  <!-- Mini 3: White noise -->
+  <rect x="436" y="111" width="118" height="68" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="495" y="124" text-anchor="middle" font-size="8.2" font-weight="700" fill="#6d28d9">Белый шум (δ-ф-ция)</text>
+  <line x1="448" y1="164" x2="542" y2="164" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="495" y1="164" x2="495" y2="132" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="495,129 491,136 499,136" fill="#7c3aed"/>
+  <text x="495" y="175" text-anchor="middle" font-size="7.6" font-weight="700" fill="#6d28d9">τ_к = 0 (нет связи)</text>
+
+  <!-- Mini 4: Harmonic -->
+  <rect x="562" y="111" width="118" height="68" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="621" y="124" text-anchor="middle" font-size="8.2" font-weight="700" fill="#b45309">Гармонический СП</text>
+  <line x1="574" y1="152" x2="668" y2="152" stroke="#94a3b8" stroke-width="0.9"/>
+  <path d="M 578 152 Q 586 136, 594 152 T 610 152 T 626 152 T 642 152 T 658 152" fill="none" stroke="#d97706" stroke-width="1.5"/>
+  <text x="621" y="175" text-anchor="middle" font-size="7.6" font-weight="700" fill="#b45309">τ_к = ∞ (не затухает)</text>
+</svg>

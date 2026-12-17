@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q17-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#475569"/>
+    </marker>
+    <marker id="q17-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Top panel: General 4-step pipeline -->
+  <rect x="8" y="8" width="684" height="104" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Общая методика нахождения плотности вероятности W(η; t) на выходе ЛИС</text>
+
+  <!-- Step 1 -->
+  <rect x="20" y="38" width="146" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="93" y="53" font-size="8.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">1. Моменты входа ξ(t)</text>
+  <text x="93" y="68" font-size="8.5" fill="#1e3a8a" text-anchor="middle">M_ξk(t) = M{ξᵏ(t)}</text>
+  <text x="93" y="84" font-size="7.5" fill="#475569" text-anchor="middle">начальные моменты</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="166" y1="67" x2="188" y2="67" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q17-arr-b)"/>
+
+  <!-- Step 2 -->
+  <rect x="192" y="38" width="148" height="58" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="266" y="53" font-size="8.5" font-weight="700" fill="#6d28d9" text-anchor="middle">2. Моменты выхода η(t)</text>
+  <text x="266" y="68" font-size="8.5" fill="#5b21b6" text-anchor="middle">M_ηk(t) через h(t)</text>
+  <text x="266" y="84" font-size="7.5" fill="#475569" text-anchor="middle">интеграл Дюамеля</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="340" y1="67" x2="362" y2="67" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q17-arr-b)"/>
+
+  <!-- Step 3 -->
+  <rect x="366" y="38" width="154" height="58" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text x="443" y="53" font-size="8.5" font-weight="700" fill="#b45309" text-anchor="middle">3. Характер. ф-ция</text>
+  <text x="443" y="68" font-size="8.5" fill="#92400e" text-anchor="middle">Q_η(ju) = Σ (ju)ᵏ/k!·M_ηk</text>
+  <text x="443" y="84" font-size="7.5" fill="#475569" text-anchor="middle">ряд по моментам</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="520" y1="67" x2="542" y2="67" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q17-arr-b)"/>
+
+  <!-- Step 4 -->
+  <rect x="546" y="38" width="134" height="58" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="613" y="53" font-size="8.5" font-weight="700" fill="#047857" text-anchor="middle">4. Плотность выхода</text>
+  <text x="613" y="68" font-size="8.5" fill="#065f46" text-anchor="middle">W(η; t) = F⁻¹{Q_η}</text>
+  <text x="613" y="84" font-size="7.5" fill="#475569" text-anchor="middle">обратное ПФ</text>
+
+  <!-- Bottom row: 3 special cases -->
+  <!-- Case 1: Gaussian -->
+  <rect x="8" y="122" width="220" height="70" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="118" y="139" font-size="9.5" font-weight="700" fill="#047857" text-anchor="middle">Гауссовский вход ξ(t)</text>
+  <text x="118" y="155" font-size="8.5" fill="#065f46" text-anchor="middle">Выход η(t) — также ГСП</text>
+  <text x="118" y="170" font-size="8" fill="#065f46" text-anchor="middle">Достаточно найти m_η(t) и D_η(t),</text>
+  <text x="118" y="182" font-size="8" fill="#065f46" text-anchor="middle">ряд для Q_η не требуется</text>
+
+  <!-- Case 2: Arbitrary -->
+  <rect x="240" y="122" width="220" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="350" y="139" font-size="9.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">Произвольный вход ξ(t)</text>
+  <text x="350" y="155" font-size="8.5" fill="#1e40af" text-anchor="middle">Точный метод моментов</text>
+  <text x="350" y="170" font-size="8" fill="#1e40af" text-anchor="middle">Требует всех M_ηk(t) и</text>
+  <text x="350" y="182" font-size="8" fill="#1e40af" text-anchor="middle">сходимости ряда для Q_η(ju; t)</text>
+
+  <!-- Case 3: Normalization -->
+  <rect x="472" y="122" width="220" height="70" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="582" y="139" font-size="9.5" font-weight="700" fill="#b45309" text-anchor="middle">Нормализация в ЛИС</text>
+  <text x="582" y="155" font-size="8.5" fill="#92400e" text-anchor="middle">Δω_эф ≫ Δω_сист (узкий фильтр)</text>
+  <text x="582" y="170" font-size="8" fill="#92400e" text-anchor="middle">N = τ_сист / τ_к ≫ 1 слагаемых</text>
+  <text x="582" y="182" font-size="8" fill="#92400e" text-anchor="middle">⇒ по ЦПТ выход η(t) ≈ ГСП</text>
+</svg>

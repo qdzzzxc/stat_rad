@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q44-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="q44-arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="q44-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Densities and error areas -->
+  <rect x="4" y="4" width="424" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="216" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Плотности W(q|H₀), W(q|H₁) и области ошибок α и β</text>
+
+  <!-- Axes -->
+  <line x1="28" y1="152" x2="412" y2="152" stroke="#475569" stroke-width="1.2" marker-end="url(#q44-arr)"/>
+  <line x1="40" y1="158" x2="40" y2="32" stroke="#475569" stroke-width="1.2" marker-end="url(#q44-arr)"/>
+  <text x="415" y="156" font-size="9.5" font-weight="700" fill="#334155">q</text>
+  <text x="46" y="38" font-size="9" font-weight="700" fill="#334155">W(q|Hᵢ)</text>
+
+  <!-- Shaded Miss area beta (under H1, left of threshold x=222) -->
+  <!-- H1 peak at x=282, sigma=48. At x=222: z = -1.25, exp(-0.78)=0.458 -> y = 152 - 102*0.458 = 105.3 -->
+  <path d="M 142 152 C 165 151 185 144 202 128 C 210 120 216 112 222 105 L 222 152 Z" fill="#f59e0b" fill-opacity="0.35"/>
+
+  <!-- Shaded False Alarm area alpha (under H0, right of threshold x=222) -->
+  <!-- H0 peak at x=156, sigma=48. At x=222: z = 1.375, exp(-0.945)=0.389 -> y = 152 - 102*0.389 = 112.3 -->
+  <path d="M 222 112 C 232 124 246 139 266 147 C 282 151 296 152 310 152 L 222 152 Z" fill="#dc2626" fill-opacity="0.38"/>
+
+  <!-- Curve H0 (blue, peak at x=156, y=50) -->
+  <path d="M 48 152 C 74 151 96 140 114 110 C 128 84 140 50 156 50 C 172 50 184 84 198 110 C 216 140 238 151 266 152 L 310 152" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="148" y="44" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">W(q | H₀)</text>
+
+  <!-- Curve H1 (green, peak at x=282, y=50) -->
+  <path d="M 142 152 C 174 151 198 140 222 105 C 242 78 260 50 282 50 C 304 50 322 78 342 105 C 364 138 384 151 402 152" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="292" y="44" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">W(q | H₁)</text>
+
+  <!-- Threshold line h / z0 at x=222 -->
+  <line x1="222" y1="36" x2="222" y2="162" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="222" y="175" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">h (z₀)</text>
+
+  <!-- Region labels below axis -->
+  <text x="128" y="175" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d4ed8">← U₀ (решение γ₀)</text>
+  <text x="320" y="175" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">U₁ (решение γ₁) →</text>
+
+  <!-- Callouts for alpha and beta -->
+  <line x1="176" y1="106" x2="208" y2="136" stroke="#d97706" stroke-width="1.2" marker-end="url(#q44-arr-a)"/>
+  <rect x="64" y="88" width="110" height="24" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+  <text x="119" y="103" text-anchor="middle" font-size="8.5" font-weight="700" fill="#b45309">β (P_пр) — пропуск</text>
+
+  <line x1="274" y1="116" x2="240" y2="139" stroke="#dc2626" stroke-width="1.2" marker-end="url(#q44-arr-r)"/>
+  <rect x="275" y="99" width="142" height="24" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="346" y="114" text-anchor="middle" font-size="8.5" font-weight="700" fill="#b91c1c">α (F) — ложная тревога</text>
+
+  <!-- Right panel: Threshold trade-off -->
+  <rect x="438" y="4" width="258" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="567" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Компромисс при сдвиге порога h</text>
+
+  <!-- Card 1: h increases -->
+  <rect x="450" y="32" width="234" height="44" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="567" y="48" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b91c1c">Порог h ↑ (сдвиг вправо)</text>
+  <text x="567" y="64" text-anchor="middle" font-size="8.8" fill="#334155">α ↓ (меньше ложных), но β ↑ (чаще пропуск)</text>
+
+  <!-- Card 2: h decreases -->
+  <rect x="450" y="84" width="234" height="44" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+  <text x="567" y="100" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b45309">Порог h ↓ (сдвиг влево)</text>
+  <text x="567" y="116" text-anchor="middle" font-size="8.8" fill="#334155">β ↓ (реже пропуск), но α ↑ (больше ложных)</text>
+
+  <!-- Summary note -->
+  <rect x="450" y="136" width="234" height="45" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="567" y="153" text-anchor="middle" font-size="9" font-weight="700" fill="#6d28d9">Одновременно снизить α и β:</text>
+  <text x="567" y="169" text-anchor="middle" font-size="8.5" fill="#334155">увеличить отношение сигнал/шум ρ = 2E/N₀</text>
+</svg>

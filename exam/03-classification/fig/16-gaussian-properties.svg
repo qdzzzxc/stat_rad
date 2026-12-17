@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q16-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="8" y="8" width="684" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="350" y="25" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">Карта ключевых свойств гауссовского случайного процесса (ГСП)</text>
+
+  <!-- Center hub -->
+  <rect x="262" y="80" width="176" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="350" y="99" font-size="9.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">Гауссовский СП</text>
+  <text x="350" y="114" font-size="8.5" fill="#1e40af" text-anchor="middle">полностью задаётся m_x и R_x</text>
+
+  <!-- Connectors -->
+  <line x1="262" y1="92" x2="226" y2="60" stroke="#64748b" stroke-width="1.2" marker-end="url(#q16-arr)"/>
+  <line x1="262" y1="103" x2="226" y2="103" stroke="#64748b" stroke-width="1.2" marker-end="url(#q16-arr)"/>
+  <line x1="262" y1="114" x2="226" y2="156" stroke="#64748b" stroke-width="1.2" marker-end="url(#q16-arr)"/>
+
+  <line x1="438" y1="92" x2="474" y2="60" stroke="#64748b" stroke-width="1.2" marker-end="url(#q16-arr)"/>
+  <line x1="438" y1="103" x2="474" y2="103" stroke="#64748b" stroke-width="1.2" marker-end="url(#q16-arr)"/>
+  <line x1="438" y1="114" x2="474" y2="156" stroke="#64748b" stroke-width="1.2" marker-end="url(#q16-arr)"/>
+
+  <!-- Card 1 (Top-Left) -->
+  <rect x="20" y="36" width="204" height="44" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="30" y="52" font-size="9" font-weight="700" fill="#047857">1. Стационарность</text>
+  <text x="30" y="65" font-size="8" fill="#065f46">Широкая ⇔ строгая (узкая):</text>
+  <text x="30" y="75" font-size="8" fill="#065f46">W_n зависит только от m_x и R_x(τ)</text>
+
+  <!-- Card 2 (Mid-Left) -->
+  <rect x="20" y="88" width="204" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="30" y="104" font-size="9" font-weight="700" fill="#1d4ed8">2. Линейное преобразование</text>
+  <text x="30" y="117" font-size="8" fill="#1e40af">ЛИС, d/dt, ∫ сохраняют ГСП</text>
+  <text x="30" y="127" font-size="8" fill="#b91c1c">Нелинейное — меняет закон</text>
+
+  <!-- Card 3 (Bottom-Left) -->
+  <rect x="20" y="140" width="204" height="46" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="30" y="156" font-size="9" font-weight="700" fill="#6d28d9">3. Независимость</text>
+  <text x="30" y="169" font-size="8" fill="#5b21b6">r_ij = 0  ⇔  независимы:</text>
+  <text x="30" y="179" font-size="8" fill="#5b21b6">W_n(x₁,…,x_n) = ∏ W₁(x_i)</text>
+
+  <!-- Card 4 (Top-Right) -->
+  <rect x="476" y="36" width="204" height="44" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="486" y="52" font-size="9" font-weight="700" fill="#b45309">4. Декорреляция отсчётов</text>
+  <text x="486" y="65" font-size="8" fill="#92400e">Линейным преобразованием можно</text>
+  <text x="486" y="75" font-size="8" fill="#92400e">сделать отсчёты некоррелированными</text>
+
+  <!-- Card 5 (Mid-Right) -->
+  <rect x="476" y="88" width="204" height="44" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="486" y="104" font-size="9" font-weight="700" fill="#047857">5. Условные распределения</text>
+  <text x="486" y="117" font-size="8" fill="#065f46">Условная плотность W(x₁ | x₂,…)</text>
+  <text x="486" y="127" font-size="8" fill="#065f46">также является гауссовской</text>
+
+  <!-- Card 6 (Bottom-Right) -->
+  <rect x="476" y="140" width="204" height="46" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+  <text x="486" y="156" font-size="9" font-weight="700" fill="#334155">6. Функция распределения</text>
+  <text x="486" y="169" font-size="8" fill="#475569">F(x;t) = Φ((x − m)/σ)</text>
+  <text x="486" y="179" font-size="8" fill="#475569">через элементарные ф-ции не выраж.</text>
+</svg>

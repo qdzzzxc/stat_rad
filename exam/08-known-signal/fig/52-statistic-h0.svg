@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q52-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="q52-arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Gaussian distribution under H0 -->
+  <rect x="4" y="4" width="424" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="216" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Плотность решающей статистики W(q | H₀)</text>
+
+  <!-- Axes (vertical axis right through center m0=0 at x=196) -->
+  <line x1="28" y1="150" x2="412" y2="150" stroke="#475569" stroke-width="1.2" marker-end="url(#q52-arr)"/>
+  <line x1="196" y1="158" x2="196" y2="34" stroke="#475569" stroke-width="1.2" marker-end="url(#q52-arr)"/>
+  <text x="416" y="154" font-size="9.5" font-weight="700" fill="#334155">q</text>
+  <text x="204" y="40" font-size="9" font-weight="700" fill="#1d4ed8">W(q | H₀)</text>
+  <text x="196" y="168" text-anchor="middle" font-size="9" font-weight="700" fill="#1d4ed8">m₀ = 0</text>
+
+  <!-- Shaded P_n (left of threshold z0 at x=268) -->
+  <path d="M 60 150 C 90 149 112 135 136 102 C 156 72 174 50 196 50 C 218 50 236 72 256 102 C 260 108 264 114 268 119 L 268 150 Z" fill="#2563eb" fill-opacity="0.16"/>
+
+  <!-- Shaded False Alarm F / alpha (right of threshold z0 at x=268) -->
+  <path d="M 268 119 C 282 134 298 145 322 149 C 334 150 346 150 356 150 L 268 150 Z" fill="#dc2626" fill-opacity="0.38"/>
+
+  <!-- Curve H0 (blue, peak at x=196, y=50) -->
+  <path d="M 60 150 C 90 149 112 135 136 102 C 156 72 174 50 196 50 C 218 50 236 72 256 102 C 280 135 302 149 340 150" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+
+  <!-- Sigma indicator on left side of bell -->
+  <line x1="146" y1="96" x2="194" y2="96" stroke="#0f172a" stroke-width="1.2" marker-start="url(#q52-arr)" marker-end="url(#q52-arr)"/>
+  <text x="106" y="94" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0f172a">σ = √(2E/N₀)</text>
+  <text x="106" y="106" text-anchor="middle" font-size="8.2" fill="#475569">= μ</text>
+
+  <!-- Threshold z0 at x=268 -->
+  <line x1="268" y1="54" x2="268" y2="156" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="268" y="168" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">z₀ (порог)</text>
+
+  <!-- Area labels -->
+  <text x="166" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">P_н = 1 − α</text>
+
+  <!-- Callout for false alarm alpha (F) -->
+  <line x1="330" y1="112" x2="290" y2="138" stroke="#dc2626" stroke-width="1.3" marker-end="url(#q52-arr-r)"/>
+  <rect x="296" y="86" width="122" height="26" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="357" y="102" text-anchor="middle" font-size="8.5" font-weight="700" fill="#b91c1c">α (F) — ложная тревога</text>
+
+  <!-- Right panel: Parameters of W(q|H0) -->
+  <rect x="438" y="4" width="258" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="567" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Параметры статистики при H₀</text>
+
+  <!-- Card 1 -->
+  <rect x="450" y="31" width="234" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="567" y="46" text-anchor="middle" font-size="9" font-weight="700" fill="#1d4ed8">Нулевое матожидание</text>
+  <text x="567" y="61" text-anchor="middle" font-size="8.8" font-weight="700" fill="#0f172a">m₀ = M{q | H₀} = 0</text>
+  <text x="567" y="72" text-anchor="middle" font-size="7.8" fill="#475569">т.к. M{n(t)} = 0 (центрированный БГШ)</text>
+
+  <!-- Card 2 -->
+  <rect x="450" y="82" width="234" height="44" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="567" y="97" text-anchor="middle" font-size="9" font-weight="700" fill="#6d28d9">Дисперсия статистики</text>
+  <text x="567" y="112" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">σ² = M{q² | H₀} = 2E / N₀ = μ²</text>
+  <text x="567" y="123" text-anchor="middle" font-size="7.8" fill="#475569">из R_n(τ) = (N₀/2)·δ(τ)</text>
+
+  <!-- Card 3 -->
+  <rect x="450" y="133" width="234" height="47" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="567" y="148" text-anchor="middle" font-size="9" font-weight="700" fill="#b91c1c">Ложная тревога (правый хвост)</text>
+  <text x="567" y="164" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">α = 1 − Φ( z₀ / √(2E/N₀) )</text>
+  <text x="567" y="175" text-anchor="middle" font-size="7.8" fill="#475569">задаёт порог z₀ по критерию Неймана–Пирсона</text>
+</svg>

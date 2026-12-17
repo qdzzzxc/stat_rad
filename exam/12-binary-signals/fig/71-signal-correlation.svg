@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q71-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#64748b"/>
+    </marker>
+    <marker id="q71-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="q71-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#059669"/>
+    </marker>
+    <marker id="q71-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: p_ош(E/N0) for r_s = -1, 0, +0.5, +1 -->
+  <rect x="8" y="8" width="398" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Влияние rₛ на вероятность ошибки p_ош(E/N₀)</text>
+
+  <!-- Axes: x in [0, 10] -> X = 54 + x*33; log10(p_err) in [-4.5, 0] -> Y = 46 - log10(p)*28 -->
+  <line x1="54" y1="176" x2="394" y2="176" stroke="#64748b" stroke-width="1.2" marker-end="url(#q71-arr)"/>
+  <line x1="54" y1="176" x2="54" y2="36" stroke="#64748b" stroke-width="1.2" marker-end="url(#q71-arr)"/>
+  <text x="352" y="191" font-size="8.8" font-weight="600" fill="#334155">E / N₀</text>
+  <text x="60" y="43" font-size="8.8" font-weight="600" fill="#334155">p_ош</text>
+
+  <!-- Y grid & ticks: 0.5 (y=54.4), 10^-1 (y=74), 10^-2 (y=102), 10^-3 (y=130), 10^-4 (y=158) -->
+  <line x1="54" y1="74" x2="386" y2="74" stroke="#e2e8f0" stroke-width="0.8"/>
+  <line x1="54" y1="102" x2="386" y2="102" stroke="#e2e8f0" stroke-width="0.8"/>
+  <line x1="54" y1="130" x2="386" y2="130" stroke="#e2e8f0" stroke-width="0.8"/>
+  <line x1="54" y1="158" x2="386" y2="158" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="49" y="57" font-size="7.8" fill="#64748b" text-anchor="end">0.5</text>
+  <text x="49" y="77" font-size="7.8" fill="#64748b" text-anchor="end">10⁻¹</text>
+  <text x="49" y="105" font-size="7.8" fill="#64748b" text-anchor="end">10⁻²</text>
+  <text x="49" y="133" font-size="7.8" fill="#64748b" text-anchor="end">10⁻³</text>
+  <text x="49" y="161" font-size="7.8" fill="#64748b" text-anchor="end">10⁻⁴</text>
+
+  <!-- X ticks -->
+  <text x="54" y="188" font-size="7.8" fill="#64748b" text-anchor="middle">0</text>
+  <text x="120" y="188" font-size="7.8" fill="#64748b" text-anchor="middle">2</text>
+  <text x="186" y="188" font-size="7.8" fill="#64748b" text-anchor="middle">4</text>
+  <text x="252" y="188" font-size="7.8" fill="#64748b" text-anchor="middle">6</text>
+  <text x="318" y="188" font-size="7.8" fill="#64748b" text-anchor="middle">8</text>
+  <text x="384" y="188" font-size="7.8" fill="#64748b" text-anchor="middle">10</text>
+
+  <!-- r_s = +1: p_err = 0.5 (constant red dashed) -->
+  <line x1="54" y1="54.4" x2="384" y2="54.4" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="260" y="50" font-size="8.2" font-weight="700" fill="#b91c1c">rₛ = +1 (подобные, p_ош = 0.5)</text>
+
+  <!-- r_s = +0.5: p = 1 - Phi(sqrt(0.5*x))
+       x=0: 0.5 (54,54.4)
+       x=1: 0.240 (87,63.4)
+       x=2: 0.159 (120,68.4)
+       x=4: 0.079 (186,76.9)
+       x=6: 0.042 (252,84.6)
+       x=8: 0.023 (318,92.0)
+       x=10: 0.013 (384,99.0) -->
+  <polyline points="54,54.4 87,63.4 120,68.4 186,76.9 252,84.6 318,92.0 384,99.0" fill="none" stroke="#d97706" stroke-width="2"/>
+  <text x="278" y="84" font-size="8.2" font-weight="700" fill="#b45309">rₛ = +0.5 (rₛ &gt; 0)</text>
+
+  <!-- r_s = 0 (orthogonal): p = 1 - Phi(sqrt(x))
+       x=0: 0.5 (54,54.4)
+       x=1: 0.159 (87,68.4)
+       x=2: 0.079 (120,76.9)
+       x=4: 0.0228 (186,92.0)
+       x=6: 0.0072 (252,106.0)
+       x=8: 0.0023 (318,119.9)
+       x=10: 0.00078 (384,133.0) -->
+  <polyline points="54,54.4 87,68.4 120,76.9 186,92.0 252,106.0 318,119.9 384,133.0" fill="none" stroke="#2563eb" stroke-width="2.1"/>
+  <text x="275" y="138" font-size="8.2" font-weight="700" fill="#1d4ed8">rₛ = 0 (ортогональные)</text>
+
+  <!-- r_s = -1 (antipodal): p = 1 - Phi(sqrt(2x))
+       x=0: 0.5 (54,54.4)
+       x=1: 0.079 (87,76.9)
+       x=2: 0.0228 (120,92.0)
+       x=3: 0.0072 (153,106.0)
+       x=4: 0.0023 (186,119.9)
+       x=5: 0.00078 (219,133.0)
+       x=6: 0.00026 (252,146.3)
+       x=7: 0.00009 (285,159.3)
+       x=8: 0.00003 (318,172.0) -->
+  <polyline points="54,54.4 87,76.9 120,92.0 153,106.0 186,119.9 219,133.0 252,146.3 285,159.3 318,172.0" fill="none" stroke="#059669" stroke-width="2.2"/>
+  <text x="115" y="152" font-size="8.2" font-weight="700" fill="#047857">rₛ = −1 (противополож., ФМ)</text>
+
+  <!-- Right panel: Vector diagram of signal distance d -->
+  <rect x="414" y="8" width="278" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="426" y="25" font-size="10" font-weight="700" fill="#0f172a">Векторная диаграмма: расстояние d</text>
+
+  <!-- Circle of radius R=54 centered at (552, 108) -->
+  <circle cx="552" cy="108" r="54" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="552" cy="108" r="2.2" fill="#475569"/>
+
+  <!-- Reference vector s1 pointing right: (552,108) -> (606,108) -->
+  <line x1="552" y1="108" x2="603" y2="108" stroke="#0f172a" stroke-width="2" marker-end="url(#q71-arr)"/>
+  <text x="611" y="111" font-size="9.2" font-weight="700" fill="#0f172a">s₁</text>
+
+  <!-- Antipodal s0 (r=-1): pointing left (552,108) -> (498,108) -->
+  <line x1="552" y1="108" x2="501" y2="108" stroke="#059669" stroke-width="2" marker-end="url(#q71-arr-g)"/>
+  <text x="476" y="104" font-size="8.4" font-weight="700" fill="#047857">s₀ (r=−1)</text>
+  <text x="476" y="116" font-size="7.8" fill="#047857">d = 2√E</text>
+
+  <!-- Orthogonal s0 (r=0): pointing up (552,108) -> (552,54) -->
+  <line x1="552" y1="108" x2="552" y2="57" stroke="#2563eb" stroke-width="2" marker-end="url(#q71-arr-b)"/>
+  <text x="548" y="47" font-size="8.4" font-weight="700" fill="#1d4ed8" text-anchor="middle">s₀ (r=0)</text>
+  <!-- Chord d for r=0 -->
+  <line x1="552" y1="54" x2="606" y2="108" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="588" y="72" font-size="7.8" fill="#1d4ed8">√(2E)</text>
+
+  <!-- Correlated s0 (r>0, angle 45 deg below): (552,108) -> (590,146) -->
+  <line x1="552" y1="108" x2="588" y2="144" stroke="#d97706" stroke-width="2" marker-end="url(#q71-arr-a)"/>
+  <text x="594" y="153" font-size="8.2" font-weight="700" fill="#b45309">s₀ (r&gt;0)</text>
+  <!-- Chord d for r>0 -->
+  <line x1="590" y1="146" x2="606" y2="108" stroke="#d97706" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="604" y="133" font-size="7.6" fill="#b45309">малое d</text>
+
+  <!-- Formula box at bottom -->
+  <rect x="426" y="166" width="254" height="23" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="553" y="181" font-size="8.6" font-weight="700" fill="#1d4ed8" text-anchor="middle">d² = 2E(1 − rₛ),   rₛ = cos ψ ∈ [−1, 1]</text>
+</svg>

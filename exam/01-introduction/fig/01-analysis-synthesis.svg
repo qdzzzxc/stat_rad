@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q01-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="q01-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#059669"/>
+    </marker>
+    <marker id="q01-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Analysis -->
+  <rect x="8" y="8" width="336" height="174" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="26" font-size="10.5" font-weight="700" fill="#1d4ed8">1. Задача анализа (система известна)</text>
+
+  <!-- Input box -->
+  <rect x="20" y="44" width="84" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="62" y="60" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">Вход ξ(t)</text>
+  <text x="62" y="75" text-anchor="middle" font-size="8.5" fill="#0f172a">ДАНО:</text>
+  <text x="62" y="89" text-anchor="middle" font-size="8.5" fill="#475569">W_ξ, m_ξ, R_ξ, S_ξ</text>
+
+  <!-- Arrow 1 -->
+  <line x1="104" y1="73" x2="128" y2="73" stroke="#2563eb" stroke-width="1.6" marker-end="url(#q01-arr-b)"/>
+
+  <!-- System box -->
+  <rect x="132" y="44" width="84" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="174" y="60" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">Система L</text>
+  <text x="174" y="75" text-anchor="middle" font-size="8.5" fill="#0f172a">ДАНО:</text>
+  <text x="174" y="89" text-anchor="middle" font-size="8.5" fill="#475569">h(t), K(jω), φ(·)</text>
+
+  <!-- Arrow 2 -->
+  <line x1="216" y1="73" x2="240" y2="73" stroke="#2563eb" stroke-width="1.6" marker-end="url(#q01-arr-b)"/>
+
+  <!-- Output box -->
+  <rect x="244" y="44" width="88" height="58" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+  <text x="288" y="60" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b45309">Выход η(t)</text>
+  <text x="288" y="75" text-anchor="middle" font-size="8.5" font-weight="700" fill="#b45309">НАЙТИ:</text>
+  <text x="288" y="89" text-anchor="middle" font-size="8.5" fill="#475569">W_η, m_η, R_η, S_η</text>
+
+  <!-- Equation & Note -->
+  <rect x="20" y="116" width="312" height="52" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="176" y="135" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">η(t) = L[ξ(t)]</text>
+  <text x="176" y="151" text-anchor="middle" font-size="8.5" fill="#475569">Прямая задача: расчёт характеристик выхода</text>
+  <text x="176" y="163" text-anchor="middle" font-size="8.5" fill="#475569">по известным входу и оператору системы</text>
+
+  <!-- Right Panel: Synthesis + Feedback -->
+  <rect x="356" y="8" width="336" height="174" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="368" y="26" font-size="10.5" font-weight="700" fill="#047857">2. Задача синтеза и проверка через анализ</text>
+
+  <!-- Given box -->
+  <rect x="368" y="42" width="120" height="68" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="428" y="57" text-anchor="middle" font-size="9" font-weight="700" fill="#047857">ДАНО:</text>
+  <text x="428" y="71" text-anchor="middle" font-size="8.3" fill="#0f172a">• сигнал S(t) и шум n(t)</text>
+  <text x="428" y="84" text-anchor="middle" font-size="8.3" fill="#0f172a">• взаимодействие (+, ·)</text>
+  <text x="428" y="97" text-anchor="middle" font-size="8.3" fill="#0f172a">• критерий качества</text>
+
+  <!-- Arrow -->
+  <line x1="488" y1="76" x2="514" y2="76" stroke="#059669" stroke-width="1.6" marker-end="url(#q01-arr-g)"/>
+
+  <!-- Black box / Optimal system -->
+  <rect x="518" y="42" width="162" height="68" rx="6" fill="#0f172a" stroke="#059669" stroke-width="1.5"/>
+  <text x="599" y="59" text-anchor="middle" font-size="9.5" font-weight="700" fill="#f8fafc">«Чёрный ящик» L_опт</text>
+  <text x="599" y="74" text-anchor="middle" font-size="8.5" font-weight="700" fill="#34d399">НАЙТИ:</text>
+  <text x="599" y="88" text-anchor="middle" font-size="8.3" fill="#e2e8f0">оптимальное устройство</text>
+  <text x="599" y="100" text-anchor="middle" font-size="8.3" fill="#e2e8f0">(и систему сигналов)</text>
+
+  <!-- Feedback loop: Verification via analysis -->
+  <path d="M 599 110 L 599 128 L 428 128 L 428 115" fill="none" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#q01-arr-a)"/>
+  <rect x="368" y="135" width="312" height="35" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+  <text x="524" y="150" text-anchor="middle" font-size="8.8" font-weight="700" fill="#b45309">Оценка качества синтеза → задача анализа</text>
+  <text x="524" y="163" text-anchor="middle" font-size="8.3" fill="#475569">Расчёт показателей работы найденного L_опт (напр., P_лт и P_по)</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q14-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#475569"/>
+    </marker>
+    <marker id="q14-arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Panel 1: Narrowband -->
+  <rect x="8" y="8" width="220" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="118" y="25" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">1. Узкополосный СП</text>
+
+  <!-- Axes -->
+  <line x1="20" y1="138" x2="216" y2="138" stroke="#475569" stroke-width="1.2" marker-end="url(#q14-arr)"/>
+  <line x1="118" y1="142" x2="118" y2="42" stroke="#475569" stroke-width="1.2" marker-end="url(#q14-arr)"/>
+  <text x="208" y="151" font-size="9" fill="#475569">ω</text>
+  <text x="124" y="48" font-size="9" fill="#475569">S(ω)</text>
+  <text x="115" y="151" font-size="8.5" fill="#475569">0</text>
+
+  <!-- Narrow peaks at -w0 and +w0 -->
+  <path d="M44,138 C52,138 56,56 64,56 C72,56 76,138 84,138" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <path d="M152,138 C160,138 164,56 172,56 C180,56 184,138 192,138" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+
+  <!-- Carrier ticks -->
+  <line x1="64" y1="138" x2="64" y2="56" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <line x1="172" y1="138" x2="172" y2="56" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <text x="53" y="151" font-size="8.5" font-weight="700" fill="#1d4ed8">−ω₀</text>
+  <text x="165" y="151" font-size="8.5" font-weight="700" fill="#1d4ed8">+ω₀</text>
+
+  <!-- Bandwidth bracket -->
+  <line x1="158" y1="92" x2="186" y2="92" stroke="#d97706" stroke-width="1.4"/>
+  <text x="172" y="86" font-size="8" font-weight="700" fill="#b45309" text-anchor="middle">Δω_эф</text>
+
+  <rect x="24" y="160" width="188" height="20" rx="4" fill="#eff6ff"/>
+  <text x="118" y="173" font-size="8.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">Δω_эф ≪ ω₀  (около несущей)</text>
+
+  <!-- Panel 2: Wideband -->
+  <rect x="240" y="8" width="220" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="350" y="25" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">2. Широкополосный СП</text>
+
+  <!-- Axes -->
+  <line x1="252" y1="138" x2="448" y2="138" stroke="#475569" stroke-width="1.2" marker-end="url(#q14-arr)"/>
+  <line x1="350" y1="142" x2="350" y2="42" stroke="#475569" stroke-width="1.2" marker-end="url(#q14-arr)"/>
+  <text x="440" y="151" font-size="9" fill="#475569">ω</text>
+  <text x="356" y="48" font-size="9" fill="#475569">S(ω)</text>
+  <text x="347" y="151" font-size="8.5" fill="#475569">0</text>
+
+  <!-- Wide spectrum -->
+  <path d="M262,138 C276,136 286,66 350,66 C414,66 424,136 438,138" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <!-- Effective width rectangle dashed -->
+  <rect x="296" y="66" width="108" height="72" fill="none" stroke="#d97706" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="350" y="106" font-size="8.5" font-weight="700" fill="#b45309" text-anchor="middle">Δω_эф</text>
+
+  <rect x="256" y="160" width="188" height="20" rx="4" fill="#ecfdf5"/>
+  <text x="350" y="173" font-size="8.5" font-weight="700" fill="#047857" text-anchor="middle">широкая полоса, Δω_эф ~ ω₀</text>
+
+  <!-- Panel 3: White noise + R(tau) -->
+  <rect x="472" y="8" width="220" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="582" y="25" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">3. Белый шум и его R_n(τ)</text>
+
+  <!-- Top sub-plot: S_n(w) = N0/2 -->
+  <line x1="486" y1="92" x2="678" y2="92" stroke="#475569" stroke-width="1.1" marker-end="url(#q14-arr)"/>
+  <line x1="582" y1="95" x2="582" y2="38" stroke="#475569" stroke-width="1.1" marker-end="url(#q14-arr)"/>
+  <text x="671" y="103" font-size="8.5" fill="#475569">ω</text>
+  <text x="587" y="45" font-size="8.5" fill="#475569">S_n(ω)</text>
+
+  <!-- Constant line N0/2 -->
+  <rect x="492" y="58" width="176" height="34" fill="#f5f3ff" stroke="none"/>
+  <line x1="492" y1="58" x2="668" y2="58" stroke="#7c3aed" stroke-width="2"/>
+  <text x="502" y="53" font-size="8.5" font-weight="700" fill="#6d28d9">N₀/2</text>
+  <!-- System band highlight -->
+  <rect x="556" y="58" width="52" height="34" fill="#fffbeb" fill-opacity="0.7" stroke="#d97706" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="582" y="79" font-size="7.5" font-weight="700" fill="#b45309" text-anchor="middle">Δω_сист</text>
+
+  <!-- Bottom sub-plot: R_n(tau) = (N0/2) delta(tau) -->
+  <line x1="486" y1="152" x2="678" y2="152" stroke="#475569" stroke-width="1.1" marker-end="url(#q14-arr)"/>
+  <line x1="582" y1="155" x2="582" y2="108" stroke="#475569" stroke-width="1.1"/>
+  <line x1="582" y1="152" x2="582" y2="112" stroke="#dc2626" stroke-width="2.2" marker-end="url(#q14-arr-r)"/>
+  <text x="671" y="163" font-size="8.5" fill="#475569">τ</text>
+  <text x="590" y="122" font-size="8.5" font-weight="700" fill="#b91c1c">(N₀/2)·δ(τ)</text>
+  <text x="579" y="163" font-size="8" fill="#475569">0</text>
+
+  <rect x="488" y="166" width="188" height="16" rx="4" fill="#fef2f2"/>
+  <text x="582" y="177" font-size="8" font-weight="700" fill="#b91c1c" text-anchor="middle">S_n(ω) = N₀/2  ⇔  R_n(τ) = (N₀/2)δ(τ)</text>
+</svg>

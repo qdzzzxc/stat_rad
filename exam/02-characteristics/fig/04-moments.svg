@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q04-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="q04-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#059669"/>
+    </marker>
+    <marker id="q04-arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Initial vs Central moments -->
+  <rect x="8" y="8" width="388" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Начальные M и центральные μ моментные функции</text>
+
+  <!-- Top track: Initial moments -->
+  <rect x="20" y="36" width="364" height="54" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="30" y="51" font-size="8.8" font-weight="700" fill="#1d4ed8">Начальные:  M_{i₁…iₙ} = M{ x₁^(i₁) · … · xₙ^(iₙ) },  ν = Σ iₖ</text>
+
+  <rect x="30" y="58" width="104" height="24" rx="4" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="82" y="73" text-anchor="middle" font-size="8.3" font-weight="700" fill="#1d4ed8">M₁ = m_x(t₁)</text>
+
+  <rect x="144" y="58" width="110" height="24" rx="4" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="199" y="73" text-anchor="middle" font-size="8.3" font-weight="700" fill="#1d4ed8">M₂ = M{x²(t₁)}</text>
+
+  <rect x="264" y="58" width="110" height="24" rx="4" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="319" y="73" text-anchor="middle" font-size="8.3" font-weight="700" fill="#1d4ed8">M₁₁ = K_x(t₁,t₂)</text>
+
+  <!-- Arrows between tracks -->
+  <line x1="82" y1="90" x2="82" y2="120" stroke="#059669" stroke-width="1.3" marker-end="url(#q04-arr-g)"/>
+  <text x="88" y="109" font-size="7.8" fill="#475569">− m_x</text>
+
+  <line x1="199" y1="90" x2="199" y2="120" stroke="#059669" stroke-width="1.3" marker-end="url(#q04-arr-g)"/>
+  <text x="205" y="109" font-size="7.8" font-weight="700" fill="#047857">− m_x²</text>
+
+  <line x1="319" y1="90" x2="319" y2="120" stroke="#059669" stroke-width="1.3" marker-end="url(#q04-arr-g)"/>
+  <text x="325" y="109" font-size="7.8" font-weight="700" fill="#047857">− m₁m₂</text>
+
+  <!-- Bottom track: Central moments -->
+  <rect x="20" y="123" width="364" height="54" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.1"/>
+  <text x="30" y="138" font-size="8.8" font-weight="700" fill="#047857">Центральные:  μ_{i₁…iₙ} = M{ (x₁−m₁)^(i₁) · … · (xₙ−mₙ)^(iₙ) }</text>
+
+  <rect x="30" y="145" width="104" height="24" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="82" y="160" text-anchor="middle" font-size="8.3" font-weight="700" fill="#047857">μ₁ = 0</text>
+
+  <rect x="144" y="145" width="110" height="24" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="199" y="160" text-anchor="middle" font-size="8.3" font-weight="700" fill="#047857">μ₂ = D_x(t₁)</text>
+
+  <rect x="264" y="145" width="110" height="24" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="319" y="160" text-anchor="middle" font-size="8.3" font-weight="700" fill="#047857">μ₁₁ = R_x(t₁,t₂)</text>
+
+  <!-- Right Panel: Generating property of Q -->
+  <rect x="406" y="8" width="286" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="418" y="25" font-size="10" font-weight="700" fill="#6d28d9">Производящее свойство Q(ju; t)</text>
+
+  <rect x="418" y="38" width="262" height="44" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="549" y="55" text-anchor="middle" font-size="9" font-weight="700" fill="#6d28d9">Разложение в ряд по моментам:</text>
+  <text x="549" y="72" text-anchor="middle" font-size="8.8" fill="#0f172a">Q₁(ju; t) = 1 + ju·M₁ + (ju)²/2!·M₂ + …</text>
+
+  <line x1="549" y1="82" x2="549" y2="106" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#q04-arr-p)"/>
+  <text x="557" y="98" font-size="8" font-weight="700" fill="#6d28d9">дифференцирование в u = 0</text>
+
+  <rect x="418" y="110" width="262" height="65" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="549" y="128" text-anchor="middle" font-size="9.2" font-weight="700" fill="#b45309">M_k(t) = (1 / j^k) · ∂^k Q₁ / ∂u^k |_{u=0}</text>
+  <text x="549" y="146" text-anchor="middle" font-size="8.3" fill="#0f172a">Для n сечений:</text>
+  <text x="549" y="162" text-anchor="middle" font-size="8.3" fill="#475569">M_{i₁…iₙ} = j^(−ν) · ∂^ν Qₙ / (∂u₁^(i₁)…∂uₙ^(iₙ)) |₀</text>
+</svg>

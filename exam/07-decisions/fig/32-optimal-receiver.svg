@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q32-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="q32-arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <rect x="4" y="4" width="692" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="23" font-size="10" font-weight="700" fill="#0f172a">Статистическая схема задачи оптимального радиоприёма</text>
+
+  <!-- Полезный сигнал -->
+  <rect x="18" y="38" width="122" height="28" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="79" y="55" font-size="9.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">Сигнал s(t, λ)</text>
+
+  <!-- Помеха -->
+  <rect x="18" y="74" width="122" height="28" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.3"/>
+  <text x="79" y="91" font-size="9.5" font-weight="700" fill="#b91c1c" text-anchor="middle">Помеха n(t)</text>
+
+  <!-- Стрелки к каналу -->
+  <path d="M 140 52 L 158 52 L 158 65 L 174 65" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q32-arr)"/>
+  <path d="M 140 88 L 158 88 L 158 77 L 174 77" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q32-arr)"/>
+
+  <!-- Взаимодействие -->
+  <rect x="176" y="46" width="144" height="50" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text x="248" y="65" font-size="9.2" font-weight="700" fill="#b45309" text-anchor="middle">Взаимодействие</text>
+  <text x="248" y="83" font-size="9.2" fill="#0f172a" text-anchor="middle">u(t) = F[s(t, λ), n(t)]</text>
+
+  <!-- Стрелка u(t) -->
+  <line x1="320" y1="71" x2="360" y2="71" stroke="#475569" stroke-width="1.4" marker-end="url(#q32-arr)"/>
+  <text x="340" y="63" font-size="9" font-weight="700" fill="#334155" text-anchor="middle">u(t)</text>
+
+  <!-- Оптимальный приёмник -->
+  <rect x="362" y="42" width="176" height="58" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="450" y="64" font-size="10" font-weight="700" fill="#6d28d9" text-anchor="middle">Оптимальный приёмник</text>
+  <text x="450" y="81" font-size="9" fill="#334155" text-anchor="middle">правило Δ(γ | u)</text>
+  <text x="450" y="93" font-size="8" fill="#64748b" text-anchor="middle">потенциальная помехоустойчивость</text>
+
+  <!-- Стрелка к решению -->
+  <line x1="538" y1="71" x2="574" y2="71" stroke="#475569" stroke-width="1.4" marker-end="url(#q32-arr)"/>
+
+  <!-- Решение -->
+  <rect x="576" y="46" width="106" height="50" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="629" y="66" font-size="9.5" font-weight="700" fill="#047857" text-anchor="middle">Решение γ ∈ Γ</text>
+  <text x="629" y="83" font-size="8.5" fill="#334155" text-anchor="middle">H₀ / H₁ или оценка</text>
+
+  <!-- Нижний левый блок: условия -->
+  <rect x="176" y="128" width="234" height="50" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+  <text x="293" y="147" font-size="9.2" font-weight="700" fill="#0f172a" text-anchor="middle">Заданные условия наблюдения</text>
+  <text x="293" y="164" font-size="8.5" fill="#475569" text-anchor="middle">W(s), W(n), способ взаимодействия *</text>
+
+  <!-- Нижний правый блок: критерий -->
+  <rect x="430" y="128" width="252" height="50" rx="7" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="556" y="147" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">Выбранный критерий оптимальности</text>
+  <text x="556" y="164" font-size="8.5" fill="#334155" text-anchor="middle">Байес · Нейман–Пирсон · макс. ОСШ · Вальд</text>
+
+  <!-- Стрелки от условий и критерия к приёмнику -->
+  <path d="M 380 128 L 380 114 L 414 114 L 414 102" fill="none" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4 2" marker-end="url(#q32-arr-p)"/>
+  <path d="M 520 128 L 520 114 L 486 114 L 486 102" fill="none" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4 2" marker-end="url(#q32-arr-p)"/>
+
+  <!-- Замечание слева внизу -->
+  <rect x="18" y="128" width="142" height="50" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="89" y="146" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">Ключевой принцип</text>
+  <text x="89" y="160" font-size="8" fill="#475569" text-anchor="middle">Без указания условий</text>
+  <text x="89" y="171" font-size="8" fill="#475569" text-anchor="middle">и критерия оптимум не задан</text>
+</svg>

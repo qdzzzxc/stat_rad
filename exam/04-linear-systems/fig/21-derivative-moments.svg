@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q21-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="q21-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: R_xi(tau) and R_{xi, xi'}(tau) -->
+  <rect x="6" y="6" width="338" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="24" font-size="10" font-weight="700" fill="#0f172a">1. Входная R_ξ(τ) и взаимная R_ξξ̇(τ) = R'_ξ(τ)</text>
+
+  <!-- Axes left -->
+  <line x1="28" y1="118" x2="328" y2="118" stroke="#475569" stroke-width="1.2" marker-end="url(#q21-arr)"/>
+  <line x1="175" y1="175" x2="175" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q21-arr)"/>
+  <text x="322" y="131" font-size="9.5" fill="#475569">τ</text>
+  <text x="181" y="47" font-size="9.5" fill="#475569">R</text>
+  <text x="165" y="130" font-size="9" fill="#475569">0</text>
+
+  <!-- R_xi(tau) = exp(-x^2) bell curve centered at x=175, base y=118, peak y=54 (height 64) -->
+  <path d="M 45 117.5 C 85 117, 112 108, 132 86 C 148 68, 160 54, 175 54 C 190 54, 202 68, 218 86 C 238 108, 265 117, 305 117.5"
+        fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="208" y="60" font-size="9.5" font-weight="700" fill="#1d4ed8">R_ξ(τ) (чётная)</text>
+  <text x="148" y="52" font-size="8.5" fill="#1d4ed8">D_ξ</text>
+  <circle cx="175" cy="54" r="2.8" fill="#2563eb"/>
+
+  <!-- R_{xi, xi'}(tau) = R'_xi(tau) odd curve: positive for tau<0, 0 at tau=0, negative for tau>0 -->
+  <path d="M 45 118 C 80 117, 105 104, 128 84 C 142 73, 156 88, 175 118 C 194 148, 208 163, 222 152 C 245 132, 270 119, 305 118"
+        fill="none" stroke="#d97706" stroke-width="1.9" stroke-dasharray="5,3"/>
+  <text x="220" y="167" font-size="9" font-weight="700" fill="#b45309">R_ξξ̇(τ) (нечётная)</text>
+
+  <!-- Zero point highlight -->
+  <circle cx="175" cy="118" r="3.8" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+  <rect x="20" y="143" width="136" height="36" rx="5" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="28" y="157" font-size="8.8" font-weight="700" fill="#b91c1c">R_ξξ̇(0) = R'_ξ(0) = 0</text>
+  <text x="28" y="171" font-size="8.2" fill="#7f1d1d">ξ(t) и ξ̇(t) некоррелированы</text>
+  <line x1="156" y1="152" x2="172" y2="122" stroke="#dc2626" stroke-width="1" stroke-dasharray="2,2"/>
+
+  <!-- Right panel: R_{xi'}(tau) = -R''_xi(tau) -->
+  <rect x="356" y="6" width="338" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="368" y="24" font-size="10" font-weight="700" fill="#0f172a">2. Корреляция производной R_ξ̇(τ) = −R''_ξ(τ)</text>
+
+  <!-- Axes right -->
+  <line x1="378" y1="120" x2="678" y2="120" stroke="#475569" stroke-width="1.2" marker-end="url(#q21-arr)"/>
+  <line x1="525" y1="175" x2="525" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q21-arr)"/>
+  <text x="672" y="133" font-size="9.5" fill="#475569">τ</text>
+  <text x="531" y="47" font-size="9.5" fill="#475569">R_ξ̇</text>
+  <text x="515" y="132" font-size="9" fill="#475569">0</text>
+
+  <!-- R_{xi'}(tau) = (1 - 2x^2)exp(-x^2): peak at 525, y=50; zeros at 495, 555; dips at 468, 582 (y=148); tails to 120 -->
+  <path d="M 395 120 C 422 120, 444 148, 466 148 C 482 148, 492 132, 498 112 C 506 82, 514 50, 525 50 C 536 50, 544 82, 552 112 C 558 132, 568 148, 584 148 C 606 148, 628 120, 655 120"
+        fill="none" stroke="#059669" stroke-width="2.3"/>
+  <circle cx="525" cy="50" r="3" fill="#059669"/>
+  <text x="535" y="55" font-size="9" font-weight="700" fill="#047857">D_ξ̇ = −R''_ξ(0)</text>
+
+  <!-- Negative lobe annotation -->
+  <text x="580" y="162" font-size="8.2" fill="#047857">отриц. боковые</text>
+  <text x="580" y="173" font-size="8.2" fill="#047857">лепестки (∫R_ξ̇ dτ = 0)</text>
+
+  <!-- Summary formula badge -->
+  <rect x="368" y="148" width="144" height="33" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="376" y="161" font-size="8.5" font-weight="700" fill="#1d4ed8">m_ξ̇(t) = m'_ξ(t)</text>
+  <text x="376" y="174" font-size="8.3" fill="#1e40af">Стац.: m_ξ̇ = 0</text>
+</svg>

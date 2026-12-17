@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q42-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Левая панель -->
+  <rect x="4" y="4" width="444" height="192" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="16" y="23" font-size="10" font-weight="700" fill="#0f172a">Последовательное накопление l_k(u) между порогами A и B</text>
+
+  <!-- Зоны -->
+  <rect x="48" y="38" width="376" height="28" fill="#ecfdf5"/>
+  <rect x="48" y="66" width="376" height="72" fill="#fffbeb"/>
+  <rect x="48" y="138" width="376" height="30" fill="#eff6ff"/>
+
+  <!-- Линии порогов A и B -->
+  <line x1="48" y1="66" x2="424" y2="66" stroke="#059669" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="41" y="69" font-size="9" font-weight="700" fill="#047857" text-anchor="end">A</text>
+
+  <line x1="48" y1="138" x2="424" y2="138" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="41" y="141" font-size="9" font-weight="700" fill="#1d4ed8" text-anchor="end">B</text>
+
+  <!-- Оси -->
+  <line x1="48" y1="168" x2="432" y2="168" stroke="#475569" stroke-width="1.2" marker-end="url(#q42-arr)"/>
+  <line x1="48" y1="168" x2="48" y2="33" stroke="#475569" stroke-width="1.2" marker-end="url(#q42-arr)"/>
+  <text x="38" y="39" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="end">l_k</text>
+  <text x="434" y="182" font-size="8.6" font-weight="700" fill="#0f172a" text-anchor="end">шаг k</text>
+
+  <!-- Подписи зон справа -->
+  <text x="418" y="55" font-size="8.2" font-weight="700" fill="#047857" text-anchor="end">U₁: принять H₁</text>
+  <text x="418" y="105" font-size="8.2" font-weight="700" fill="#b45309" text-anchor="end">U_неопр: копить</text>
+  <text x="418" y="156" font-size="8.2" font-weight="700" fill="#1d4ed8" text-anchor="end">U₀: принять H₀</text>
+
+  <!-- Траектория 1 (к H1) -->
+  <polyline points="82,102 120,92 158,106 196,84 234,74 272,53" fill="none" stroke="#059669" stroke-width="2"/>
+  <circle cx="82" cy="102" r="2.6" fill="#059669"/>
+  <circle cx="120" cy="92" r="2.6" fill="#059669"/>
+  <circle cx="158" cy="106" r="2.6" fill="#059669"/>
+  <circle cx="196" cy="84" r="2.6" fill="#059669"/>
+  <circle cx="234" cy="74" r="2.6" fill="#059669"/>
+  <circle cx="272" cy="53" r="4.2" fill="#059669" stroke="#ffffff" stroke-width="1.2"/>
+  <line x1="272" y1="57" x2="272" y2="168" stroke="#059669" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+  <text x="272" y="182" font-size="8.3" font-weight="700" fill="#047857" text-anchor="middle">k₁</text>
+  <text x="280" y="51" font-size="8" font-weight="700" fill="#047857">стоп → H₁</text>
+
+  <!-- Траектория 2 (к H0) -->
+  <polyline points="82,106 120,121 158,116 196,133 234,154" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="82" cy="106" r="2.6" fill="#2563eb"/>
+  <circle cx="120" cy="121" r="2.6" fill="#2563eb"/>
+  <circle cx="158" cy="116" r="2.6" fill="#2563eb"/>
+  <circle cx="196" cy="133" r="2.6" fill="#2563eb"/>
+  <circle cx="234" cy="154" r="4.2" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <line x1="234" y1="158" x2="234" y2="168" stroke="#2563eb" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+  <text x="234" y="182" font-size="8.3" font-weight="700" fill="#1d4ed8" text-anchor="middle">k₀</text>
+  <text x="242" y="162" font-size="8" font-weight="700" fill="#1d4ed8">стоп → H₀</text>
+
+  <!-- Правая панель -->
+  <rect x="458" y="4" width="238" height="192" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="470" y="23" font-size="10" font-weight="700" fill="#0f172a">Пороги и смысл критерия Вальда</text>
+
+  <rect x="470" y="34" width="214" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="577" y="49" font-size="8.4" font-weight="700" fill="#1d4ed8" text-anchor="middle">Оценки порогов по заданным α, β:</text>
+  <text x="577" y="67" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="middle">A ≤ (1−β)/α,    B ≥ β/(1−α)</text>
+
+  <rect x="470" y="86" width="214" height="44" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="577" y="101" font-size="8.4" font-weight="700" fill="#6d28d9" text-anchor="middle">Логарифмическая статистика:</text>
+  <text x="577" y="119" font-size="8.6" fill="#0f172a" text-anchor="middle">Z_k = ln l_k = Σ zᵢ   (a = ln A, b = ln B)</text>
+
+  <rect x="470" y="138" width="214" height="48" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="577" y="154" font-size="8.6" font-weight="700" fill="#047857" text-anchor="middle">Минимум среднего времени:</text>
+  <text x="577" y="168" font-size="8.1" fill="#334155" text-anchor="middle">min M{k | H₀} и min M{k | H₁}</text>
+  <text x="577" y="180" font-size="8" fill="#64748b" text-anchor="middle">выигрыш по выборке при тех же α, β</text>
+</svg>

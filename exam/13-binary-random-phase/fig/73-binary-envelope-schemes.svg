@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 215" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q73-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Quadrature correlation discriminator -->
+  <rect x="8" y="8" width="388" height="199" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="24" font-size="10" font-weight="700" fill="#0f172a">1. Квадратурная корреляционная схема</text>
+
+  <!-- Channel 1 background -->
+  <rect x="48" y="31" width="234" height="72" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.9"/>
+  <text x="54" y="42" font-size="7.6" font-weight="700" fill="#1d4ed8">Канал s₁ (огибающая z₁)</text>
+
+  <!-- Channel 0 background -->
+  <rect x="48" y="110" width="234" height="72" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="0.9"/>
+  <text x="54" y="121" font-size="7.6" font-weight="700" fill="#6d28d9">Канал s₀ (огибающая z₀)</text>
+
+  <!-- Input u(t) -->
+  <text x="14" y="110" font-size="9.2" font-weight="700" fill="#0f172a">u(t)</text>
+  <line x1="34" y1="107" x2="42" y2="107" stroke="#475569" stroke-width="1.2"/>
+  <circle cx="42" cy="107" r="2" fill="#475569"/>
+  <!-- Vertical bus for 4 sub-branches -->
+  <line x1="42" y1="54" x2="42" y2="168" stroke="#475569" stroke-width="1.2"/>
+  <line x1="42" y1="54" x2="62" y2="54" stroke="#475569" stroke-width="1.1" marker-end="url(#q73-arr)"/>
+  <line x1="42" y1="86" x2="62" y2="86" stroke="#475569" stroke-width="1.1" marker-end="url(#q73-arr)"/>
+  <line x1="42" y1="133" x2="62" y2="133" stroke="#475569" stroke-width="1.1" marker-end="url(#q73-arr)"/>
+  <line x1="42" y1="165" x2="62" y2="165" stroke="#475569" stroke-width="1.1" marker-end="url(#q73-arr)"/>
+
+  <!-- Ch1 sub1 -->
+  <circle cx="72" cy="54" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="72" y="57" font-size="9.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">×</text>
+  <text x="72" y="44" font-size="7.2" fill="#1d4ed8" text-anchor="middle">s₁</text>
+  <line x1="80" y1="54" x2="92" y2="54" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <rect x="94" y="45" width="32" height="18" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="110" y="57" font-size="8.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">∫₀ᵀ</text>
+  <line x1="126" y1="54" x2="138" y2="54" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <rect x="140" y="45" width="26" height="18" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="153" y="57" font-size="8" font-weight="700" fill="#1d4ed8" text-anchor="middle">Кв</text>
+
+  <!-- Ch1 sub2 -->
+  <circle cx="72" cy="86" r="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="72" y="89" font-size="9.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">×</text>
+  <text x="72" y="101" font-size="7.2" fill="#1d4ed8" text-anchor="middle">ŝ₁</text>
+  <line x1="80" y1="86" x2="92" y2="86" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <rect x="94" y="77" width="32" height="18" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="110" y="89" font-size="8.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">∫₀ᵀ</text>
+  <line x1="126" y1="86" x2="138" y2="86" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <rect x="140" y="77" width="26" height="18" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="153" y="89" font-size="8" font-weight="700" fill="#1d4ed8" text-anchor="middle">Кв</text>
+
+  <!-- Ch1 Sigma + Sqrt -->
+  <polyline points="166,54 196,54 196,60" fill="none" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <polyline points="166,86 196,86 196,80" fill="none" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <circle cx="196" cy="70" r="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="196" y="73.5" font-size="9.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">Σ</text>
+  <line x1="205" y1="70" x2="220" y2="70" stroke="#475569" stroke-width="1.1" marker-end="url(#q73-arr)"/>
+  <rect x="222" y="59" width="26" height="22" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="235" y="73.5" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">√</text>
+  <text x="266" y="65" font-size="8.6" font-weight="700" fill="#1d4ed8">z₁</text>
+
+  <!-- Ch0 sub1 -->
+  <circle cx="72" cy="133" r="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+  <text x="72" y="136" font-size="9.5" font-weight="700" fill="#6d28d9" text-anchor="middle">×</text>
+  <text x="72" y="123" font-size="7.2" fill="#6d28d9" text-anchor="middle">s₀</text>
+  <line x1="80" y1="133" x2="92" y2="133" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <rect x="94" y="124" width="32" height="18" rx="3" fill="#ffffff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="110" y="136" font-size="8.5" font-weight="700" fill="#6d28d9" text-anchor="middle">∫₀ᵀ</text>
+  <line x1="126" y1="133" x2="138" y2="133" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <rect x="140" y="124" width="26" height="18" rx="3" fill="#ffffff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="153" y="136" font-size="8" font-weight="700" fill="#6d28d9" text-anchor="middle">Кв</text>
+
+  <!-- Ch0 sub2 -->
+  <circle cx="72" cy="165" r="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+  <text x="72" y="168" font-size="9.5" font-weight="700" fill="#6d28d9" text-anchor="middle">×</text>
+  <text x="72" y="180" font-size="7.2" fill="#6d28d9" text-anchor="middle">ŝ₀</text>
+  <line x1="80" y1="165" x2="92" y2="165" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <rect x="94" y="156" width="32" height="18" rx="3" fill="#ffffff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="110" y="168" font-size="8.5" font-weight="700" fill="#6d28d9" text-anchor="middle">∫₀ᵀ</text>
+  <line x1="126" y1="165" x2="138" y2="165" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <rect x="140" y="156" width="26" height="18" rx="3" fill="#ffffff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="153" y="168" font-size="8" font-weight="700" fill="#6d28d9" text-anchor="middle">Кв</text>
+
+  <!-- Ch0 Sigma + Sqrt -->
+  <polyline points="166,133 196,133 196,139" fill="none" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <polyline points="166,165 196,165 196,159" fill="none" stroke="#475569" stroke-width="1" marker-end="url(#q73-arr)"/>
+  <circle cx="196" cy="149" r="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+  <text x="196" y="152.5" font-size="9.5" font-weight="700" fill="#6d28d9" text-anchor="middle">Σ</text>
+  <line x1="205" y1="149" x2="220" y2="149" stroke="#475569" stroke-width="1.1" marker-end="url(#q73-arr)"/>
+  <rect x="222" y="138" width="26" height="22" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+  <text x="235" y="152.5" font-size="10" font-weight="700" fill="#6d28d9" text-anchor="middle">√</text>
+  <text x="266" y="144" font-size="8.6" font-weight="700" fill="#6d28d9">z₀</text>
+
+  <!-- Subtractor + PU -->
+  <polyline points="248,70 300,70 300,96" fill="none" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <polyline points="248,149 300,149 300,122" fill="none" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <text x="290" y="93" font-size="9.5" font-weight="700" fill="#047857">+</text>
+  <text x="291" y="132" font-size="10.5" font-weight="700" fill="#b91c1c">−</text>
+  <circle cx="300" cy="109" r="11" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="300" y="113" font-size="10.5" font-weight="700" fill="#047857" text-anchor="middle">Σ</text>
+
+  <line x1="311" y1="109" x2="326" y2="109" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <rect x="328" y="93" width="38" height="32" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="347" y="107" font-size="9" font-weight="700" fill="#b45309" text-anchor="middle">ПУ</text>
+  <text x="347" y="118" font-size="7.4" fill="#b45309" text-anchor="middle">0</text>
+  <line x1="366" y1="109" x2="378" y2="109" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <text x="381" y="106" font-size="8.2" font-weight="700" fill="#1d4ed8">s₁</text>
+  <text x="381" y="117" font-size="8.2" font-weight="700" fill="#6d28d9">s₀</text>
+
+  <text x="20" y="198" font-size="8" fill="#475569">Блоки √ можно опустить (сравнение z₁² ≷ z₀² эквивалентно z₁ ≷ z₀)</text>
+
+  <!-- Right panel: Matched filter + envelope detector discriminator -->
+  <rect x="404" y="8" width="288" height="199" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="416" y="24" font-size="10" font-weight="700" fill="#0f172a">2. Фильтровая схема (СФ + ДО)</text>
+
+  <!-- Input u(t) -->
+  <text x="412" y="108" font-size="9.2" font-weight="700" fill="#0f172a">u(t)</text>
+  <line x1="432" y1="105" x2="444" y2="105" stroke="#475569" stroke-width="1.2"/>
+  <circle cx="444" cy="105" r="2" fill="#475569"/>
+  <polyline points="444,105 444,64 456,64" fill="none" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <polyline points="444,105 444,146 456,146" fill="none" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+
+  <!-- Upper channel: SF1 -> DO -> switch -->
+  <rect x="458" y="48" width="44" height="32" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="480" y="63" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">СФ₁</text>
+  <text x="480" y="74" font-size="7" fill="#1d4ed8" text-anchor="middle">под s₁</text>
+
+  <line x1="502" y1="64" x2="514" y2="64" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <rect x="516" y="48" width="34" height="32" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="533" y="68" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">ДО</text>
+
+  <!-- Switch 1 -->
+  <line x1="550" y1="64" x2="560" y2="64" stroke="#475569" stroke-width="1.2"/>
+  <line x1="560" y1="64" x2="572" y2="56" stroke="#0f172a" stroke-width="1.4"/>
+  <circle cx="560" cy="64" r="1.8" fill="#0f172a"/>
+  <circle cx="574" cy="64" r="1.8" fill="#0f172a"/>
+  <text x="567" y="80" font-size="7.2" fill="#475569" text-anchor="middle">t=T</text>
+  <text x="583" y="59" font-size="8.4" font-weight="700" fill="#1d4ed8">z₁</text>
+
+  <!-- Lower channel: SF0 -> DO -> switch -->
+  <rect x="458" y="130" width="44" height="32" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="480" y="145" font-size="9.2" font-weight="700" fill="#6d28d9" text-anchor="middle">СФ₀</text>
+  <text x="480" y="156" font-size="7" fill="#6d28d9" text-anchor="middle">под s₀</text>
+
+  <line x1="502" y1="146" x2="514" y2="146" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <rect x="516" y="130" width="34" height="32" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="533" y="150" font-size="9.2" font-weight="700" fill="#6d28d9" text-anchor="middle">ДО</text>
+
+  <!-- Switch 0 -->
+  <line x1="550" y1="146" x2="560" y2="146" stroke="#475569" stroke-width="1.2"/>
+  <line x1="560" y1="146" x2="572" y2="138" stroke="#0f172a" stroke-width="1.4"/>
+  <circle cx="560" cy="146" r="1.8" fill="#0f172a"/>
+  <circle cx="574" cy="146" r="1.8" fill="#0f172a"/>
+  <text x="567" y="162" font-size="7.2" fill="#475569" text-anchor="middle">t=T</text>
+  <text x="583" y="141" font-size="8.4" font-weight="700" fill="#6d28d9">z₀</text>
+
+  <!-- Subtractor + PU -->
+  <polyline points="576,64 598,64 598,92" fill="none" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <polyline points="576,146 598,146 598,118" fill="none" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <text x="588" y="88" font-size="9.5" font-weight="700" fill="#047857">+</text>
+  <text x="589" y="128" font-size="10.5" font-weight="700" fill="#b91c1c">−</text>
+  <circle cx="598" cy="105" r="11" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="598" y="109" font-size="10.5" font-weight="700" fill="#047857" text-anchor="middle">Σ</text>
+
+  <line x1="609" y1="105" x2="622" y2="105" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <rect x="624" y="89" width="38" height="32" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="643" y="103" font-size="9" font-weight="700" fill="#b45309" text-anchor="middle">ПУ</text>
+  <text x="643" y="114" font-size="7.4" fill="#b45309" text-anchor="middle">0</text>
+
+  <line x1="662" y1="105" x2="674" y2="105" stroke="#475569" stroke-width="1.2" marker-end="url(#q73-arr)"/>
+  <text x="677" y="102" font-size="8.2" font-weight="700" fill="#1d4ed8">s₁</text>
+  <text x="677" y="113" font-size="8.2" font-weight="700" fill="#6d28d9">s₀</text>
+
+  <text x="416" y="186" font-size="8" fill="#475569">ДО — детектор огибающей; Кв — квадратор.</text>
+  <text x="416" y="198" font-size="8" fill="#475569">Синхронизация по выходу (отсчёт в t = T).</text>
+</svg>

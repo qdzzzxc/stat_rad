@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q77-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#475569"/>
+    </marker>
+    <marker id="q77-arr-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Левая панель: Распределения откликов -->
+  <rect x="5" y="5" width="340" height="185" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="17" y="23" font-size="10" font-weight="700" fill="#0f172a">Плотности откликов (передан сигнал s_l)</text>
+
+  <!-- Оси -->
+  <line x1="22" y1="154" x2="328" y2="154" stroke="#475569" stroke-width="1.2" marker-end="url(#q77-arr)"/>
+  <line x1="112" y1="154" x2="112" y2="38" stroke="#475569" stroke-width="1.1" marker-end="url(#q77-arr)"/>
+  <text x="322" y="168" font-size="9" fill="#334155">q/σ</text>
+  <text x="117" y="45" font-size="9" fill="#334155" font-style="italic">W</text>
+  <text x="112" y="166" text-anchor="middle" font-size="8.5" fill="#475569">0</text>
+
+  <!-- Область успеха для одного шумового канала q_i < q_l -->
+  <path d="M 32,154 C 55,152 75,134 90,94 C 100,66 106,56 112,56 C 118,56 124,66 134,94 C 149,134 169,152 192,154 Z"
+        fill="#fef2f2" opacity="0.7"/>
+
+  <!-- Кривая шумовых каналов (m-1 штук) N(0,1) -->
+  <path d="M 32,154 C 55,152 75,134 90,94 C 100,66 106,56 112,56 C 118,56 124,66 134,94 C 149,134 169,152 192,154"
+        fill="none" stroke="#dc2626" stroke-width="2"/>
+
+  <!-- Кривая сигнального канала (1 штука) N(d,1) -->
+  <path d="M 142,154 C 165,152 185,134 200,94 C 210,66 216,56 222,56 C 228,56 234,66 244,94 C 259,134 279,152 302,154"
+        fill="none" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- Пунктир центра d = sqrt(2E/N0) -->
+  <line x1="222" y1="56" x2="222" y2="154" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="222" y="167" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d4ed8">d = √(2E/N₀)</text>
+
+  <!-- Подписи -->
+  <rect x="16" y="36" width="88" height="30" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.8"/>
+  <text x="60" y="48" text-anchor="middle" font-size="8.2" font-weight="700" fill="#b91c1c">m−1 шумовых</text>
+  <text x="60" y="60" text-anchor="middle" font-size="7.8" fill="#7f1d1d">m = 0, σ = 1</text>
+
+  <rect x="236" y="36" width="98" height="30" rx="4" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+  <text x="285" y="48" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1d4ed8">1 сигнальный</text>
+  <text x="285" y="60" text-anchor="middle" font-size="7.8" fill="#1e3a8a">m = d, σ = 1</text>
+
+  <!-- Условие правильного приёма -->
+  <rect x="30" y="172" width="290" height="14" rx="3" fill="#ecfdf5"/>
+  <text x="175" y="182" text-anchor="middle" font-size="8" font-weight="700" fill="#047857">Правильный приём: все (m−1) шумовых qᵢ &lt; q_l → Φᵐ⁻¹(q_l/σ)</text>
+
+  <!-- Правая панель: Кривые P_ош(E_б/N0) для разных m -->
+  <rect x="355" y="5" width="340" height="185" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="367" y="23" font-size="10" font-weight="700" fill="#0f172a">P_ош(E_Б/N₀) для m = 2, 4, 8, 16 (орт. сигналы)</text>
+
+  <!-- Сетка -->
+  <g stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="2,2">
+    <line x1="398" y1="65" x2="678" y2="65"/>
+    <line x1="398" y1="88" x2="678" y2="88"/>
+    <line x1="398" y1="111" x2="678" y2="111"/>
+    <line x1="398" y1="134" x2="678" y2="134"/>
+    <line x1="433" y1="42" x2="433" y2="158"/>
+    <line x1="503" y1="42" x2="503" y2="158"/>
+    <line x1="573" y1="42" x2="573" y2="158"/>
+    <line x1="643" y1="42" x2="643" y2="158"/>
+  </g>
+
+  <!-- Предел Шеннона -1.6 дБ -->
+  <line x1="406" y1="40" x2="406" y2="158" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="410" y="51" font-size="7.5" font-weight="700" fill="#b91c1c">−1,6 дБ</text>
+  <text x="410" y="60" font-size="7.2" fill="#991b1b">(m→∞)</text>
+
+  <!-- Оси правой панели -->
+  <line x1="398" y1="158" x2="682" y2="158" stroke="#475569" stroke-width="1.2" marker-end="url(#q77-arr)"/>
+  <line x1="398" y1="158" x2="398" y2="36" stroke="#475569" stroke-width="1.2" marker-end="url(#q77-arr)"/>
+
+  <!-- Деления Y -->
+  <text x="394" y="45" text-anchor="end" font-size="8" fill="#475569">10⁰</text>
+  <text x="394" y="68" text-anchor="end" font-size="8" fill="#475569">10⁻¹</text>
+  <text x="394" y="91" text-anchor="end" font-size="8" fill="#475569">10⁻²</text>
+  <text x="394" y="114" text-anchor="end" font-size="8" fill="#475569">10⁻³</text>
+  <text x="394" y="137" text-anchor="end" font-size="8" fill="#475569">10⁻⁴</text>
+  <text x="394" y="160" text-anchor="end" font-size="8" fill="#475569">10⁻⁵</text>
+
+  <!-- Деления X: -2..14 дБ (шаг 17.5 px/дБ, 0 дБ = 433) -->
+  <text x="433" y="170" text-anchor="middle" font-size="8" fill="#475569">0</text>
+  <text x="503" y="170" text-anchor="middle" font-size="8" fill="#475569">4</text>
+  <text x="573" y="170" text-anchor="middle" font-size="8" fill="#475569">8</text>
+  <text x="643" y="170" text-anchor="middle" font-size="8" fill="#475569">12</text>
+  <text x="678" y="182" text-anchor="end" font-size="8.5" fill="#334155">E_Б/N₀, дБ (E_Б = E/log₂m)</text>
+
+  <!-- m = 2 (фиолетовый) -->
+  <path d="M 433,61 C 490,67 550,82 598,108 C 626,125 645,143 658,158"
+        fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="652" y="140" font-size="8" font-weight="700" fill="#6d28d9">m=2</text>
+
+  <!-- m = 4 (янтарный) -->
+  <path d="M 433,57 C 482,64 528,82 566,112 C 585,129 600,145 610,158"
+        fill="none" stroke="#d97706" stroke-width="1.8"/>
+  <text x="606" y="138" font-size="8" font-weight="700" fill="#b45309">m=4</text>
+
+  <!-- m = 8 (зелёный) -->
+  <path d="M 433,54 C 474,62 512,82 544,114 C 560,131 572,146 581,158"
+        fill="none" stroke="#059669" stroke-width="1.8"/>
+  <text x="573" y="128" font-size="8" font-weight="700" fill="#047857">m=8</text>
+
+  <!-- m = 16 (синий) -->
+  <path d="M 433,51 C 468,60 498,82 526,116 C 540,134 550,147 558,158"
+        fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="515" y="148" font-size="8" font-weight="700" fill="#1d4ed8">m=16</text>
+
+  <!-- Стрелка роста m -->
+  <line x1="636" y1="68" x2="554" y2="68" stroke="#059669" stroke-width="1.3" marker-end="url(#q77-arr-g)"/>
+  <text x="595" y="63" text-anchor="middle" font-size="8" font-weight="700" fill="#047857">рост m</text>
+</svg>

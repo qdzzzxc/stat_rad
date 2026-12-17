@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q22-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Input PSD S_xi(w) and |K(jw)|^2 = w^2 -->
+  <rect x="6" y="6" width="338" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="24" font-size="10" font-weight="700" fill="#0f172a">1. Входная СПМ S_ξ(ω) и множитель ω²</text>
+
+  <!-- Axes left -->
+  <line x1="28" y1="158" x2="328" y2="158" stroke="#475569" stroke-width="1.2" marker-end="url(#q22-arr)"/>
+  <line x1="175" y1="172" x2="175" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q22-arr)"/>
+  <text x="320" y="171" font-size="9.5" fill="#475569">ω</text>
+  <text x="181" y="47" font-size="9.5" fill="#475569">S_ξ, ω²</text>
+  <text x="165" y="170" font-size="9" fill="#475569">0</text>
+
+  <!-- S_xi(w) bell curve -->
+  <path d="M 38 156 C 72 155, 102 146, 126 112 C 144 86, 158 60, 175 60 C 192 60, 206 86, 224 112 C 248 146, 278 155, 312 156"
+        fill="#eff6ff" fill-opacity="0.7" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="118" y="55" font-size="9.5" font-weight="700" fill="#1d4ed8">S_ξ(ω)</text>
+
+  <!-- Parabola |K(jw)|^2 = w^2 -->
+  <path d="M 88 46 Q 175 270 262 46" fill="none" stroke="#d97706" stroke-width="1.9" stroke-dasharray="5,3"/>
+  <text x="242" y="58" font-size="9.5" font-weight="700" fill="#b45309">|K(jω)|² = ω²</text>
+
+  <!-- Multiplier badge -->
+  <rect x="20" y="42" width="84" height="30" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+  <text x="28" y="55" font-size="8.5" font-weight="700" fill="#b45309">K(jω) = jω</text>
+  <text x="28" y="67" font-size="8" fill="#92400e">дифференциатор</text>
+
+  <!-- Right panel: Output PSD S_eta(w) = w^2 S_xi(w) -->
+  <rect x="356" y="6" width="338" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="368" y="24" font-size="10" font-weight="700" fill="#0f172a">2. Выходная СПМ S_η(ω) = ω² S_ξ(ω)</text>
+
+  <!-- Axes right -->
+  <line x1="378" y1="158" x2="678" y2="158" stroke="#475569" stroke-width="1.2" marker-end="url(#q22-arr)"/>
+  <line x1="525" y1="172" x2="525" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q22-arr)"/>
+  <text x="670" y="171" font-size="9.5" fill="#475569">ω</text>
+  <text x="531" y="47" font-size="9.5" fill="#475569">S_η</text>
+  <text x="515" y="170" font-size="9" fill="#475569">0</text>
+
+  <!-- Ghost input S_xi(w) for reference -->
+  <path d="M 388 156 C 422 155, 452 146, 476 112 C 494 86, 508 66, 525 66 C 542 66, 556 86, 574 112 C 598 146, 628 155, 662 156"
+        fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+  <!-- Output S_eta(w) = w^2 S_xi(w): zero at w=0, two peaks at +-w_m -->
+  <path d="M 384 155 C 406 146, 428 112, 452 72 C 464 52, 478 62, 492 104 C 504 140, 514 158, 525 158 C 536 158, 546 140, 558 104 C 572 62, 586 52, 598 72 C 622 112, 644 146, 666 155"
+        fill="#ecfdf5" fill-opacity="0.75" stroke="#059669" stroke-width="2.3"/>
+
+  <!-- Zero at DC -->
+  <circle cx="525" cy="158" r="3.5" fill="#dc2626" stroke="#ffffff" stroke-width="1"/>
+  <rect x="478" y="114" width="94" height="24" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="485" y="129" font-size="8.5" font-weight="700" fill="#b91c1c">S_η(0) = 0 (НЧ↓)</text>
+  <line x1="525" y1="138" x2="525" y2="154" stroke="#dc2626" stroke-width="1"/>
+
+  <!-- HF boost label -->
+  <rect x="576" y="42" width="108" height="32" rx="5" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="583" y="55" font-size="8.5" font-weight="700" fill="#047857">Подъём ВЧ</text>
+  <text x="583" y="68" font-size="8" fill="#065f46">Для D_η &lt; ∞: p &gt; 3</text>
+</svg>

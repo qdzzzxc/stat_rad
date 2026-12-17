@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 202" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q59-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Derivation of max SNR -->
+  <rect x="6" y="6" width="348" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="23" font-size="10" font-weight="700" fill="#0f172a">Вывод максимального ОСШ на выходе СФ</text>
+
+  <!-- Box 1: Signal peak -->
+  <rect x="16" y="34" width="158" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="95" y="48" font-size="8.6" font-weight="700" fill="#1d4ed8" text-anchor="middle">Пик сигнала в t = t₀</text>
+  <text x="95" y="62" font-size="8.2" fill="#0f172a" text-anchor="middle">s_вых(t₀) = (C/2π)∫|S|²dω</text>
+  <text x="95" y="75" font-size="8.8" font-weight="700" fill="#1d4ed8" text-anchor="middle">= C·E</text>
+
+  <!-- Box 2: Noise variance -->
+  <rect x="184" y="34" width="160" height="48" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="264" y="48" font-size="8.6" font-weight="700" fill="#b91c1c" text-anchor="middle">Дисперсия шума (БГШ)</text>
+  <text x="264" y="62" font-size="8.2" fill="#0f172a" text-anchor="middle">σ²_n = (N₀/4π)∫C²|S|²dω</text>
+  <text x="264" y="75" font-size="8.8" font-weight="700" fill="#b91c1c" text-anchor="middle">= C²·N₀·E / 2</text>
+
+  <!-- Arrows down -->
+  <line x1="95" y1="82" x2="152" y2="104" stroke="#475569" stroke-width="1.2" marker-end="url(#q59-arr)"/>
+  <line x1="264" y1="82" x2="208" y2="104" stroke="#475569" stroke-width="1.2" marker-end="url(#q59-arr)"/>
+
+  <!-- Result box -->
+  <rect x="24" y="106" width="312" height="44" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="180" y="124" font-size="9.5" font-weight="700" fill="#047857" text-anchor="middle">ρ_вых,max = s²_вых(t₀) / σ²_n,вых</text>
+  <text x="180" y="141" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">= (C²E²) / (C²N₀E / 2) = 2E / N₀</text>
+
+  <!-- Footer note -->
+  <rect x="24" y="158" width="312" height="28" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="180" y="170" font-size="8.2" font-weight="700" fill="#6d28d9" text-anchor="middle">Коэффициент C сокращается</text>
+  <text x="180" y="181" font-size="8" fill="#0f172a" text-anchor="middle">По мощности: ρ = 2E/N₀  |  По амплитуде: d = √(2E/N₀)</text>
+
+  <!-- Right panel: Invariance to waveform shape -->
+  <rect x="364" y="6" width="330" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="376" y="23" font-size="10" font-weight="700" fill="#0f172a">Зависимость ρ_max только от E и N₀ (не от формы)</text>
+
+  <!-- Three different signals with same energy E -->
+  <!-- Signal 1: rect -->
+  <rect x="376" y="33" width="76" height="36" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M384,61 L396,61 L396,42 L432,42 L432,61 L444,61" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="414" y="67" font-size="7.5" fill="#475569" text-anchor="middle">прямоуг.</text>
+
+  <!-- Signal 2: triangle -->
+  <rect x="462" y="33" width="76" height="36" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M470,61 L500,39 L530,61" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="500" y="67" font-size="7.5" fill="#475569" text-anchor="middle">треугольн.</text>
+
+  <!-- Signal 3: RF burst -->
+  <rect x="548" y="33" width="76" height="36" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M554,51 Q560,39 566,51 Q572,63 578,51 Q584,39 590,51 Q596,63 602,51 Q608,39 614,51" fill="none" stroke="#d97706" stroke-width="1.5"/>
+  <text x="586" y="67" font-size="7.5" fill="#475569" text-anchor="middle">радиоимп.</text>
+
+  <!-- Equal energy badge -->
+  <rect x="632" y="36" width="52" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.1"/>
+  <text x="658" y="49" font-size="8.2" font-weight="700" fill="#047857" text-anchor="middle">E₁=E₂=E₃</text>
+  <text x="658" y="60" font-size="8.2" font-weight="700" fill="#047857" text-anchor="middle">= E</text>
+
+  <!-- Plot rho_max(E) -->
+  <line x1="398" y1="172" x2="674" y2="172" stroke="#475569" stroke-width="1.1" marker-end="url(#q59-arr)"/>
+  <line x1="406" y1="178" x2="406" y2="84" stroke="#475569" stroke-width="1.1" marker-end="url(#q59-arr)"/>
+  <text x="398" y="88" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="end">ρ_max</text>
+  <text x="670" y="184" font-size="8.8" font-weight="700" fill="#0f172a">E</text>
+
+  <!-- Line 1: smaller N0 (steeper) -->
+  <line x1="406" y1="172" x2="636" y2="90" stroke="#059669" stroke-width="2"/>
+  <text x="608" y="92" font-size="8.2" font-weight="700" fill="#047857">малый шум N₀₁</text>
+  <!-- Line 2: larger N0 (gentler) -->
+  <line x1="406" y1="172" x2="656" y2="132" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="616" y="150" font-size="8.2" font-weight="700" fill="#b45309">больший N₀₂</text>
+
+  <!-- Highlighted point E -> same rho_max for all 3 shapes -->
+  <line x1="526" y1="129" x2="526" y2="172" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="406" y1="129" x2="526" y2="129" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <circle cx="526" cy="129" r="3.5" fill="#2563eb"/>
+  <text x="526" y="185" font-size="8.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">E</text>
+  <text x="412" y="124" font-size="8.2" font-weight="700" fill="#1d4ed8">2E/N₀₁ (одинаково для всех форм)</text>
+</svg>

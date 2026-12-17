@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q31-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="q31-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Top strip: Block diagram of NINO (LIS - BNE - LIS) -->
+  <rect x="6" y="6" width="688" height="52" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="21" font-size="9.5" font-weight="700" fill="#0f172a">Типовая структура нелинейного инерционного устройства (НИС / НИНУ) и модель СДУ</text>
+
+  <text x="20" y="44" font-size="9" font-weight="700" fill="#1d4ed8">ξ(t)</text>
+  <line x1="44" y1="40" x2="72" y2="40" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q31-arr-b)"/>
+
+  <rect x="75" y="27" width="82" height="25" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="89" y="43" font-size="8.5" font-weight="700" fill="#1d4ed8">ЛИС₁ (h₁)</text>
+  <line x1="157" y1="40" x2="180" y2="40" stroke="#475569" stroke-width="1.3" marker-end="url(#q31-arr)"/>
+
+  <rect x="183" y="27" width="90" height="25" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="195" y="43" font-size="8.5" font-weight="700" fill="#b45309">БНЭ φ(·)</text>
+  <line x1="273" y1="40" x2="296" y2="40" stroke="#475569" stroke-width="1.3" marker-end="url(#q31-arr)"/>
+
+  <rect x="299" y="27" width="82" height="25" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="313" y="43" font-size="8.5" font-weight="700" fill="#1d4ed8">ЛИС₂ (h₂)</text>
+  <line x1="381" y1="40" x2="406" y2="40" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q31-arr-b)"/>
+  <text x="410" y="44" font-size="9" font-weight="700" fill="#047857">η(t)</text>
+
+  <!-- SDE box on right of top strip -->
+  <rect x="448" y="25" width="234" height="27" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="458" y="42" font-size="8.8" font-weight="700" fill="#6d28d9">СДУ:  η̇(t) = g(η) + f(ξ, η, t)</text>
+
+  <!-- Bottom panel: Decision map of analysis methods -->
+  <rect x="6" y="66" width="688" height="133" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="83" font-size="10" font-weight="700" fill="#0f172a">Карта методов анализа НИС в зависимости от силы воздействия (σ_η / η₀) и инерционности (T_сист / T_к)</text>
+
+  <!-- Branch 1: Weak input -->
+  <rect x="18" y="95" width="154" height="94" rx="7" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="27" y="111" font-size="9" font-weight="700" fill="#1d4ed8">1. Малое воздействие</text>
+  <text x="27" y="125" font-size="8.5" font-weight="700" fill="#1e40af">Условие: σ_η ≪ η₀</text>
+  <line x1="26" y1="132" x2="164" y2="132" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="27" y="146" font-size="8.4" font-weight="700" fill="#0f172a">Метод линеаризации</text>
+  <text x="27" y="159" font-size="8" fill="#334155">Ряд Тейлора около η₀,</text>
+  <text x="27" y="171" font-size="8" fill="#334155">метод малого параметра.</text>
+  <text x="27" y="183" font-size="7.8" fill="#1d4ed8">→ линейное СДУ для Δη</text>
+
+  <!-- Branch 2: Strong slow input -->
+  <rect x="186" y="95" width="156" height="94" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="195" y="111" font-size="9" font-weight="700" fill="#047857">2. Сильное, медленное</text>
+  <text x="195" y="125" font-size="8.5" font-weight="700" fill="#065f46">Условие: T_сист ≪ T_к</text>
+  <line x1="194" y1="132" x2="334" y2="132" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="195" y="146" font-size="8.4" font-weight="700" fill="#0f172a">Квазистатический</text>
+  <text x="195" y="159" font-size="8" fill="#334155">Пренебрегают η̇(t) ≈ 0,</text>
+  <text x="195" y="171" font-size="8" fill="#334155">сведение к БНЭ (ННС).</text>
+  <text x="195" y="183" font-size="7.8" fill="#047857">→ мгновенное y = φ(x)</text>
+
+  <!-- Branch 3: Strong fast input -->
+  <rect x="356" y="95" width="158" height="94" rx="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="365" y="111" font-size="9" font-weight="700" fill="#6d28d9">3. Сильное, быстрое</text>
+  <text x="365" y="125" font-size="8.5" font-weight="700" fill="#5b21b6">Условие: T_сист ≫ T_к</text>
+  <line x1="364" y1="132" x2="506" y2="132" stroke="#ddd6fe" stroke-width="1"/>
+  <text x="365" y="146" font-size="8.4" font-weight="700" fill="#0f172a">Марковские процессы</text>
+  <text x="365" y="159" font-size="8" fill="#334155">Вход ≈ белый шум;</text>
+  <text x="365" y="171" font-size="8" fill="#334155">ур-е Фоккера–Планка</text>
+  <text x="365" y="183" font-size="7.8" fill="#6d28d9">→ W(η, t), нормализация</text>
+
+  <!-- Branch 4: Comparable times -->
+  <rect x="528" y="95" width="154" height="94" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text x="537" y="111" font-size="9" font-weight="700" fill="#b45309">4. Соизмеримые времена</text>
+  <text x="537" y="125" font-size="8.5" font-weight="700" fill="#92400e">Условие: T_сист ≈ T_к</text>
+  <line x1="536" y1="132" x2="674" y2="132" stroke="#fde68a" stroke-width="1"/>
+  <text x="537" y="146" font-size="8.4" font-weight="700" fill="#0f172a">Приближ. методы</text>
+  <text x="537" y="159" font-size="8" fill="#334155">Стат. линеаризация,</text>
+  <text x="537" y="171" font-size="8" fill="#334155">метод огибающих,</text>
+  <text x="537" y="183" font-size="7.8" fill="#b45309">→ моментные / Монте-Карло</text>
+</svg>

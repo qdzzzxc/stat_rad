@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 198" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q47-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="q47-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="q47-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+    <marker id="q47-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Block diagram of Wald sequential detector -->
+  <rect x="4" y="4" width="322" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="165" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Блок-схема последовательного обнаружителя</text>
+
+  <!-- Input u_k -->
+  <text x="24" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">u_k</text>
+  <line x1="38" y1="84" x2="62" y2="84" stroke="#475569" stroke-width="1.4" marker-end="url(#q47-arr)"/>
+
+  <!-- Accumulator block -->
+  <rect x="66" y="60" width="84" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="108" y="77" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1d4ed8">Накопитель</text>
+  <text x="108" y="90" text-anchor="middle" font-size="8.2" fill="#334155">l_k или Z_k</text>
+  <text x="108" y="102" text-anchor="middle" font-size="7.8" fill="#64748b">Z_k = Σ z_i</text>
+
+  <line x1="150" y1="84" x2="174" y2="84" stroke="#475569" stroke-width="1.4" marker-end="url(#q47-arr)"/>
+
+  <!-- Two-threshold PU -->
+  <rect x="178" y="54" width="70" height="60" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="213" y="72" text-anchor="middle" font-size="8.8" font-weight="700" fill="#6d28d9">2-порог.</text>
+  <text x="213" y="85" text-anchor="middle" font-size="8.8" font-weight="700" fill="#6d28d9">ПУ</text>
+  <text x="213" y="101" text-anchor="middle" font-size="8" fill="#334155">A и B</text>
+
+  <!-- Output H1 -->
+  <line x1="248" y1="65" x2="274" y2="65" stroke="#059669" stroke-width="1.3" marker-end="url(#q47-arr-g)"/>
+  <rect x="277" y="52" width="42" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="298" y="64" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">H₁</text>
+  <text x="298" y="74" text-anchor="middle" font-size="7.2" fill="#047857">l ≥ A</text>
+
+  <!-- Output H0 -->
+  <line x1="248" y1="103" x2="274" y2="103" stroke="#2563eb" stroke-width="1.3" marker-end="url(#q47-arr-b)"/>
+  <rect x="277" y="90" width="42" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="298" y="102" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d4ed8">H₀</text>
+  <text x="298" y="112" text-anchor="middle" font-size="7.2" fill="#1d4ed8">l ≤ B</text>
+
+  <!-- Feedback loop (continue) -->
+  <path d="M 213 114 L 213 148 L 108 148 L 108 112" fill="none" stroke="#d97706" stroke-width="1.4" marker-end="url(#q47-arr-a)"/>
+  <rect x="118" y="136" width="88" height="22" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+  <text x="162" y="150" text-anchor="middle" font-size="8" font-weight="700" fill="#b45309">B &lt; l_k &lt; A</text>
+  <text x="162" y="172" text-anchor="middle" font-size="8.2" fill="#92400e">продолжить: взять отсчёт u_{k+1}</text>
+
+  <!-- Right panel: Trajectory and 3 zones -->
+  <rect x="336" y="4" width="360" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="516" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Траектория Z_k = ln l_k и три области решений</text>
+
+  <!-- Zone bands -->
+  <rect x="372" y="32" width="308" height="32" fill="#ecfdf5"/>
+  <rect x="372" y="64" width="308" height="72" fill="#fffbeb"/>
+  <rect x="372" y="136" width="308" height="32" fill="#eff6ff"/>
+
+  <!-- Zone labels on right -->
+  <text x="674" y="47" text-anchor="end" font-size="8.5" font-weight="700" fill="#047857">U₁: принять H₁ (стоп)</text>
+  <text x="674" y="103" text-anchor="end" font-size="8.2" font-weight="700" fill="#b45309">U_неопр: продолжить</text>
+  <text x="674" y="155" text-anchor="end" font-size="8.5" font-weight="700" fill="#1d4ed8">U₀: принять H₀ (стоп)</text>
+
+  <!-- Threshold lines -->
+  <line x1="372" y1="64" x2="680" y2="64" stroke="#059669" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="368" y="67" text-anchor="end" font-size="8.8" font-weight="700" fill="#047857">ln A</text>
+
+  <line x1="372" y1="100" x2="680" y2="100" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2 3"/>
+  <text x="368" y="103" text-anchor="end" font-size="8.5" fill="#64748b">0</text>
+
+  <line x1="372" y1="136" x2="680" y2="136" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="368" y="139" text-anchor="end" font-size="8.8" font-weight="700" fill="#1d4ed8">ln B</text>
+
+  <!-- Axes -->
+  <line x1="372" y1="170" x2="684" y2="170" stroke="#475569" stroke-width="1.2" marker-end="url(#q47-arr)"/>
+  <line x1="372" y1="172" x2="372" y2="30" stroke="#475569" stroke-width="1.2" marker-end="url(#q47-arr)"/>
+  <text x="687" y="174" font-size="9" font-weight="700" fill="#334155">k</text>
+  <text x="378" y="38" font-size="8.5" font-weight="700" fill="#334155">Z_k</text>
+
+  <!-- Trajectory 1 (H1 true -> hits ln A) -->
+  <polyline points="372,100 398,92 424,96 450,82 476,86 502,71 528,58" fill="none" stroke="#059669" stroke-width="2"/>
+  <circle cx="528" cy="58" r="3.5" fill="#059669"/>
+  <line x1="528" y1="62" x2="528" y2="170" stroke="#059669" stroke-width="0.9" stroke-dasharray="2 2"/>
+  <text x="528" y="182" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">n₁</text>
+  <text x="534" y="54" font-size="8" font-weight="700" fill="#047857">Стоп (H₁)</text>
+
+  <!-- Trajectory 2 (H0 true -> hits ln B) -->
+  <polyline points="372,100 398,108 424,104 450,118 476,126 502,122 528,131 554,142" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="554" cy="142" r="3.5" fill="#2563eb"/>
+  <line x1="554" y1="145" x2="554" y2="170" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="2 2"/>
+  <text x="554" y="182" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d4ed8">n₀</text>
+  <text x="560" y="150" font-size="8" font-weight="700" fill="#1d4ed8">Стоп (H₀)</text>
+</svg>

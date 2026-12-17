@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 202" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q56-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Top panel: Matched filter detector scheme -->
+  <rect x="6" y="6" width="688" height="72" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="22" font-size="10" font-weight="700" fill="#0f172a">Структурная схема обнаружителя на согласованном фильтре (синхронизация по выходу)</text>
+
+  <!-- Input -->
+  <text x="18" y="43" font-size="9" font-weight="700" fill="#0f172a">u(t) = θs(t)+n(t)</text>
+  <line x1="18" y1="50" x2="130" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q56-arr)"/>
+
+  <!-- Matched Filter block -->
+  <rect x="132" y="32" width="166" height="36" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="215" y="47" font-size="9.2" font-weight="700" fill="#1d4ed8" text-anchor="middle">Согласованный фильтр</text>
+  <text x="215" y="60" font-size="8.5" fill="#0f172a" text-anchor="middle">h(t) = C·s(t₀ − t)</text>
+
+  <!-- Arrow to sampler -->
+  <line x1="298" y1="50" x2="362" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q56-arr)"/>
+  <text x="330" y="43" font-size="8.5" fill="#475569" text-anchor="middle">u_вых(t)</text>
+
+  <!-- Sampler -->
+  <rect x="364" y="34" width="96" height="32" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="412" y="48" font-size="8.6" font-weight="700" fill="#6d28d9" text-anchor="middle">Отсчёт в t = t₀</text>
+  <text x="412" y="60" font-size="8" fill="#0f172a" text-anchor="middle">(t₀ = T)</text>
+
+  <!-- Arrow to PU -->
+  <line x1="460" y1="50" x2="508" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q56-arr)"/>
+  <text x="484" y="43" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">q</text>
+
+  <!-- PU -->
+  <rect x="510" y="33" width="94" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="557" y="48" font-size="9" font-weight="700" fill="#047857" text-anchor="middle">ПУ (порог z₀)</text>
+  <text x="557" y="60" font-size="8.2" fill="#0f172a" text-anchor="middle">u_вых(t₀) ≷ z₀</text>
+
+  <!-- Decision -->
+  <line x1="604" y1="50" x2="642" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q56-arr)"/>
+  <text x="648" y="46" font-size="9" font-weight="700" fill="#047857">γ₁ (H₁)</text>
+  <text x="648" y="59" font-size="9" font-weight="700" fill="#475569">γ₀ (H₀)</text>
+
+  <!-- Bottom left panel: Input pulse -->
+  <rect x="6" y="86" width="290" height="110" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="103" font-size="9.5" font-weight="700" fill="#0f172a">Входной импульс s(t) и ИХ h(t)</text>
+
+  <line x1="26" y1="174" x2="278" y2="174" stroke="#475569" stroke-width="1.1" marker-end="url(#q56-arr)"/>
+  <line x1="48" y1="184" x2="48" y2="114" stroke="#475569" stroke-width="1.1" marker-end="url(#q56-arr)"/>
+  <!-- Rectangular pulse s(t) on [0, T] -->
+  <path d="M48,174 L48,130 L176,130 L176,174" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="112" y="150" font-size="9" font-weight="700" fill="#1d4ed8" text-anchor="middle">s(t) = A</text>
+  <text x="112" y="163" font-size="8.2" fill="#475569" text-anchor="middle">h(t) = C·s(T−t)</text>
+  <text x="48" y="187" font-size="8.5" fill="#475569" text-anchor="middle">0</text>
+  <text x="176" y="187" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">T</text>
+  <text x="272" y="186" font-size="8.5" fill="#475569">t</text>
+  <text x="38" y="133" font-size="8.5" fill="#2563eb" text-anchor="end">A</text>
+
+  <!-- Bottom right panel: Matched filter output (ACF) -->
+  <rect x="306" y="86" width="388" height="110" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="318" y="103" font-size="9.5" font-weight="700" fill="#0f172a">Отклик СФ — автокорреляционная функция s_вых(t) = C·R_s(t − t₀)</text>
+
+  <line x1="332" y1="174" x2="674" y2="174" stroke="#475569" stroke-width="1.1" marker-end="url(#q56-arr)"/>
+  <line x1="354" y1="184" x2="354" y2="112" stroke="#475569" stroke-width="1.1" marker-end="url(#q56-arr)"/>
+
+  <!-- Threshold line -->
+  <line x1="354" y1="142" x2="656" y2="142" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <text x="660" y="145" font-size="8.5" font-weight="700" fill="#dc2626">z₀</text>
+
+  <!-- Triangular ACF response peaking at t0=T (x=484) -->
+  <path d="M354,174 L484,118 L614,174 Z" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <!-- Noisy output overlay -->
+  <polyline points="354,176 374,167 394,161 414,148 434,144 454,132 470,127 484,116 498,128 514,135 534,145 554,151 574,162 594,169 614,176 634,172 652,177" fill="none" stroke="#64748b" stroke-width="1.1" stroke-dasharray="2,2"/>
+
+  <!-- Peak marker -->
+  <line x1="484" y1="118" x2="484" y2="176" stroke="#059669" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <circle cx="484" cy="118" r="3.2" fill="#059669"/>
+  <text x="494" y="122" font-size="8.6" font-weight="700" fill="#047857">пик C·E (max ОСШ)</text>
+
+  <!-- Ticks -->
+  <text x="354" y="187" font-size="8.5" fill="#475569" text-anchor="middle">0</text>
+  <text x="484" y="187" font-size="8.8" font-weight="700" fill="#047857" text-anchor="middle">t₀ = T</text>
+  <text x="614" y="187" font-size="8.5" fill="#475569" text-anchor="middle">2T</text>
+  <text x="668" y="186" font-size="8.5" fill="#475569">t</text>
+</svg>

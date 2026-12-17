@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q39-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Левая панель -->
+  <rect x="4" y="4" width="446" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="16" y="23" font-size="10" font-weight="700" fill="#0f172a">Взвешенные плотности и области ошибок (1−p)α и pβ</text>
+
+  <!-- Заливка области p·β (пропуск, слева от u0=228 под зелёной) -->
+  <path d="M 164 152 C 194 152, 212 132, 228 112 L 228 152 Z" fill="#f59e0b" opacity="0.38"/>
+  <!-- Заливка области (1-p)·α (ложная тревога, справа от u0=228 под синей) -->
+  <path d="M 228 112 C 244 134, 262 152, 294 152 L 228 152 Z" fill="#dc2626" opacity="0.35"/>
+
+  <!-- Оси -->
+  <line x1="28" y1="152" x2="432" y2="152" stroke="#475569" stroke-width="1.2" marker-end="url(#q39-arr)"/>
+  <line x1="38" y1="158" x2="38" y2="34" stroke="#475569" stroke-width="1.2" marker-end="url(#q39-arr)"/>
+  <text x="434" y="166" font-size="9" font-weight="700" fill="#0f172a" text-anchor="end">u</text>
+
+  <!-- Кривая (1-p)W(u|H0) -->
+  <path d="M 46 152 C 84 152, 114 48, 156 48 C 196 48, 212 91, 228 112 C 244 134, 262 152, 294 152" fill="none" stroke="#2563eb" stroke-width="2.1"/>
+  <text x="108" y="47" font-size="8.6" font-weight="700" fill="#1d4ed8" text-anchor="middle">(1−p)W(u|H₀)</text>
+
+  <!-- Кривая pW(u|H1) -->
+  <path d="M 164 152 C 194 152, 212 132, 228 112 C 248 87, 266 70, 296 70 C 336 70, 366 152, 412 152" fill="none" stroke="#059669" stroke-width="2.1"/>
+  <text x="352" y="69" font-size="8.6" font-weight="700" fill="#047857" text-anchor="middle">p·W(u|H₁)</text>
+
+  <!-- Порог u0 в точке пересечения -->
+  <line x1="228" y1="38" x2="228" y2="152" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="4 2.5"/>
+  <circle cx="228" cy="112" r="3.6" fill="#7c3aed" stroke="#ffffff" stroke-width="1.1"/>
+  <text x="228" y="166" font-size="9" font-weight="700" fill="#6d28d9" text-anchor="middle">u₀</text>
+
+  <!-- Области U0 и U1 -->
+  <text x="182" y="44" font-size="8.2" font-weight="700" fill="#475569" text-anchor="middle">← U₀ (γ₀)</text>
+  <text x="274" y="44" font-size="8.2" font-weight="700" fill="#475569" text-anchor="middle">U₁ (γ₁) →</text>
+
+  <!-- Выноски к площадям ошибок -->
+  <line x1="207" y1="143" x2="178" y2="173" stroke="#b45309" stroke-width="1"/>
+  <text x="174" y="182" font-size="8.5" font-weight="700" fill="#b45309" text-anchor="end">p·β (пропуск)</text>
+
+  <line x1="248" y1="143" x2="278" y2="173" stroke="#b91c1c" stroke-width="1"/>
+  <text x="282" y="182" font-size="8.5" font-weight="700" fill="#b91c1c" text-anchor="start">(1−p)·α (ложн. трев.)</text>
+
+  <!-- Правая панель -->
+  <rect x="460" y="4" width="236" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="472" y="23" font-size="10" font-weight="700" fill="#0f172a">Критерий идеального наблюдателя</text>
+
+  <rect x="472" y="34" width="212" height="40" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1"/>
+  <text x="578" y="50" font-size="8.4" font-weight="700" fill="#334155" text-anchor="middle">Простая функция потерь:</text>
+  <text x="578" y="65" font-size="8.5" fill="#0f172a" text-anchor="middle">Π₀₀ = Π₁₁ = 0;   Π₀₁ = Π₁₀ = C &gt; 0</text>
+
+  <rect x="472" y="84" width="212" height="40" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="578" y="100" font-size="8.4" font-weight="700" fill="#b91c1c" text-anchor="middle">Средний риск R = C · P_ош:</text>
+  <text x="578" y="115" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="middle">P_ош = (1 − p)α + pβ → min</text>
+
+  <rect x="472" y="134" width="212" height="46" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="578" y="150" font-size="8.6" font-weight="700" fill="#047857" text-anchor="middle">l(u) = W(u|H₁)/W(u|H₀) ≷ (1−p)/p</text>
+  <text x="578" y="168" font-size="8.2" fill="#334155" text-anchor="middle">Порог в пересечении взвешенных</text>
+  <text x="578" y="178" font-size="8" fill="#64748b" text-anchor="middle">(эквивалентно max P(Hᵢ | u))</text>
+</svg>

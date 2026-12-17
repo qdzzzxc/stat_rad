@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q23-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="q23-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Partition of [a, b] and Riemann integral sum -->
+  <rect x="6" y="6" width="356" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="24" font-size="10" font-weight="700" fill="#0f172a">1. Разбиение [a, b] и интегральная сумма I_N</text>
+
+  <!-- Axes -->
+  <line x1="28" y1="146" x2="346" y2="146" stroke="#475569" stroke-width="1.2" marker-end="url(#q23-arr)"/>
+  <line x1="42" y1="162" x2="42" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q23-arr)"/>
+  <text x="340" y="159" font-size="9.5" fill="#475569">t</text>
+  <text x="48" y="47" font-size="9.5" fill="#475569">ξ(t)</text>
+
+  <!-- Riemann rectangles from x=66 to x=306 (6 bins of width 40) -->
+  <rect x="66" y="100" width="40" height="46" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <rect x="106" y="76" width="40" height="70" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <rect x="146" y="88" width="40" height="58" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="186" y="62" width="40" height="84" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <rect x="226" y="78" width="40" height="68" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <rect x="266" y="106" width="40" height="40" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+
+  <!-- Sample realization curve -->
+  <path d="M 52 114 C 74 106, 86 92, 106 84 C 126 76, 134 74, 152 86 C 170 98, 178 72, 198 62 C 218 52, 232 72, 250 86 C 268 100, 286 110, 322 102"
+        fill="none" stroke="#1d4ed8" stroke-width="2.1"/>
+
+  <!-- Highlighted sample point -->
+  <circle cx="166" cy="88" r="3" fill="#dc2626"/>
+  <text x="150" y="54" font-size="8.5" font-weight="700" fill="#1d4ed8">ξ(t_k)·Δt_k</text>
+  <line x1="166" y1="58" x2="166" y2="83" stroke="#2563eb" stroke-width="1" stroke-dasharray="2,2"/>
+
+  <!-- Axis ticks -->
+  <text x="63" y="160" font-size="9" font-weight="700" fill="#0f172a">a</text>
+  <text x="158" y="160" font-size="8.5" fill="#1d4ed8">Δt_k</text>
+  <text x="302" y="160" font-size="9" font-weight="700" fill="#0f172a">b</text>
+  <text x="66" y="178" font-size="8.8" fill="#334155">I_N = Σ ξ(t_k)·Δt_k   (при N → ∞, max Δt_k → 0)</text>
+
+  <!-- Right panel: Mean-square convergence to I -->
+  <rect x="372" y="6" width="322" height="183" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="384" y="24" font-size="10" font-weight="700" fill="#0f172a">2. Сходимость в с.к.с. и критерий</text>
+
+  <!-- Axes for MSE(N) -->
+  <line x1="396" y1="116" x2="676" y2="116" stroke="#475569" stroke-width="1.2" marker-end="url(#q23-arr)"/>
+  <line x1="406" y1="126" x2="406" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q23-arr)"/>
+  <text x="662" y="128" font-size="9" fill="#475569">N</text>
+  <text x="413" y="48" font-size="8.8" fill="#475569">M{(I − I_N)²}</text>
+
+  <!-- Decaying MSE curve -->
+  <path d="M 418 50 C 446 68, 480 96, 530 107 C 578 113, 622 115, 662 115.5"
+        fill="none" stroke="#059669" stroke-width="2.3"/>
+  <circle cx="436" cy="61" r="2.8" fill="#059669"/>
+  <circle cx="484" cy="94" r="2.8" fill="#059669"/>
+  <circle cx="556" cy="110" r="2.8" fill="#059669"/>
+  <text x="510" y="72" font-size="9" font-weight="700" fill="#047857">→ 0 при N → ∞</text>
+  <text x="510" y="85" font-size="8.5" fill="#065f46">I_N → I = ∫ ξ(t) dt  (с.к.с.)</text>
+
+  <!-- Existence condition box -->
+  <rect x="386" y="136" width="294" height="42" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="396" y="151" font-size="8.8" font-weight="700" fill="#6d28d9">Условие существования (критерий Коши):</text>
+  <text x="396" y="167" font-size="8.6" fill="#4c1d95">∫_a^b ∫_a^b K_ξ(u, v) du dv &lt; ∞  (достаточно с.к. непр.)</text>
+</svg>

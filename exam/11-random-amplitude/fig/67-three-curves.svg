@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q67-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#64748b"/>
+    </marker>
+    <marker id="q67-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: 3 detection curves D(q) for fixed F = 1e-3 -->
+  <rect x="8" y="8" width="430" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Характеристики обнаружения D(q) при α = F = 10⁻³</text>
+
+  <!-- Axes: q in [0, 9] -> x = 44 + q*41; D in [0, 1] -> y = 172 - D*124 -->
+  <line x1="44" y1="172" x2="424" y2="172" stroke="#64748b" stroke-width="1.2" marker-end="url(#q67-arr)"/>
+  <line x1="44" y1="172" x2="44" y2="36" stroke="#64748b" stroke-width="1.2" marker-end="url(#q67-arr)"/>
+  <line x1="44" y1="48" x2="416" y2="48" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <text x="27" y="52" font-size="8.5" fill="#64748b">1.0</text>
+  <text x="27" y="114" font-size="8.5" fill="#64748b">0.5</text>
+  <text x="33" y="175" font-size="8.5" fill="#64748b">0</text>
+  <text x="50" y="43" font-size="9" font-weight="600" fill="#334155">D</text>
+  <text x="328" y="189" font-size="8.6" font-weight="600" fill="#334155">q = √(2E/N₀) [q̄]</text>
+
+  <!-- X ticks -->
+  <text x="123" y="185" font-size="8" fill="#64748b">2</text>
+  <text x="205" y="185" font-size="8" fill="#64748b">4</text>
+  <text x="287" y="185" font-size="8" fill="#64748b">6</text>
+  <text x="369" y="185" font-size="8" fill="#64748b">8</text>
+
+  <!-- 1. Deterministic signal: D = Phi(q - 3.09)
+       q=0: 0.001 (44,171.9)
+       q=1: 0.018 (85,169.8)
+       q=2: 0.138 (126,154.9)
+       q=2.5: 0.278 (146.5,137.5)
+       q=3.09: 0.50 (170.7,110.0)
+       q=3.6: 0.695 (191.6,85.8)
+       q=4.1: 0.844 (212.1,67.3)
+       q=4.6: 0.934 (232.6,56.2)
+       q=5.2: 0.983 (257.2,50.1)
+       q=6.0: 0.998 (290,48.2) -->
+  <polyline points="44,171.9 85,169.8 105.5,165.0 126,154.9 146.5,137.5 170.7,110.0 191.6,85.8 212.1,67.3 232.6,56.2 257.2,50.1 290,48.2 350,48.0" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+
+  <!-- 2. Random phase: D(q) shifted right ~0.55 at D=0.5 (h_n = sqrt(2*ln(1000)) = 3.717)
+       q=0: 0.001 (44,171.9)
+       q=1.5: 0.013 (105.5,170.4)
+       q=2.5: 0.095 (146.5,160.2)
+       q=3.2: 0.28 (175.2,137.3)
+       q=3.72: 0.50 (196.5,110.0)
+       q=4.3: 0.73 (220.3,81.5)
+       q=4.9: 0.89 (244.9,61.6)
+       q=5.5: 0.965 (269.5,52.3)
+       q=6.5: 0.996 (310.5,48.5) -->
+  <polyline points="44,171.9 105.5,170.4 126,166.8 146.5,160.2 175.2,137.3 196.5,110.0 220.3,81.5 244.9,61.6 269.5,52.3 310.5,48.5 380,48.0" fill="none" stroke="#059669" stroke-width="2.2"/>
+
+  <!-- 3. Fluctuating (Rayleigh amp + random phase): D = 10^(-3 / (1 + q^2/2))
+       q=0: 0.001 (44,171.9)
+       q=1: 0.010 (85,170.8)
+       q=2: 0.100 (126,159.6)
+       q=2.5: 0.187 (146.5,148.8)
+       q=3.0: 0.285 (167,136.7)
+       q=3.4: 0.361 (183.4,127.2)  <- crosses random-phase around q~3.35!
+       q=4.0: 0.464 (208,114.5)
+       q=5.0: 0.600 (249,97.6)
+       q=6.0: 0.695 (290,85.8)
+       q=7.0: 0.763 (331,77.4)
+       q=8.0: 0.811 (372,71.4)
+       q=9.0: 0.847 (413,67.0) -->
+  <polyline points="44,171.9 85,170.8 126,159.6 146.5,148.8 167,136.7 183.4,127.2 208,114.5 249,97.6 290,85.8 331,77.4 372,71.4 413,67.0" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="6,3"/>
+
+  <!-- Crossing point marker -->
+  <circle cx="179" cy="130" r="3.2" fill="#dc2626"/>
+  <text x="103" y="131" font-size="7.8" font-weight="700" fill="#b91c1c">пересечение</text>
+  <line x1="160" y1="129" x2="175" y2="130" stroke="#dc2626" stroke-width="1"/>
+
+  <!-- Loss arrow at D = 0.85 -->
+  <line x1="215" y1="67" x2="409" y2="67" stroke="#dc2626" stroke-width="1.2" marker-start="url(#q67-arr-red)" marker-end="url(#q67-arr-red)"/>
+  <text x="312" y="62" font-size="8.2" font-weight="700" fill="#b91c1c" text-anchor="middle">проигрыш Δq при больших D</text>
+
+  <!-- Curve labels -->
+  <text x="122" y="88" font-size="8.5" font-weight="700" fill="#1d4ed8">1. Детерм.</text>
+  <text x="218" y="106" font-size="8.5" font-weight="700" fill="#047857">2. Случ. φ</text>
+  <text x="296" y="106" font-size="8.5" font-weight="700" fill="#b45309">3. Случ. a, φ</text>
+
+  <!-- Right panel: Physical explanation cards -->
+  <rect x="446" y="8" width="246" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="458" y="25" font-size="10" font-weight="700" fill="#0f172a">Почему кривые ведут себя так</text>
+
+  <!-- Card 1 -->
+  <rect x="458" y="34" width="222" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="466" y="48" font-size="8.8" font-weight="700" fill="#1d4ed8">1. Детерминированный (когерентный)</text>
+  <text x="466" y="61" font-size="8" fill="#334155">Известны амплитуда и фаза → max D,</text>
+  <text x="466" y="72" font-size="8" fill="#334155">крутой фронт перехода к D → 1.</text>
+
+  <!-- Card 2 -->
+  <rect x="458" y="84" width="222" height="44" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="466" y="98" font-size="8.8" font-weight="700" fill="#047857">2. Случайная фаза φ (некогерентный)</text>
+  <text x="466" y="111" font-size="8" fill="#334155">Потеря информации о фазе даёт сдвиг</text>
+  <text x="466" y="122" font-size="8" fill="#334155">вправо (проигрыш ~0.5–1 дБ при D &gt; 0.5).</text>
+
+  <!-- Card 3 -->
+  <rect x="458" y="134" width="222" height="55" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+  <text x="466" y="148" font-size="8.8" font-weight="700" fill="#b45309">3. Случайные амплитуда a и фаза φ</text>
+  <text x="466" y="161" font-size="8" fill="#334155">• Малые q̄: редкие сильные выбросы a</text>
+  <text x="466" y="172" font-size="8" fill="#334155">  помогают преодолеть порог (кривая выше).</text>
+  <text x="466" y="183" font-size="8" fill="#334155">• Большие D: замирания a → большой проигрыш.</text>
+</svg>

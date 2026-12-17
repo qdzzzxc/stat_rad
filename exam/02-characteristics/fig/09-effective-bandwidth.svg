@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q09-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+    <marker id="q09-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Effective bandwidth rectangle -->
+  <rect x="8" y="8" width="388" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Эффективная ширина спектра Δω_эфф</text>
+
+  <!-- Axes -->
+  <line x1="34" y1="150" x2="382" y2="150" stroke="#475569" stroke-width="1.2" marker-end="url(#q09-arr)"/>
+  <line x1="204" y1="170" x2="204" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q09-arr)"/>
+  <text x="376" y="163" font-size="9" font-weight="700" fill="#475569">ω</text>
+  <text x="212" y="45" font-size="9" font-weight="700" fill="#1d4ed8">S(ω)</text>
+
+  <!-- Equivalent rectangle height S_max, width Delta_omega_eff -->
+  <rect x="132" y="60" width="144" height="90" fill="#ecfdf5" fill-opacity="0.72" stroke="#059669" stroke-width="1.5"/>
+  <line x1="38" y1="60" x2="132" y2="60" stroke="#059669" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <text x="42" y="56" font-size="8.5" font-weight="700" fill="#047857">S_max</text>
+
+  <!-- Actual spectrum S(omega) -->
+  <path d="M 44 150 C 82 150, 110 134, 136 102 C 162 70, 184 60, 204 60 C 224 60, 246 70, 272 102 C 298 134, 326 150, 364 150" fill="#eff6ff" fill-opacity="0.55" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- Width arrow -->
+  <line x1="136" y1="164" x2="272" y2="164" stroke="#059669" stroke-width="1.4" marker-start="url(#q09-arr-g)" marker-end="url(#q09-arr-g)"/>
+  <text x="204" y="178" text-anchor="middle" font-size="8.6" font-weight="700" fill="#047857">Δω_эфф = (1 / S_max) ∫ S(ω) dω</text>
+
+  <!-- Equal area note -->
+  <text x="286" y="84" font-size="8" font-weight="700" fill="#0f172a">S_□ = S_кривой</text>
+  <text x="286" y="96" font-size="7.8" fill="#475569">(та же мощность)</text>
+
+  <!-- Right Panel: Uncertainty relation & classification -->
+  <rect x="406" y="8" width="286" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="418" y="25" font-size="10" font-weight="700" fill="#0f172a">Связь с τ_к и типы спектров</text>
+
+  <!-- Uncertainty formula card -->
+  <rect x="418" y="36" width="262" height="36" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="549" y="51" text-anchor="middle" font-size="9.2" font-weight="700" fill="#b45309">τ_к · Δf_эфф ≈ const   (τ_к ~ 1 / Δω_эфф)</text>
+  <text x="549" y="65" text-anchor="middle" font-size="7.9" fill="#475569">чем шире спектр, тем быстрее затухает корреляция</text>
+
+  <!-- Narrowband vs Wideband vs White noise -->
+  <!-- Narrowband -->
+  <rect x="418" y="80" width="126" height="44" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="481" y="94" text-anchor="middle" font-size="8.3" font-weight="700" fill="#1d4ed8">Узкополосный СП</text>
+  <text x="481" y="106" text-anchor="middle" font-size="8" fill="#0f172a">Δω_эфф ≪ ω₀</text>
+  <text x="481" y="118" text-anchor="middle" font-size="7.6" fill="#475569">большой τ_к</text>
+
+  <!-- Wideband -->
+  <rect x="554" y="80" width="126" height="44" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="617" y="94" text-anchor="middle" font-size="8.3" font-weight="700" fill="#047857">Широкополосный</text>
+  <text x="617" y="106" text-anchor="middle" font-size="8" fill="#0f172a">Δω_эфф ~ ω₀</text>
+  <text x="617" y="118" text-anchor="middle" font-size="7.6" fill="#475569">малый τ_к</text>
+
+  <!-- White noise -->
+  <rect x="418" y="132" width="262" height="44" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="549" y="147" text-anchor="middle" font-size="8.5" font-weight="700" fill="#6d28d9">Белый шум: S(ω) = N₀/2 = const</text>
+  <text x="549" y="160" text-anchor="middle" font-size="8" fill="#0f172a">Δω_эфф → ∞,   τ_к → 0</text>
+  <text x="549" y="172" text-anchor="middle" font-size="7.6" fill="#475569">на практике: Δω_эфф ≈ (5…10) · Δω_цепи</text>
+</svg>

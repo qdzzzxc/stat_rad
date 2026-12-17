@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q06-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Autocorrelation R_x(tau) -->
+  <rect x="8" y="8" width="336" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#1d4ed8">1. Автокорреляционная функция R_x(τ)</text>
+
+  <!-- Axes -->
+  <line x1="26" y1="146" x2="328" y2="146" stroke="#475569" stroke-width="1.2" marker-end="url(#q06-arr)"/>
+  <line x1="174" y1="172" x2="174" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q06-arr)"/>
+  <text x="322" y="160" font-size="9" font-weight="700" fill="#475569">τ</text>
+  <text x="182" y="45" font-size="9" font-weight="700" fill="#1d4ed8">R_x(τ)</text>
+
+  <!-- Non-decaying periodic counterexample (dashed amber) -->
+  <path d="M 34 128 Q 52 168, 70 128 T 106 128 T 142 128 T 174 114 T 206 128 T 242 128 T 278 128 T 314 128" fill="none" stroke="#d97706" stroke-width="1.1" stroke-dasharray="3,3" opacity="0.7"/>
+  <text x="240" y="176" font-size="7.8" fill="#b45309">пунктир: не затухает (cos ω₀τ)</text>
+
+  <!-- Symmetric decaying R_x(tau) -->
+  <path d="M 32 146 C 62 146, 84 156, 102 150 C 122 142, 146 60, 174 60 C 202 60, 226 142, 246 150 C 264 156, 286 146, 316 146" fill="none" stroke="#2563eb" stroke-width="2.1"/>
+
+  <!-- Max point at tau = 0 -->
+  <circle cx="174" cy="60" r="3.3" fill="#2563eb"/>
+  <line x1="112" y1="60" x2="236" y2="60" stroke="#93c5fd" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <text x="182" y="57" font-size="8.6" font-weight="700" fill="#1d4ed8">max = R_x(0) = D_x</text>
+
+  <!-- Symmetry markers -->
+  <line x1="138" y1="104" x2="138" y2="146" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <line x1="210" y1="104" x2="210" y2="146" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <circle cx="138" cy="104" r="2.5" fill="#2563eb"/>
+  <circle cx="210" cy="104" r="2.5" fill="#2563eb"/>
+  <text x="138" y="158" text-anchor="middle" font-size="8" fill="#475569">−τ</text>
+  <text x="210" y="158" text-anchor="middle" font-size="8" fill="#475569">+τ</text>
+  <text x="26" y="79" font-size="8.2" font-weight="700" fill="#0f172a">Чётна:</text>
+  <text x="26" y="92" font-size="8.2" fill="#475569">R_x(τ) = R_x(−τ)</text>
+  <text x="26" y="106" font-size="8.2" fill="#475569">|R_x(τ)| ≤ D_x</text>
+
+  <!-- Right Panel: Cross-correlation R_xy(tau) and R_yx(tau) -->
+  <rect x="356" y="8" width="336" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="368" y="25" font-size="10" font-weight="700" fill="#047857">2. Взаимные КФ R_xy(τ) и R_yx(τ)</text>
+
+  <!-- Axes -->
+  <line x1="374" y1="126" x2="676" y2="126" stroke="#475569" stroke-width="1.2" marker-end="url(#q06-arr)"/>
+  <line x1="522" y1="172" x2="522" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q06-arr)"/>
+  <text x="670" y="139" font-size="9" font-weight="700" fill="#475569">τ</text>
+  <text x="530" y="45" font-size="9" font-weight="700" fill="#047857">R_xy, R_yx</text>
+
+  <!-- Upper and lower bounds +-sqrt(Dx Dy) -->
+  <line x1="380" y1="56" x2="664" y2="56" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="4,3"/>
+  <line x1="380" y1="162" x2="664" y2="162" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="4,3"/>
+  <text x="606" y="51" font-size="8" font-weight="700" fill="#b91c1c">+√(D_x·D_y)</text>
+  <text x="606" y="174" font-size="8" font-weight="700" fill="#b91c1c">−√(D_x·D_y)</text>
+
+  <!-- R_xy(tau) peaked at +tau0 (blue) -->
+  <path d="M 382 126 C 430 126, 470 124, 502 114 C 534 102, 558 64, 580 64 C 602 64, 622 114, 664 126" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="580" cy="64" r="3" fill="#2563eb"/>
+  <line x1="580" y1="64" x2="580" y2="126" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <text x="580" y="138" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1d4ed8">+τ₀</text>
+  <text x="606" y="79" font-size="8.6" font-weight="700" fill="#1d4ed8">R_xy(τ)</text>
+
+  <!-- R_yx(tau) = R_xy(-tau) peaked at -tau0 (green) -->
+  <path d="M 662 126 C 614 126, 574 124, 542 114 C 510 102, 486 64, 464 64 C 442 64, 422 114, 380 126" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="5,3"/>
+  <circle cx="464" cy="64" r="3" fill="#059669"/>
+  <line x1="464" y1="64" x2="464" y2="126" stroke="#059669" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <text x="464" y="138" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">−τ₀</text>
+  <text x="380" y="79" font-size="8.6" font-weight="700" fill="#047857">R_yx(τ)</text>
+
+  <!-- Summary note -->
+  <text x="372" y="154" font-size="8.2" font-weight="700" fill="#0f172a">Не чётна: R_xy(τ) = R_yx(−τ), max может быть при τ₀ ≠ 0</text>
+</svg>

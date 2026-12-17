@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q45-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Correct decision regions -->
+  <rect x="4" y="4" width="424" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="216" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Области правильного необнаружения P_н и обнаружения D</text>
+
+  <!-- Axes -->
+  <line x1="28" y1="152" x2="412" y2="152" stroke="#475569" stroke-width="1.2" marker-end="url(#q45-arr)"/>
+  <line x1="40" y1="158" x2="40" y2="32" stroke="#475569" stroke-width="1.2" marker-end="url(#q45-arr)"/>
+  <text x="415" y="156" font-size="9.5" font-weight="700" fill="#334155">q</text>
+  <text x="46" y="38" font-size="9" font-weight="700" fill="#334155">W(q|Hᵢ)</text>
+
+  <!-- Shaded P_н (under H0, left of threshold x=222) -->
+  <path d="M 48 152 C 74 151 96 140 114 110 C 128 84 140 50 156 50 C 172 50 184 84 198 110 C 206 125 214 136 222 142 L 222 152 Z" fill="#2563eb" fill-opacity="0.24"/>
+
+  <!-- Shaded D (under H1, right of threshold x=222) -->
+  <path d="M 222 152 L 222 105 C 242 78 260 50 282 50 C 304 50 322 78 342 105 C 364 138 384 151 402 152 Z" fill="#059669" fill-opacity="0.26"/>
+
+  <!-- Curve H0 (blue) -->
+  <path d="M 48 152 C 74 151 96 140 114 110 C 128 84 140 50 156 50 C 172 50 184 84 198 110 C 216 140 238 151 266 152 L 310 152" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="156" y="43" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">W(q | H₀)</text>
+
+  <!-- Curve H1 (green) -->
+  <path d="M 142 152 C 174 151 198 140 222 105 C 242 78 260 50 282 50 C 304 50 322 78 342 105 C 364 138 384 151 402 152" fill="none" stroke="#059669" stroke-width="2"/>
+  <text x="284" y="43" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">W(q | H₁)</text>
+
+  <!-- Area labels inside curves -->
+  <text x="156" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">P_н</text>
+  <text x="156" y="120" text-anchor="middle" font-size="8.5" fill="#1e40af">(P_пн)</text>
+
+  <text x="284" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">D</text>
+  <text x="284" y="120" text-anchor="middle" font-size="8.5" fill="#065f46">прав. обн.</text>
+
+  <!-- Threshold line -->
+  <line x1="222" y1="36" x2="222" y2="162" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="222" y="175" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">h (z₀)</text>
+  <text x="128" y="175" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d4ed8">← U₀ (γ₀)</text>
+  <text x="320" y="175" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">U₁ (γ₁) →</text>
+
+  <!-- Right panel: Probability conservation bars -->
+  <rect x="438" y="4" width="258" height="187" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="567" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">Связь с вероятностями ошибок</text>
+
+  <!-- Bar 1: H0 -->
+  <text x="452" y="44" font-size="9" font-weight="700" fill="#0f172a">При гипотезе H₀ (сумма = 1):</text>
+  <rect x="452" y="51" width="176" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="540" y="68" text-anchor="middle" font-size="9" font-weight="700" fill="#1d4ed8">P_н (правил. необн.)</text>
+  <rect x="628" y="51" width="54" height="26" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="655" y="68" text-anchor="middle" font-size="9" font-weight="700" fill="#b91c1c">α (F)</text>
+
+  <!-- Bar 2: H1 -->
+  <text x="452" y="98" font-size="9" font-weight="700" fill="#0f172a">При гипотезе H₁ (сумма = 1):</text>
+  <rect x="452" y="105" width="60" height="26" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="482" y="122" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">β</text>
+  <rect x="512" y="105" width="170" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="597" y="122" text-anchor="middle" font-size="9" font-weight="700" fill="#047857">D (правил. обнаруж.)</text>
+
+  <!-- Formulas box -->
+  <rect x="452" y="142" width="230" height="39" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="567" y="158" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">P_н = 1 − α   (P_пн = 1 − F)</text>
+  <text x="567" y="173" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">D = 1 − β     (D = 1 − P_пр)</text>
+</svg>

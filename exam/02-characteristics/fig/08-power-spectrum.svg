@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q08-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+    <marker id="q08-arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="q08-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Time domain K_x(tau) / R_x(tau) -->
+  <rect x="8" y="8" width="296" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#1d4ed8">Временная область: K_x(τ) = R_x(τ) + m_x²</text>
+
+  <!-- Axes -->
+  <line x1="24" y1="154" x2="292" y2="154" stroke="#475569" stroke-width="1.2" marker-end="url(#q08-arr)"/>
+  <line x1="156" y1="174" x2="156" y2="40" stroke="#475569" stroke-width="1.2" marker-end="url(#q08-arr)"/>
+  <text x="286" y="167" font-size="9" font-weight="700" fill="#475569">τ</text>
+  <text x="163" y="47" font-size="8.8" font-weight="700" fill="#1d4ed8">K_x, R_x</text>
+
+  <!-- Constant offset m_x^2 -->
+  <line x1="30" y1="128" x2="282" y2="128" stroke="#d97706" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="242" y="123" font-size="8.2" font-weight="700" fill="#b45309">m_x²</text>
+
+  <!-- K_x(tau) lifted by m_x^2 -->
+  <path d="M 32 128 C 72 128, 100 120, 122 92 C 136 72, 146 62, 156 62 C 166 62, 176 72, 190 92 C 212 120, 240 128, 280 128" fill="none" stroke="#d97706" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="190" y="68" font-size="8.2" font-weight="700" fill="#b45309">K_x(τ)</text>
+
+  <!-- R_x(tau) centered -->
+  <path d="M 32 154 C 72 154, 100 146, 122 118 C 136 98, 146 88, 156 88 C 166 88, 176 98, 190 118 C 212 146, 240 154, 280 154" fill="#eff6ff" fill-opacity="0.6" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="156" cy="88" r="2.8" fill="#2563eb"/>
+  <text x="82" y="92" font-size="8.2" font-weight="700" fill="#1d4ed8">R_x(0) = D_x</text>
+
+  <!-- Center: Wiener-Khinchin arrows -->
+  <rect x="312" y="54" width="76" height="84" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.1"/>
+  <text x="350" y="70" text-anchor="middle" font-size="8" font-weight="700" fill="#6d28d9">Винер–</text>
+  <text x="350" y="81" text-anchor="middle" font-size="8" font-weight="700" fill="#6d28d9">Хинчин</text>
+  <line x1="322" y1="96" x2="376" y2="96" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#q08-arr-p)"/>
+  <text x="350" y="92" text-anchor="middle" font-size="7.8" fill="#6d28d9">ℱ {·}</text>
+  <line x1="378" y1="116" x2="324" y2="116" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#q08-arr-p)"/>
+  <text x="350" y="130" text-anchor="middle" font-size="7.8" fill="#6d28d9">ℱ⁻¹ {·}</text>
+
+  <!-- Right Panel: Frequency domain S(omega) -->
+  <rect x="396" y="8" width="296" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="408" y="25" font-size="10" font-weight="700" fill="#047857">Частотная область: СПМ S(ω) ≥ 0</text>
+
+  <!-- Axes -->
+  <line x1="412" y1="154" x2="680" y2="154" stroke="#475569" stroke-width="1.2" marker-end="url(#q08-arr)"/>
+  <line x1="544" y1="174" x2="544" y2="40" stroke="#475569" stroke-width="1.2" marker-end="url(#q08-arr)"/>
+  <text x="674" y="167" font-size="9" font-weight="700" fill="#475569">ω</text>
+  <text x="552" y="47" font-size="8.8" font-weight="700" fill="#047857">S(ω)</text>
+
+  <!-- S(omega) even non-negative bell -->
+  <path d="M 420 154 C 454 154, 480 144, 502 114 C 520 88, 532 76, 544 76 C 556 76, 568 88, 586 114 C 608 144, 634 154, 668 154" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+
+  <!-- Shaded band [w1, w2] -->
+  <path d="M 576 154 L 576 100 C 580 105, 584 111, 586 114 C 594 126, 602 135, 610 142 L 610 154 Z" fill="#059669" fill-opacity="0.35" stroke="#047857" stroke-width="0.9"/>
+  <text x="576" y="166" text-anchor="middle" font-size="7.8" font-weight="700" fill="#047857">ω₁</text>
+  <text x="610" y="166" text-anchor="middle" font-size="7.8" font-weight="700" fill="#047857">ω₂</text>
+  <text x="640" y="114" text-anchor="middle" font-size="7.8" font-weight="700" fill="#047857">P_{ω₁−ω₂}</text>
+
+  <!-- Delta function at omega = 0 for m_x != 0 -->
+  <line x1="544" y1="154" x2="544" y2="54" stroke="#d97706" stroke-width="2.1" marker-end="url(#q08-arr-a)"/>
+  <text x="552" y="63" font-size="8" font-weight="700" fill="#b45309">2π·m_x²·δ(ω)</text>
+
+  <!-- Properties note -->
+  <text x="412" y="88" font-size="8" font-weight="700" fill="#0f172a">S(ω) = S(−ω)</text>
+  <text x="412" y="102" font-size="8" fill="#475569">D_x = (1/2π)∫S dω</text>
+</svg>

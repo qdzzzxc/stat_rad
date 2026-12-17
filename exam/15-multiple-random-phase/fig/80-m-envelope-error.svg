@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q80-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#475569"/>
+    </marker>
+    <marker id="q80-arr-g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Левая панель: Схема аналитического вывода -->
+  <rect x="5" y="5" width="340" height="185" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="17" y="23" font-size="10" font-weight="700" fill="#0f172a">Схема расчёта P_пр и P_ош (усил. ортогональность)</text>
+
+  <!-- Шаг 1 -->
+  <rect x="16" y="32" width="318" height="36" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="25" y="46" font-size="8.4" font-weight="700" fill="#1d4ed8">1. Независимые огибающие (передан s_l)</text>
+  <text x="25" y="60" font-size="8" fill="#1e3a8a">v_l ~ Райс (d = √(2E/N₀));  m−1 шт. vᵢ ~ Рэлей: F₀(v_l) = 1 − e^(−v_l²/2)</text>
+
+  <line x1="175" y1="68" x2="175" y2="81" stroke="#475569" stroke-width="1.2" marker-end="url(#q80-arr)"/>
+
+  <!-- Шаг 2 -->
+  <rect x="16" y="83" width="318" height="38" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="25" y="97" font-size="8.4" font-weight="700" fill="#6d28d9">2. Разложение [F₀(v_l)]ᵐ⁻¹ по биному Ньютона</text>
+  <text x="25" y="112" font-size="8.2" fill="#4c1d95">[1 − e^(−v_l²/2)]ᵐ⁻¹ = Σ_{k=0}^{m−1} (−1)^k · C_{m−1}^k · e^(−k·v_l²/2)</text>
+
+  <line x1="175" y1="121" x2="175" y2="134" stroke="#475569" stroke-width="1.2" marker-end="url(#q80-arr)"/>
+
+  <!-- Шаг 3 -->
+  <rect x="16" y="136" width="318" height="44" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="25" y="150" font-size="8.4" font-weight="700" fill="#047857">3. Замена v' = √(k+1)·v_l → конечная сумма экспонент</text>
+  <text x="25" y="166" font-size="8.5" font-weight="700" fill="#065f46">P_ош = Σ_{k=1}^{m−1} (−1)^{k+1} · C_{m−1}^k/(k+1) · exp(−k/(k+1)·E/N₀)</text>
+  <text x="25" y="176" font-size="7.4" fill="#047857">при m = 2: P_ош = ½·exp(−E/(2N₀))</text>
+
+  <!-- Правая панель: График P_ош(E_Б/N0) -->
+  <rect x="355" y="5" width="340" height="185" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="367" y="23" font-size="10" font-weight="700" fill="#0f172a">P_ош(E_Б/N₀) при m = 2, 4, 16, 1024 (случ. фаза)</text>
+
+  <!-- Сетка -->
+  <g stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="2,2">
+    <line x1="398" y1="65" x2="678" y2="65"/>
+    <line x1="398" y1="88" x2="678" y2="88"/>
+    <line x1="398" y1="111" x2="678" y2="111"/>
+    <line x1="398" y1="134" x2="678" y2="134"/>
+    <line x1="433" y1="42" x2="433" y2="158"/>
+    <line x1="503" y1="42" x2="503" y2="158"/>
+    <line x1="573" y1="42" x2="573" y2="158"/>
+    <line x1="643" y1="42" x2="643" y2="158"/>
+  </g>
+
+  <!-- Предел Шеннона -1.6 дБ -->
+  <line x1="406" y1="40" x2="406" y2="158" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="410" y="51" font-size="7.5" font-weight="700" fill="#b91c1c">−1,6 дБ</text>
+  <text x="410" y="60" font-size="7.2" fill="#991b1b">(m→∞)</text>
+
+  <!-- Оси -->
+  <line x1="398" y1="158" x2="682" y2="158" stroke="#475569" stroke-width="1.2" marker-end="url(#q80-arr)"/>
+  <line x1="398" y1="158" x2="398" y2="36" stroke="#475569" stroke-width="1.2" marker-end="url(#q80-arr)"/>
+
+  <!-- Деления Y -->
+  <text x="394" y="45" text-anchor="end" font-size="8" fill="#475569">10⁰</text>
+  <text x="394" y="68" text-anchor="end" font-size="8" fill="#475569">10⁻¹</text>
+  <text x="394" y="91" text-anchor="end" font-size="8" fill="#475569">10⁻²</text>
+  <text x="394" y="114" text-anchor="end" font-size="8" fill="#475569">10⁻³</text>
+  <text x="394" y="137" text-anchor="end" font-size="8" fill="#475569">10⁻⁴</text>
+  <text x="394" y="160" text-anchor="end" font-size="8" fill="#475569">10⁻⁵</text>
+
+  <!-- Деления X -->
+  <text x="433" y="170" text-anchor="middle" font-size="8" fill="#475569">0</text>
+  <text x="503" y="170" text-anchor="middle" font-size="8" fill="#475569">4</text>
+  <text x="573" y="170" text-anchor="middle" font-size="8" fill="#475569">8</text>
+  <text x="643" y="170" text-anchor="middle" font-size="8" fill="#475569">12</text>
+  <text x="678" y="182" text-anchor="end" font-size="8.5" fill="#334155">E_Б/N₀, дБ (E_Б = E/log₂m)</text>
+
+  <!-- m = 2 (фиолетовый) -->
+  <path d="M 433,54 C 495,60 558,76 610,104 C 638,122 656,142 668,158"
+        fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="656" y="133" font-size="8" font-weight="700" fill="#6d28d9">m=2</text>
+
+  <!-- m = 4 (янтарный) -->
+  <path d="M 433,52 C 486,60 536,80 576,110 C 598,128 612,145 623,158"
+        fill="none" stroke="#d97706" stroke-width="1.8"/>
+  <text x="612" y="130" font-size="8" font-weight="700" fill="#b45309">m=4</text>
+
+  <!-- m = 16 (зелёный) -->
+  <path d="M 433,49 C 474,58 508,82 536,116 C 550,134 560,147 568,158"
+        fill="none" stroke="#059669" stroke-width="1.8"/>
+  <text x="562" y="138" font-size="8" font-weight="700" fill="#047857">m=16</text>
+
+  <!-- m = 1024 (синий) -->
+  <path d="M 433,46 C 452,55 466,80 478,116 C 484,136 489,149 493,158"
+        fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="456" y="148" font-size="8" font-weight="700" fill="#1d4ed8">m=1024</text>
+
+  <!-- Стрелка роста m -->
+  <line x1="636" y1="66" x2="528" y2="66" stroke="#059669" stroke-width="1.3" marker-end="url(#q80-arr-g)"/>
+  <text x="582" y="61" text-anchor="middle" font-size="8" font-weight="700" fill="#047857">рост m → выигрыш по E_Б/N₀</text>
+</svg>

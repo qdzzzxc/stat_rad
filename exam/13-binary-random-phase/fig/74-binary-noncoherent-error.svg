@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q74-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#475569"/>
+    </marker>
+    <marker id="q74-arr-r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Левая панель: Плотности Рэлея и Райса -->
+  <rect x="5" y="5" width="340" height="185" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="17" y="23" font-size="10" font-weight="700" fill="#0f172a">Плотности огибающих (передан сигнал s₁)</text>
+
+  <!-- Оси левой панели -->
+  <line x1="34" y1="162" x2="328" y2="162" stroke="#475569" stroke-width="1.2" marker-end="url(#q74-arr)"/>
+  <line x1="34" y1="162" x2="34" y2="38" stroke="#475569" stroke-width="1.2" marker-end="url(#q74-arr)"/>
+  <text x="322" y="176" font-size="9.5" fill="#334155" font-style="italic">v</text>
+  <text x="14" y="46" font-size="9.5" fill="#334155" font-style="italic">W</text>
+  <text x="27" y="174" font-size="8.5" fill="#64748b">0</text>
+
+  <!-- Область перекрытия (ошибка v0 > v1) -->
+  <path d="M 75,160 L 95,155 L 115,144 L 125,136 L 135,144 L 155,157 L 175,161 L 195,162 L 75,162 Z"
+        fill="#fecaca" opacity="0.75"/>
+
+  <!-- Кривая Рэлея W(v0) -->
+  <path d="M 34,162 C 44,132 58,65 75,65 C 92,65 106,108 125,136 C 140,153 158,160 195,162"
+        fill="none" stroke="#dc2626" stroke-width="2"/>
+
+  <!-- Кривая Райса W(v1) -->
+  <path d="M 34,162 C 62,162 92,158 115,144 C 142,126 162,96 184,96 C 206,96 226,125 254,148 C 272,158 292,161 312,162"
+        fill="none" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- Пунктир центра Райса -->
+  <line x1="184" y1="96" x2="184" y2="162" stroke="#2563eb" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="184" y="175" text-anchor="middle" font-size="8.5" fill="#1d4ed8">≈ √(2E/N₀)</text>
+
+  <!-- Подписи кривых -->
+  <rect x="92" y="42" width="114" height="28" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.8"/>
+  <text x="98" y="54" font-size="8.5" font-weight="700" fill="#b91c1c">W(v₀) — Рэлей</text>
+  <text x="98" y="65" font-size="8" fill="#7f1d1d">шумовой канал</text>
+
+  <rect x="218" y="64" width="116" height="28" rx="4" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+  <text x="224" y="76" font-size="8.5" font-weight="700" fill="#1d4ed8">W(v₁) — Райс</text>
+  <text x="224" y="87" font-size="8" fill="#1e3a8a">сигнальный канал</text>
+
+  <!-- Выноска зоны ошибки -->
+  <line x1="114" y1="124" x2="123" y2="147" stroke="#dc2626" stroke-width="1" marker-end="url(#q74-arr-r)"/>
+  <text x="58" y="119" font-size="8.5" font-weight="700" fill="#b91c1c">ошибка: v₀ &gt; v₁</text>
+
+  <!-- Правая панель: Кривые P_ош(E/N0) -->
+  <rect x="355" y="5" width="340" height="185" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="367" y="23" font-size="10" font-weight="700" fill="#0f172a">Помехоустойчивость: некогерентный vs когерентный</text>
+
+  <!-- Сетка -->
+  <g stroke="#e2e8f0" stroke-width="0.8" stroke-dasharray="2,2">
+    <line x1="400" y1="65" x2="676" y2="65"/>
+    <line x1="400" y1="88" x2="676" y2="88"/>
+    <line x1="400" y1="111" x2="676" y2="111"/>
+    <line x1="400" y1="134" x2="676" y2="134"/>
+    <line x1="455" y1="42" x2="455" y2="158"/>
+    <line x1="510" y1="42" x2="510" y2="158"/>
+    <line x1="565" y1="42" x2="565" y2="158"/>
+    <line x1="620" y1="42" x2="620" y2="158"/>
+  </g>
+
+  <!-- Оси правой панели -->
+  <line x1="400" y1="158" x2="682" y2="158" stroke="#475569" stroke-width="1.2" marker-end="url(#q74-arr)"/>
+  <line x1="400" y1="158" x2="400" y2="36" stroke="#475569" stroke-width="1.2" marker-end="url(#q74-arr)"/>
+
+  <!-- Подписи осей -->
+  <text x="396" y="46" text-anchor="end" font-size="8" fill="#475569">10⁰</text>
+  <text x="396" y="68" text-anchor="end" font-size="8" fill="#475569">10⁻¹</text>
+  <text x="396" y="91" text-anchor="end" font-size="8" fill="#475569">10⁻²</text>
+  <text x="396" y="114" text-anchor="end" font-size="8" fill="#475569">10⁻³</text>
+  <text x="396" y="137" text-anchor="end" font-size="8" fill="#475569">10⁻⁴</text>
+  <text x="396" y="160" text-anchor="end" font-size="8" fill="#475569">10⁻⁵</text>
+
+  <text x="400" y="170" text-anchor="middle" font-size="8" fill="#475569">0</text>
+  <text x="455" y="170" text-anchor="middle" font-size="8" fill="#475569">3</text>
+  <text x="510" y="170" text-anchor="middle" font-size="8" fill="#475569">6</text>
+  <text x="565" y="170" text-anchor="middle" font-size="8" fill="#475569">9</text>
+  <text x="620" y="170" text-anchor="middle" font-size="8" fill="#475569">12</text>
+  <text x="668" y="182" text-anchor="end" font-size="8.5" fill="#334155">E/N₀, дБ</text>
+  <text x="406" y="41" font-size="8.5" fill="#334155">P_ош</text>
+
+  <!-- Когерентный ФМ (фиолетовый пунктир) -->
+  <path d="M 400,68 C 445,74 495,94 538,125 C 554,138 566,149 576,158"
+        fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="4,2"/>
+
+  <!-- Когерентный ортогональный (зелёный) -->
+  <path d="M 400,61 C 455,66 518,80 568,108 C 598,126 618,144 631,158"
+        fill="none" stroke="#059669" stroke-width="1.9"/>
+
+  <!-- Некогерентный ортогональный (синий) -->
+  <path d="M 400,54 C 460,59 528,74 584,102 C 614,120 634,140 647,158"
+        fill="none" stroke="#2563eb" stroke-width="2.1"/>
+
+  <!-- Проигрыш ~1 дБ -->
+  <line x1="605" y1="134" x2="624" y2="134" stroke="#d97706" stroke-width="1.5"/>
+  <text x="634" y="131" font-size="8" font-weight="700" fill="#b45309">≈1 дБ</text>
+
+  <!-- Легенда -->
+  <rect x="408" y="114" width="150" height="40" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" opacity="0.95"/>
+  <line x1="414" y1="124" x2="430" y2="124" stroke="#2563eb" stroke-width="2"/>
+  <text x="434" y="127" font-size="7.8" fill="#1e3a8a">Неког. орт.: ½·exp(−E/2N₀)</text>
+  <line x1="414" y1="135" x2="430" y2="135" stroke="#059669" stroke-width="1.8"/>
+  <text x="434" y="138" font-size="7.8" fill="#065f46">Ког. орт.: 1−Φ(√(E/N₀))</text>
+  <line x1="414" y1="146" x2="430" y2="146" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="434" y="149" font-size="7.8" fill="#5b21b6">Ког. ФМ: 1−Φ(√(2E/N₀))</text>
+</svg>

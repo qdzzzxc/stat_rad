@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q10-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+    <marker id="q10-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="q10-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Complex decomposition S_xy = C_xy - j Q_xy -->
+  <rect x="8" y="8" width="346" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Взаимная СПМ S_xy(ω) = C_xy(ω) − jQ_xy(ω)</text>
+
+  <!-- Formula banner -->
+  <rect x="20" y="34" width="322" height="24" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="181" y="50" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1d4ed8">K_xy(τ)  ⟷  S_xy(ω) = |S_xy(ω)| · exp(j φ_xy(ω))</text>
+
+  <!-- Mini plot 1: Even real part C_xy(omega) -->
+  <rect x="20" y="66" width="154" height="108" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="97" y="80" text-anchor="middle" font-size="8.4" font-weight="700" fill="#1d4ed8">Re: C_xy(ω) (чётная)</text>
+  <line x1="30" y1="146" x2="164" y2="146" stroke="#475569" stroke-width="1" marker-end="url(#q10-arr)"/>
+  <line x1="97" y1="164" x2="97" y2="88" stroke="#475569" stroke-width="1" marker-end="url(#q10-arr)"/>
+  <path d="M 38 146 C 58 146, 72 98, 97 98 C 122 98, 136 146, 156 146" fill="none" stroke="#2563eb" stroke-width="1.9"/>
+  <text x="97" y="168" text-anchor="middle" font-size="7.6" fill="#475569">синфазная связь (чётн. K_xy)</text>
+
+  <!-- Mini plot 2: Odd imaginary part Q_xy(omega) -->
+  <rect x="184" y="66" width="158" height="108" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="263" y="80" text-anchor="middle" font-size="8.4" font-weight="700" fill="#6d28d9">Im: Q_xy(ω) (нечётная)</text>
+  <line x1="194" y1="126" x2="332" y2="126" stroke="#475569" stroke-width="1" marker-end="url(#q10-arr)"/>
+  <line x1="263" y1="162" x2="263" y2="88" stroke="#475569" stroke-width="1" marker-end="url(#q10-arr)"/>
+  <path d="M 202 126 C 218 126, 226 154, 240 150 C 252 146, 258 134, 263 126 C 268 118, 274 106, 286 102 C 300 98, 308 126, 324 126" fill="none" stroke="#7c3aed" stroke-width="1.9"/>
+  <text x="263" y="168" text-anchor="middle" font-size="7.6" fill="#475569">квадратурная связь (нечётн. K_xy)</text>
+
+  <!-- Right Panel: Hermitian symmetry & Coherence -->
+  <rect x="364" y="8" width="328" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="376" y="25" font-size="10" font-weight="700" fill="#0f172a">Эрмитова симметрия и когерентность γ²(ω)</text>
+
+  <!-- Complex plane -->
+  <line x1="392" y1="84" x2="544" y2="84" stroke="#475569" stroke-width="1.1" marker-end="url(#q10-arr)"/>
+  <line x1="418" y1="122" x2="418" y2="40" stroke="#475569" stroke-width="1.1" marker-end="url(#q10-arr)"/>
+  <text x="538" y="96" font-size="8.2" font-weight="700" fill="#475569">Re</text>
+  <text x="424" y="47" font-size="8.2" font-weight="700" fill="#475569">Im</text>
+
+  <!-- Vectors S_xy and S_yx = S_xy* -->
+  <line x1="418" y1="84" x2="508" y2="54" stroke="#2563eb" stroke-width="2" marker-end="url(#q10-arr-b)"/>
+  <line x1="418" y1="84" x2="508" y2="114" stroke="#059669" stroke-width="2" marker-end="url(#q10-arr-g)"/>
+  <line x1="508" y1="54" x2="508" y2="114" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="514" y="54" font-size="8.5" font-weight="700" fill="#1d4ed8">S_xy(ω)</text>
+  <text x="514" y="117" font-size="8.5" font-weight="700" fill="#047857">S_yx(ω) = S_xy*(ω)</text>
+  <text x="454" y="79" font-size="7.8" fill="#1d4ed8">+φ_xy</text>
+  <text x="454" y="95" font-size="7.8" fill="#047857">−φ_xy</text>
+
+  <!-- Symmetry summary right of plane -->
+  <rect x="576" y="42" width="104" height="72" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="628" y="58" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0f172a">R_xy(τ)=R_yx(−τ)</text>
+  <text x="628" y="73" text-anchor="middle" font-size="9" font-weight="700" fill="#6d28d9">⇓</text>
+  <text x="628" y="88" text-anchor="middle" font-size="8.3" font-weight="700" fill="#1d4ed8">S_xy(ω)=S_yx*(ω)</text>
+  <text x="628" y="104" text-anchor="middle" font-size="7.8" fill="#475569">S_xy(−ω)=S_xy*(ω)</text>
+
+  <!-- Coherence bar -->
+  <rect x="376" y="128" width="304" height="48" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.1"/>
+  <text x="528" y="143" text-anchor="middle" font-size="8.6" font-weight="700" fill="#b45309">Функция когерентности:  γ²(ω) = |S_xy(ω)|² / (S_x(ω)·S_y(ω))</text>
+  <line x1="396" y1="158" x2="660" y2="158" stroke="#d97706" stroke-width="2.2"/>
+  <circle cx="396" cy="158" r="3" fill="#dc2626"/>
+  <circle cx="660" cy="158" r="3" fill="#059669"/>
+  <text x="396" y="171" text-anchor="start" font-size="7.8" font-weight="700" fill="#b91c1c">γ² = 0: независимы</text>
+  <text x="660" y="171" text-anchor="end" font-size="7.8" font-weight="700" fill="#047857">γ² = 1: линейно зависимы</text>
+</svg>

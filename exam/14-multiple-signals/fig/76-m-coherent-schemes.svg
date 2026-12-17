@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q76-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#475569"/>
+    </marker>
+    <marker id="q76-arr-b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Левая панель: Корреляционная схема -->
+  <rect x="5" y="5" width="345" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="17" y="23" font-size="10" font-weight="700" fill="#0f172a">1. Корреляционный различитель (m каналов)</text>
+
+  <!-- Вход u(t) -->
+  <text x="14" y="108" font-size="9.5" font-weight="700" fill="#1d4ed8">u(t)</text>
+  <line x1="36" y1="104" x2="54" y2="104" stroke="#475569" stroke-width="1.3"/>
+  <line x1="54" y1="52" x2="54" y2="162" stroke="#475569" stroke-width="1.3"/>
+
+  <!-- Канал 1 -->
+  <line x1="54" y1="52" x2="77" y2="52" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <circle cx="88" cy="52" r="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">×</text>
+  <line x1="88" y1="76" x2="88" y2="63" stroke="#d97706" stroke-width="1.1" marker-end="url(#q76-arr)"/>
+  <text x="88" y="85" text-anchor="middle" font-size="8" font-weight="700" fill="#b45309">s₁(t)</text>
+  <line x1="98" y1="52" x2="122" y2="52" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <rect x="124" y="38" width="54" height="28" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="151" y="55" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">∫₀ᵀ dt</text>
+  <line x1="178" y1="52" x2="228" y2="85" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <text x="196" y="57" font-size="8.5" fill="#334155">q₁</text>
+
+  <!-- Канал 2 -->
+  <line x1="54" y1="104" x2="77" y2="104" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <circle cx="88" cy="104" r="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="88" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">×</text>
+  <line x1="88" y1="128" x2="88" y2="115" stroke="#d97706" stroke-width="1.1" marker-end="url(#q76-arr)"/>
+  <text x="88" y="137" text-anchor="middle" font-size="8" font-weight="700" fill="#b45309">s₂(t)</text>
+  <line x1="98" y1="104" x2="122" y2="104" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <rect x="124" y="90" width="54" height="28" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="151" y="107" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">∫₀ᵀ dt</text>
+  <line x1="178" y1="104" x2="226" y2="104" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <text x="196" y="100" font-size="8.5" fill="#334155">q₂</text>
+
+  <!-- Многоточие -->
+  <text x="151" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">⋮</text>
+
+  <!-- Канал m -->
+  <line x1="54" y1="162" x2="77" y2="162" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <circle cx="88" cy="162" r="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="88" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">×</text>
+  <line x1="88" y1="186" x2="88" y2="173" stroke="#d97706" stroke-width="1.1" marker-end="url(#q76-arr)"/>
+  <text x="88" y="195" text-anchor="middle" font-size="8" font-weight="700" fill="#b45309">sₘ(t)</text>
+  <line x1="98" y1="162" x2="122" y2="162" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <rect x="124" y="148" width="54" height="28" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="151" y="165" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">∫₀ᵀ dt</text>
+  <line x1="178" y1="162" x2="228" y2="123" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <text x="196" y="166" font-size="8.5" fill="#334155">qₘ</text>
+
+  <!-- РУ выбора максимума -->
+  <rect x="228" y="72" width="68" height="64" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="262" y="95" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">РУ</text>
+  <text x="262" y="109" text-anchor="middle" font-size="8.2" fill="#065f46">выбор</text>
+  <text x="262" y="121" text-anchor="middle" font-size="8.8" font-weight="700" fill="#047857">max qᵢ</text>
+  <line x1="296" y1="104" x2="320" y2="104" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q76-arr-b)"/>
+  <text x="334" y="108" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">ŝ_l</text>
+
+  <!-- Правая панель: Фильтровая схема -->
+  <rect x="360" y="5" width="335" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="372" y="23" font-size="10" font-weight="700" fill="#0f172a">2. Фильтровой различитель (банк из m СФ)</text>
+
+  <!-- Вход u(t) -->
+  <text x="369" y="108" font-size="9.5" font-weight="700" fill="#1d4ed8">u(t)</text>
+  <line x1="391" y1="104" x2="409" y2="104" stroke="#475569" stroke-width="1.3"/>
+  <line x1="409" y1="52" x2="409" y2="162" stroke="#475569" stroke-width="1.3"/>
+
+  <!-- СФ 1 -->
+  <line x1="409" y1="52" x2="432" y2="52" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <rect x="434" y="38" width="90" height="28" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="479" y="50" text-anchor="middle" font-size="9" font-weight="700" fill="#6d28d9">СФ₁</text>
+  <text x="479" y="61" text-anchor="middle" font-size="7.5" fill="#4c1d95">h₁(t) = c·s₁(T−t)</text>
+  <line x1="524" y1="52" x2="574" y2="85" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <circle cx="543" cy="64" r="2.5" fill="#d97706"/>
+
+  <!-- СФ 2 -->
+  <line x1="409" y1="104" x2="432" y2="104" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <rect x="434" y="90" width="90" height="28" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="479" y="102" text-anchor="middle" font-size="9" font-weight="700" fill="#6d28d9">СФ₂</text>
+  <text x="479" y="113" text-anchor="middle" font-size="7.5" fill="#4c1d95">h₂(t) = c·s₂(T−t)</text>
+  <line x1="524" y1="104" x2="572" y2="104" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <circle cx="543" cy="104" r="2.5" fill="#d97706"/>
+
+  <!-- Многоточие -->
+  <text x="479" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">⋮</text>
+
+  <!-- СФ m -->
+  <line x1="409" y1="162" x2="432" y2="162" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <rect x="434" y="148" width="90" height="28" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="479" y="160" text-anchor="middle" font-size="9" font-weight="700" fill="#6d28d9">СФₘ</text>
+  <text x="479" y="171" text-anchor="middle" font-size="7.5" fill="#4c1d95">hₘ(t) = c·sₘ(T−t)</text>
+  <line x1="524" y1="162" x2="574" y2="123" stroke="#475569" stroke-width="1.2" marker-end="url(#q76-arr)"/>
+  <circle cx="543" cy="147" r="2.5" fill="#d97706"/>
+
+  <!-- Линия отсчёта t = T -->
+  <line x1="543" y1="42" x2="543" y2="176" stroke="#d97706" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="543" y="191" text-anchor="middle" font-size="8.2" font-weight="700" fill="#b45309">отсчёт t = T</text>
+
+  <!-- РУ выбора максимума -->
+  <rect x="574" y="72" width="68" height="64" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="608" y="95" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">РУ</text>
+  <text x="608" y="109" text-anchor="middle" font-size="8.2" fill="#065f46">выбор</text>
+  <text x="608" y="121" text-anchor="middle" font-size="8.8" font-weight="700" fill="#047857">max yᵢ(T)</text>
+  <line x1="642" y1="104" x2="666" y2="104" stroke="#2563eb" stroke-width="1.4" marker-end="url(#q76-arr-b)"/>
+  <text x="680" y="108" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">ŝ_l</text>
+</svg>

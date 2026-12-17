@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 202" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q57-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="q57-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="q57-arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#059669"/>
+    </marker>
+    <marker id="q57-arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Optimization problem setup -->
+  <rect x="6" y="6" width="374" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="24" font-size="10" font-weight="700" fill="#0f172a">Постановка задачи оптимизации линейного фильтра</text>
+
+  <!-- Input -->
+  <text x="18" y="50" font-size="8.6" font-weight="700" fill="#0f172a">u(t) = s(t) + n(t)</text>
+  <text x="18" y="75" font-size="8" fill="#475569">S_вх(jω), S_n(ω)=N₀/2</text>
+  <line x1="18" y1="58" x2="112" y2="58" stroke="#475569" stroke-width="1.3" marker-end="url(#q57-arr)"/>
+
+  <!-- Linear filter box -->
+  <rect x="114" y="40" width="96" height="36" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="162" y="55" font-size="8.8" font-weight="700" fill="#1d4ed8" text-anchor="middle">Линейный</text>
+  <text x="162" y="68" font-size="8.5" fill="#0f172a" text-anchor="middle">фильтр K(jω)</text>
+
+  <!-- Output to sampler -->
+  <line x1="210" y1="58" x2="254" y2="58" stroke="#475569" stroke-width="1.3" marker-end="url(#q57-arr)"/>
+  <text x="232" y="51" font-size="7.8" fill="#475569" text-anchor="middle">u_вых</text>
+
+  <!-- Criterion box -->
+  <rect x="256" y="38" width="114" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="313" y="52" font-size="8.4" font-weight="700" fill="#047857" text-anchor="middle">Отсчёт в t = t₀</text>
+  <text x="313" y="65" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="middle">ρ_вых = s²(t₀)/σ²</text>
+  <text x="313" y="74" font-size="7.8" fill="#047857" text-anchor="middle">→ max по K(jω)</text>
+
+  <!-- Two formula cards below -->
+  <rect x="18" y="92" width="352" height="44" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="28" y="108" font-size="8.5" font-weight="700" fill="#1d4ed8">Сигнал в t₀:</text>
+  <text x="104" y="108" font-size="8.4" fill="#0f172a">s_вых(t₀) = (1/2π) ∫ S_вх(jω)·K(jω)·eʲωt₀ dω</text>
+  <text x="28" y="126" font-size="8.5" font-weight="700" fill="#b91c1c">Шум на вых.:</text>
+  <text x="104" y="126" font-size="8.4" fill="#0f172a">σ²_n,вых = (1/2π) ∫ S_n(ω)·|K(jω)|² dω</text>
+
+  <rect x="18" y="144" width="352" height="42" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="28" y="159" font-size="8.6" font-weight="700" fill="#6d28d9">Подстановка для Коши–Буняковского:</text>
+  <text x="28" y="175" font-size="8.2" fill="#0f172a">A(ω) = √S_n(ω)·K(jω),    B(ω) = S_вх(jω)eʲωt₀ / √S_n(ω)</text>
+
+  <!-- Right panel: Geometric meaning of Cauchy-Schwarz -->
+  <rect x="390" y="6" width="304" height="190" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="402" y="24" font-size="10" font-weight="700" fill="#0f172a">Геометрический смысл Коши–Буняковского</text>
+
+  <!-- Origin and vectors -->
+  <circle cx="426" cy="116" r="2.8" fill="#0f172a"/>
+  <text x="415" y="120" font-size="8.5" fill="#475569">0</text>
+
+  <!-- Reference vector B*(omega) -->
+  <line x1="426" y1="116" x2="626" y2="116" stroke="#059669" stroke-width="2.2" marker-end="url(#q57-arr-g)"/>
+  <text x="530" y="131" font-size="8.5" font-weight="700" fill="#047857" text-anchor="middle">B*(ω) ∝ S*_вх(jω)e⁻ʲωt₀</text>
+
+  <!-- Arbitrary filter vector A(omega) at angle -->
+  <line x1="426" y1="116" x2="574" y2="54" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#q57-arr-a)"/>
+  <text x="478" y="66" font-size="8.5" font-weight="700" fill="#b45309">Произвольный A(ω)</text>
+  <text x="582" y="56" font-size="8" fill="#b45309">ρ &lt; ρ_max</text>
+
+  <!-- Projection dashed line -->
+  <line x1="574" y1="54" x2="574" y2="116" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Angle arc -->
+  <path d="M472,116 A46,46 0 0,0 468,98" fill="none" stroke="#d97706" stroke-width="1.3"/>
+  <text x="480" y="106" font-size="8.5" font-weight="700" fill="#b45309">θ</text>
+
+  <!-- Optimal collinear vector A_opt -->
+  <line x1="426" y1="111" x2="656" y2="111" stroke="#2563eb" stroke-width="2.4" marker-end="url(#q57-arr-b)"/>
+  <text x="576" y="102" font-size="8.5" font-weight="700" fill="#1d4ed8">A_опт = a·B* (θ = 0)</text>
+
+  <!-- Result box -->
+  <rect x="402" y="144" width="280" height="42" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="542" y="159" font-size="8.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">|⟨A, B⟩|² ≤ ‖A‖²·‖B‖²  ⇒  равенство при A = a·B*</text>
+  <text x="542" y="175" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">K_СФ(jω) = C·S*_вх(jω)·e⁻ʲωt₀  (в БГШ)</text>
+</svg>

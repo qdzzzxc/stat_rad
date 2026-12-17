@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q20-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#475569"/>
+    </marker>
+    <marker id="q20-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Mean-square convergence of difference quotient -->
+  <rect x="8" y="8" width="336" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Сходимость разностного отношения в с.к.с.</text>
+
+  <!-- Axes -->
+  <line x1="34" y1="146" x2="328" y2="146" stroke="#475569" stroke-width="1.2" marker-end="url(#q20-arr)"/>
+  <line x1="34" y1="146" x2="34" y2="40" stroke="#475569" stroke-width="1.2" marker-end="url(#q20-arr)"/>
+  <text x="321" y="158" font-size="9" fill="#475569">t</text>
+  <text x="14" y="47" font-size="9" fill="#475569">ξ(t)</text>
+
+  <!-- Smooth realization curve -->
+  <path d="M40,126 C86,120 120,76 168,68 C214,60 250,94 316,74" fill="none" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- Secant line through t and t+dt -->
+  <line x1="88" y1="112" x2="216" y2="52" stroke="#d97706" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <!-- Tangent line at t -->
+  <line x1="78" y1="116" x2="182" y2="46" stroke="#059669" stroke-width="1.6"/>
+
+  <!-- Points t and t+dt -->
+  <line x1="118" y1="92" x2="118" y2="146" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <line x1="178" y1="68" x2="178" y2="146" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <circle cx="118" cy="92" r="3.2" fill="#059669"/>
+  <circle cx="178" cy="68" r="3.2" fill="#d97706"/>
+  <text x="115" y="158" font-size="8.5" font-weight="700" fill="#047857">t</text>
+  <text x="166" y="158" font-size="8.5" font-weight="700" fill="#b45309">t + Δt</text>
+
+  <!-- Labels -->
+  <text x="184" y="50" font-size="8" font-weight="700" fill="#047857">наклон η(t) = dξ/dt</text>
+  <text x="216" y="106" font-size="8" font-weight="700" fill="#b45309">секущая Δξ / Δt</text>
+  <line x1="172" y1="138" x2="124" y2="138" stroke="#2563eb" stroke-width="1.2" marker-end="url(#q20-arr-b)"/>
+  <text x="148" y="134" font-size="8" font-weight="700" fill="#1d4ed8" text-anchor="middle">Δt → 0</text>
+
+  <!-- Formula pill -->
+  <rect x="20" y="164" width="312" height="17" rx="4" fill="#ecfdf5"/>
+  <text x="176" y="176" font-size="8" font-weight="700" fill="#047857" text-anchor="middle">lim M{ [η(t) − (ξ(t+Δt) − ξ(t))/Δt]² } = 0</text>
+
+  <!-- Right panel: Existence condition via d2K/dt1dt2 & spectrum -->
+  <rect x="356" y="8" width="336" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="368" y="25" font-size="10" font-weight="700" fill="#0f172a">Условие существования производной в с.к.с.</text>
+
+  <!-- Sub-card 1: Correlation criterion -->
+  <rect x="368" y="34" width="312" height="72" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Mini plot of smooth vs sharp R_xi(tau) -->
+  <line x1="380" y1="92" x2="486" y2="92" stroke="#475569" stroke-width="1"/>
+  <line x1="433" y1="95" x2="433" y2="42" stroke="#475569" stroke-width="1"/>
+  <!-- Smooth top (differentiable) -->
+  <path d="M386,90 C406,88 416,48 433,48 C450,48 460,88 480,90" fill="none" stroke="#059669" stroke-width="1.8"/>
+  <!-- Sharp cusp (non-differentiable) -->
+  <path d="M392,90 L433,54 L474,90" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="433" y="102" font-size="7.5" fill="#475569" text-anchor="middle">τ = 0 (гладко vs излом)</text>
+
+  <!-- Text for correlation criterion -->
+  <text x="498" y="50" font-size="8.5" font-weight="700" fill="#047857">Корреляционный критерий:</text>
+  <text x="498" y="65" font-size="8.5" fill="#0f172a">∃ ∂²K_ξ(t₁, t₂) / ∂t₁∂t₂</text>
+  <text x="498" y="79" font-size="8" fill="#065f46">стац.: K_η(τ) = −K_ξ''(τ)</text>
+  <text x="498" y="93" font-size="7.5" fill="#b91c1c">у излома / δ(τ) — нет dξ/dt</text>
+
+  <!-- Sub-card 2: Spectral criterion -->
+  <rect x="368" y="114" width="312" height="65" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="380" y="130" font-size="8.5" font-weight="700" fill="#1d4ed8">Спектральный критерий (стационарный СП):</text>
+  <text x="380" y="145" font-size="8.5" fill="#0f172a">K(jω) = jω  ⇒  S_η(ω) = ω² · S_ξ(ω)</text>
+  <text x="380" y="160" font-size="8.5" fill="#0f172a">D_η = (1/2π) ∫ ω² S_ξ(ω) dω &lt; ∞</text>
+  <text x="380" y="173" font-size="7.5" fill="#b91c1c">для S_ξ ~ |ω|⁻ᵖ нужно p &gt; 3 (у белого шума p = 0 — не дифф.)</text>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q65-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Quadrature correlation receiver -->
+  <rect x="8" y="8" width="424" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">1. Квадратурная корреляционная схема</text>
+
+  <!-- Input u(t) -->
+  <text x="15" y="102" font-size="9.5" font-weight="700" fill="#0f172a">u(t)</text>
+  <line x1="36" y1="99" x2="54" y2="99" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="54" cy="99" r="2.2" fill="#475569"/>
+  <!-- Split to upper and lower branch -->
+  <polyline points="54,99 54,60 72,60" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <polyline points="54,99 54,136 72,136" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+
+  <!-- Upper multiplier -->
+  <circle cx="85" cy="60" r="11" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="85" y="63.5" font-size="11" font-weight="700" fill="#1d4ed8" text-anchor="middle">×</text>
+  <line x1="85" y1="36" x2="85" y2="47" stroke="#2563eb" stroke-width="1.2" marker-end="url(#q65-arr)"/>
+  <text x="95" y="42" font-size="8.2" fill="#1d4ed8" font-weight="600">cos ω₀t (s₁)</text>
+
+  <!-- Upper integrator -->
+  <line x1="96" y1="60" x2="112" y2="60" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <rect x="114" y="46" width="46" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="137" y="64" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">∫₀ᵀ dt</text>
+
+  <!-- Upper squarer -->
+  <line x1="160" y1="60" x2="178" y2="60" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <rect x="180" y="46" width="38" height="28" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="199" y="63" font-size="9.5" font-weight="700" fill="#6d28d9" text-anchor="middle">Кв</text>
+
+  <!-- Lower multiplier -->
+  <circle cx="85" cy="136" r="11" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="85" y="139.5" font-size="11" font-weight="700" fill="#1d4ed8" text-anchor="middle">×</text>
+  <line x1="85" y1="162" x2="85" y2="149" stroke="#2563eb" stroke-width="1.2" marker-end="url(#q65-arr)"/>
+  <text x="95" y="162" font-size="8.2" fill="#1d4ed8" font-weight="600">sin ω₀t (ŝ₁)</text>
+
+  <!-- Lower integrator -->
+  <line x1="96" y1="136" x2="112" y2="136" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <rect x="114" y="122" width="46" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="137" y="140" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">∫₀ᵀ dt</text>
+
+  <!-- Lower squarer -->
+  <line x1="160" y1="136" x2="178" y2="136" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <rect x="180" y="122" width="38" height="28" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="199" y="139" font-size="9.5" font-weight="700" fill="#6d28d9" text-anchor="middle">Кв</text>
+
+  <!-- Summer -->
+  <polyline points="218,60 248,60 248,85" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <polyline points="218,136 248,136 248,113" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <circle cx="248" cy="99" r="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="248" y="103" font-size="11" font-weight="700" fill="#047857" text-anchor="middle">Σ</text>
+
+  <!-- Sqrt -->
+  <line x1="260" y1="99" x2="276" y2="99" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <rect x="278" y="85" width="34" height="28" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="295" y="103" font-size="11" font-weight="700" fill="#047857" text-anchor="middle">√</text>
+
+  <!-- Threshold device -->
+  <line x1="312" y1="99" x2="334" y2="99" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <text x="323" y="92" font-size="8.8" font-weight="700" fill="#047857" text-anchor="middle">z′</text>
+  <rect x="336" y="83" width="44" height="32" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text x="358" y="98" font-size="9.5" font-weight="700" fill="#b45309" text-anchor="middle">ПУ</text>
+  <text x="358" y="109" font-size="7.8" fill="#b45309" text-anchor="middle">порог h</text>
+
+  <line x1="380" y1="99" x2="398" y2="99" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <text x="401" y="96" font-size="8.8" font-weight="700" fill="#047857">H₁</text>
+  <text x="401" y="108" font-size="8.8" font-weight="700" fill="#475569">H₀</text>
+
+  <text x="20" y="186" font-size="8.2" fill="#475569">Опоры единичной амплитуды; блок √ можно опустить (тогда порог h²)</text>
+
+  <!-- Right panel: Matched filter + envelope detector -->
+  <rect x="440" y="8" width="252" height="189" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="452" y="25" font-size="10" font-weight="700" fill="#0f172a">2. Фильтровая схема (СФ + ДО)</text>
+
+  <!-- Input u(t) -->
+  <text x="448" y="75" font-size="9.5" font-weight="700" fill="#0f172a">u(t)</text>
+  <line x1="468" y1="72" x2="482" y2="72" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+
+  <!-- SF -->
+  <rect x="484" y="56" width="44" height="32" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="506" y="71" font-size="9.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">СФ</text>
+  <text x="506" y="82" font-size="7.2" fill="#1d4ed8" text-anchor="middle">s₁(T−t)</text>
+
+  <!-- Arrow to DO -->
+  <line x1="528" y1="72" x2="544" y2="72" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+
+  <!-- DO -->
+  <rect x="546" y="56" width="40" height="32" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="566" y="75" font-size="9.5" font-weight="700" fill="#047857" text-anchor="middle">ДО</text>
+
+  <!-- Sampling switch t=T -->
+  <line x1="586" y1="72" x2="598" y2="72" stroke="#475569" stroke-width="1.3"/>
+  <line x1="598" y1="72" x2="611" y2="63" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="598" cy="72" r="2" fill="#0f172a"/>
+  <circle cx="613" cy="72" r="2" fill="#0f172a"/>
+  <text x="605" y="92" font-size="7.8" fill="#475569" text-anchor="middle">t = T</text>
+
+  <!-- Arrow to PU -->
+  <line x1="615" y1="72" x2="626" y2="72" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <text x="621" y="64" font-size="8.2" font-weight="700" fill="#047857" text-anchor="middle">z′</text>
+
+  <!-- PU -->
+  <rect x="628" y="56" width="38" height="32" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+  <text x="647" y="71" font-size="9.2" font-weight="700" fill="#b45309" text-anchor="middle">ПУ</text>
+  <text x="647" y="82" font-size="7.5" fill="#b45309" text-anchor="middle">h</text>
+
+  <line x1="666" y1="72" x2="676" y2="72" stroke="#475569" stroke-width="1.3" marker-end="url(#q65-arr)"/>
+  <text x="678" y="69" font-size="8" font-weight="700" fill="#047857">H₁</text>
+  <text x="678" y="80" font-size="8" font-weight="700" fill="#475569">H₀</text>
+
+  <!-- Comparison callout box -->
+  <rect x="452" y="108" width="228" height="78" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+  <text x="462" y="124" font-size="8.8" font-weight="700" fill="#b45309">Совпадение со схемой вопроса 61:</text>
+  <text x="462" y="138" font-size="8.2" fill="#334155">• Структура полностью идентична</text>
+  <text x="462" y="151" font-size="8.2" fill="#334155">  обнаружителю со случайной фазой.</text>
+  <text x="462" y="164" font-size="8.2" fill="#334155">• Отличие — в калибровке порога h</text>
+  <text x="462" y="177" font-size="8.2" fill="#334155">  (зависит от средней энергии Ē).</text>
+</svg>

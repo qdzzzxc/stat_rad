@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q64-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="q64-arr-ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Bayesian averaging pipeline -->
+  <rect x="8" y="8" width="444" height="174" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Байесовское усреднение отношения правдоподобия</text>
+
+  <!-- Step 1 -->
+  <rect x="20" y="34" width="420" height="32" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="30" y="48" font-size="9.2" font-weight="700" fill="#1d4ed8">1. Условное ОП:</text>
+  <text x="122" y="48" font-size="9.2" fill="#0f172a">l(u | a, φ) = exp(−a²E₁/N₀ + (2a/N₀) ∫ u(t) s₁(t, φ) dt)</text>
+  <text x="30" y="60" font-size="8.2" fill="#475569">E = a²E₁, где E₁ — энергия сигнала с единичной амплитудой</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="120" y1="66" x2="120" y2="85" stroke="#475569" stroke-width="1.3" marker-end="url(#q64-arr)"/>
+  <text x="130" y="79" font-size="8.4" fill="#6d28d9" font-weight="600">∫ dφ · W(φ),  W(φ) = 1/(2π) на [−π, π]</text>
+
+  <!-- Step 2 -->
+  <rect x="20" y="88" width="420" height="30" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="30" y="102" font-size="9.2" font-weight="700" fill="#6d28d9">2. После фазы:</text>
+  <text x="122" y="102" font-size="9.2" fill="#0f172a">l(u | a) = exp(−a²E₁/N₀) · I₀(2a z′ / N₀)</text>
+  <text x="30" y="113" font-size="8.2" fill="#475569">z′ = √(z₁² + z₂²) — огибающая корреляции с опорным сигналом s₁(t)</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="120" y1="118" x2="120" y2="137" stroke="#475569" stroke-width="1.3" marker-end="url(#q64-arr)"/>
+  <text x="130" y="131" font-size="8.4" fill="#047857" font-weight="600">∫ da · W(a),  W(a) = (a/σₐ²) exp(−a²/2σₐ²)  (Рэлей)</text>
+
+  <!-- Step 3 -->
+  <rect x="20" y="140" width="420" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="30" y="155" font-size="9.2" font-weight="700" fill="#047857">3. Итог (Ē = 2σₐ²E₁):</text>
+  <text x="148" y="155" font-size="9.2" fill="#0f172a">l(u) = [N₀/(Ē+N₀)] · exp(2σₐ² z′² / [N₀(Ē+N₀)]) ≷ l₀</text>
+  <text x="30" y="168" font-size="8.8" font-weight="700" fill="#047857">Алгоритм:   z′ ≷ h   (сравнение огибающей с порогом h)</text>
+
+  <!-- Right panel: Monotonicity of l(u) vs z' -->
+  <rect x="460" y="8" width="232" height="174" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="472" y="25" font-size="10" font-weight="700" fill="#0f172a">Монотонность l(u) по z′</text>
+
+  <!-- Axes -->
+  <line x1="488" y1="152" x2="678" y2="152" stroke="#64748b" stroke-width="1.2" marker-end="url(#q64-arr-ax)"/>
+  <line x1="488" y1="152" x2="488" y2="38" stroke="#64748b" stroke-width="1.2" marker-end="url(#q64-arr-ax)"/>
+  <text x="670" y="165" font-size="9" fill="#334155" font-weight="600">z′</text>
+  <text x="494" y="44" font-size="9" fill="#334155" font-weight="600">l(u)</text>
+  <text x="476" y="163" font-size="8.5" fill="#64748b">0</text>
+
+  <!-- Decision regions along z' axis -->
+  <rect x="489" y="153" width="95" height="6" fill="#eff6ff"/>
+  <rect x="584" y="153" width="84" height="6" fill="#dcfce7"/>
+  <text x="526" y="172" font-size="8.8" font-weight="700" fill="#1d4ed8">H₀ (z′ &lt; h)</text>
+  <text x="612" y="172" font-size="8.8" font-weight="700" fill="#047857">H₁ (z′ &gt; h)</text>
+
+  <!-- Exponential-like monotonic curve l(z') -->
+  <path d="M 488,136 C 525,134 555,122 584,96 C 612,71 634,52 652,38" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="466" y="139" font-size="7.5" fill="#475569">N₀</text>
+  <line x1="464" y1="141" x2="484" y2="141" stroke="#475569" stroke-width="0.7"/>
+  <text x="463" y="149" font-size="7" fill="#475569">Ē+N₀</text>
+
+  <!-- Threshold l0 -> h -->
+  <line x1="488" y1="96" x2="584" y2="96" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="584" y1="96" x2="584" y2="152" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <circle cx="584" cy="96" r="3.2" fill="#dc2626"/>
+  <text x="473" y="99" font-size="9" font-weight="700" fill="#b91c1c">l₀</text>
+  <text x="580" y="164" font-size="9.2" font-weight="700" fill="#b91c1c">h</text>
+
+  <!-- Annotation -->
+  <text x="598" y="88" font-size="8.2" fill="#1d4ed8">exp(c · z′²)</text>
+  <text x="598" y="99" font-size="7.8" fill="#475569">строго растёт</text>
+</svg>

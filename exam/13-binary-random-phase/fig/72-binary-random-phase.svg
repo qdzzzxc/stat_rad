@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q72-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="q72-arr-ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,1.5 L8.5,5 L0,8.5 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Derivation pipeline -->
+  <rect x="8" y="8" width="430" height="174" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Вывод алгоритма некогерентного различения</text>
+
+  <!-- Step 1 -->
+  <rect x="20" y="34" width="406" height="32" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="28" y="48" font-size="8.8" font-weight="700" fill="#1d4ed8">1. Условное ОП:</text>
+  <text x="116" y="48" font-size="8.6" fill="#0f172a">l(u|φ₁,φ₀) = exp(−E₁/N₀ + q₁(φ₁)) / exp(−E₀/N₀ + q₀(φ₀))</text>
+  <text x="28" y="60" font-size="8" fill="#475569">φ₁, φ₀ — независимы, равномерны на [−π, π]: W(φ₁,₀) = 1/(2π)</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="110" y1="66" x2="110" y2="85" stroke="#475569" stroke-width="1.2" marker-end="url(#q72-arr)"/>
+  <text x="120" y="79" font-size="8.2" font-weight="600" fill="#6d28d9">усреднение числителя по φ₁, знаменателя по φ₀</text>
+
+  <!-- Step 2 -->
+  <rect x="20" y="88" width="406" height="30" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="28" y="102" font-size="8.8" font-weight="700" fill="#6d28d9">2. Безусловное ОП:</text>
+  <text x="134" y="102" font-size="8.8" fill="#0f172a">l(u) = [e^(−E₁/N₀) I₀(2z₁/N₀)] / [e^(−E₀/N₀) I₀(2z₀/N₀)] ≷ p₀/p₁</text>
+  <text x="28" y="113" font-size="8" fill="#475569">z₁, z₀ — огибающие корреляционных откликов в каналах s₁ и s₀</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="110" y1="118" x2="110" y2="137" stroke="#475569" stroke-width="1.2" marker-end="url(#q72-arr)"/>
+  <text x="120" y="131" font-size="8.2" font-weight="600" fill="#047857">логарифмирование ln l(u) ≷ ln(p₀/p₁)</text>
+
+  <!-- Step 3 -->
+  <rect x="20" y="140" width="406" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="28" y="155" font-size="8.8" font-weight="700" fill="#047857">3. Общий алгоритм:</text>
+  <text x="134" y="155" font-size="8.6" fill="#0f172a">ln I₀(2z₁/N₀) − ln I₀(2z₀/N₀) ≷ ln(p₀/p₁) + (E₁−E₀)/N₀</text>
+  <text x="28" y="168" font-size="8.6" font-weight="700" fill="#047857">При E₁ = E₀ и p₁ = p₀:   z₁ ≷ z₀   (выбор большей огибающей)</text>
+
+  <!-- Right panel: Monotonicity of ln I0(x) -->
+  <rect x="446" y="8" width="246" height="174" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="458" y="25" font-size="10" font-weight="700" fill="#0f172a">Монотонность ln I₀(x) при x ≥ 0</text>
+
+  <!-- Axes -->
+  <line x1="476" y1="128" x2="676" y2="128" stroke="#64748b" stroke-width="1.2" marker-end="url(#q72-arr-ax)"/>
+  <line x1="476" y1="128" x2="476" y2="38" stroke="#64748b" stroke-width="1.2" marker-end="url(#q72-arr-ax)"/>
+  <text x="668" y="140" font-size="8.6" font-weight="600" fill="#334155">x</text>
+  <text x="482" y="44" font-size="8.6" font-weight="600" fill="#334155">ln I₀(x)</text>
+  <text x="466" y="138" font-size="8" fill="#64748b">0</text>
+
+  <!-- Curve ln I0(x): quadratic near 0, linear at large x -->
+  <path d="M 476,128 Q 512,126 556,102 L 656,46" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+
+  <!-- Two points: x0 -> z0, x1 -> z1 -->
+  <line x1="542" y1="128" x2="542" y2="110" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="476" y1="110" x2="542" y2="110" stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <circle cx="542" cy="110" r="3" fill="#7c3aed"/>
+  <text x="542" y="140" font-size="8.2" font-weight="700" fill="#6d28d9" text-anchor="middle">2z₀/N₀</text>
+
+  <line x1="616" y1="128" x2="616" y2="68" stroke="#059669" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="476" y1="68" x2="616" y2="68" stroke="#059669" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <circle cx="616" cy="68" r="3" fill="#059669"/>
+  <text x="616" y="140" font-size="8.2" font-weight="700" fill="#047857" text-anchor="middle">2z₁/N₀</text>
+
+  <!-- Asymptotics note -->
+  <text x="580" y="56" font-size="7.6" fill="#475569">≈ x (x ≫ 1)</text>
+  <text x="488" y="121" font-size="7.4" fill="#475569">≈ x²/4</text>
+
+  <!-- Bottom rule badge -->
+  <rect x="458" y="148" width="222" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="569" y="164" font-size="8.6" font-weight="700" fill="#047857" text-anchor="middle">I₀(x) строго растёт ⇒ z₁ ≷ z₀</text>
+</svg>

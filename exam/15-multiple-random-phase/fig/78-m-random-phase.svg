@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q78-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#475569"/>
+    </marker>
+    <marker id="q78-arr-b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Левая панель: Алгоритм некогерентного различения -->
+  <rect x="5" y="5" width="490" height="180" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="17" y="23" font-size="10" font-weight="700" fill="#0f172a">Алгоритм некогерентного различения m сигналов со случайной фазой</text>
+
+  <!-- Вход -->
+  <rect x="14" y="78" width="84" height="46" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="56" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1d4ed8">u(t)</text>
+  <text x="56" y="109" text-anchor="middle" font-size="7.8" fill="#1e3a8a">s_l(t, φ_l) + n(t)</text>
+  <text x="56" y="119" text-anchor="middle" font-size="7.2" fill="#475569">φ ~ U[−π, π]</text>
+
+  <!-- Разветвление -->
+  <line x1="98" y1="101" x2="116" y2="101" stroke="#475569" stroke-width="1.3"/>
+  <line x1="116" y1="53" x2="116" y2="155" stroke="#475569" stroke-width="1.3"/>
+  <line x1="116" y1="53" x2="132" y2="53" stroke="#475569" stroke-width="1.2" marker-end="url(#q78-arr)"/>
+  <line x1="116" y1="95" x2="132" y2="95" stroke="#475569" stroke-width="1.2" marker-end="url(#q78-arr)"/>
+  <line x1="116" y1="155" x2="132" y2="155" stroke="#475569" stroke-width="1.2" marker-end="url(#q78-arr)"/>
+
+  <!-- Ветви вычисления огибающих -->
+  <rect x="134" y="38" width="102" height="30" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="185" y="51" text-anchor="middle" font-size="8.6" font-weight="700" fill="#0f172a">z₁ = √(X₁² + Y₁²)</text>
+  <text x="185" y="62" text-anchor="middle" font-size="7.3" fill="#64748b">огибающая канала 1</text>
+
+  <rect x="134" y="80" width="102" height="30" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="185" y="93" text-anchor="middle" font-size="8.6" font-weight="700" fill="#0f172a">z₂ = √(X₂² + Y₂²)</text>
+  <text x="185" y="104" text-anchor="middle" font-size="7.3" fill="#64748b">огибающая канала 2</text>
+
+  <text x="185" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">⋮</text>
+
+  <rect x="134" y="140" width="102" height="30" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="185" y="153" text-anchor="middle" font-size="8.6" font-weight="700" fill="#0f172a">zₘ = √(Xₘ² + Yₘ²)</text>
+  <text x="185" y="164" text-anchor="middle" font-size="7.3" fill="#64748b">огибающая канала m</text>
+
+  <!-- Стрелки к взвешиванию -->
+  <line x1="236" y1="53" x2="256" y2="53" stroke="#475569" stroke-width="1.2" marker-end="url(#q78-arr)"/>
+  <line x1="236" y1="95" x2="256" y2="95" stroke="#475569" stroke-width="1.2" marker-end="url(#q78-arr)"/>
+  <line x1="236" y1="155" x2="256" y2="155" stroke="#475569" stroke-width="1.2" marker-end="url(#q78-arr)"/>
+
+  <!-- Блок правдоподобия -->
+  <rect x="258" y="38" width="96" height="132" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="306" y="60" text-anchor="middle" font-size="8.4" font-weight="700" fill="#6d28d9">Усреднение по φᵢ</text>
+  <text x="306" y="82" text-anchor="middle" font-size="8.4" font-weight="700" fill="#0f172a">Lᵢ = pᵢ·e^(−Eᵢ/N₀)</text>
+  <text x="306" y="96" text-anchor="middle" font-size="8.8" font-weight="700" fill="#4c1d95">× I₀(2zᵢ / N₀)</text>
+  <line x1="270" y1="112" x2="342" y2="112" stroke="#c4b5fd" stroke-width="0.9"/>
+  <text x="306" y="128" text-anchor="middle" font-size="7.6" fill="#4c1d95">I₀ — модиф. ф-я</text>
+  <text x="306" y="139" text-anchor="middle" font-size="7.6" fill="#4c1d95">Бесселя 0-го рода</text>
+  <text x="306" y="155" text-anchor="middle" font-size="7.4" fill="#64748b">(строго возрастает)</text>
+
+  <!-- Стрелка к arg max -->
+  <line x1="354" y1="101" x2="374" y2="101" stroke="#475569" stroke-width="1.3" marker-end="url(#q78-arr)"/>
+
+  <!-- Блок arg max -->
+  <rect x="376" y="72" width="66" height="58" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="409" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">arg max</text>
+  <text x="409" y="110" text-anchor="middle" font-size="8.4" fill="#065f46">i = 1..m</text>
+  <text x="409" y="122" text-anchor="middle" font-size="8.4" fill="#065f46">Lᵢ (или zᵢ)</text>
+
+  <!-- Выход -->
+  <line x1="442" y1="101" x2="462" y2="101" stroke="#2563eb" stroke-width="1.5" marker-end="url(#q78-arr-b)"/>
+  <text x="477" y="98" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">ŝ = s_l</text>
+  <text x="477" y="111" text-anchor="middle" font-size="7.8" fill="#475569">решение</text>
+
+  <!-- Правая панель: Частный случай равных энергий -->
+  <rect x="505" y="5" width="190" height="180" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="517" y="23" font-size="10" font-weight="700" fill="#0f172a">При Eᵢ = E и pᵢ = 1/m</text>
+
+  <rect x="516" y="34" width="168" height="62" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.1"/>
+  <text x="600" y="50" text-anchor="middle" font-size="8.4" font-weight="700" fill="#b45309">Упрощённое правило:</text>
+  <text x="600" y="67" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">z_l &gt; zᵢ  (v_l &gt; vᵢ)</text>
+  <text x="600" y="81" text-anchor="middle" font-size="7.6" fill="#92400e">i = 1, ..., m (i ≠ l)</text>
+  <text x="600" y="91" text-anchor="middle" font-size="7.4" fill="#92400e">вычисление I₀ не требуется</text>
+
+  <rect x="516" y="106" width="168" height="68" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="600" y="122" text-anchor="middle" font-size="8.4" font-weight="700" fill="#1d4ed8">Квадратурные отклики</text>
+  <text x="600" y="137" text-anchor="middle" font-size="8.2" fill="#0f172a">Xᵢ = ∫₀ᵀ u(t)·sᵢ(t) dt</text>
+  <text x="600" y="151" text-anchor="middle" font-size="8.2" fill="#0f172a">Yᵢ = ∫₀ᵀ u(t)·ŝᵢ(t) dt</text>
+  <text x="600" y="165" text-anchor="middle" font-size="7.6" fill="#1e3a8a">достаточно сравнить zᵢ² = Xᵢ²+Yᵢ²</text>
+</svg>

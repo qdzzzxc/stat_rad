@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 210" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q55-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="q55-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Top panel: Correlator block diagram -->
+  <rect x="6" y="6" width="688" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="22" font-size="10" font-weight="700" fill="#0f172a">Структурная схема корреляционного обнаружителя (синхронизация по входу)</text>
+
+  <!-- Input arrow -->
+  <text x="18" y="44" font-size="9" font-weight="700" fill="#0f172a">u(t) = θs(t)+n(t)</text>
+  <line x1="18" y1="50" x2="124" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q55-arr)"/>
+
+  <!-- Multiplier -->
+  <circle cx="142" cy="50" r="15" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="142" y="54" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">×</text>
+
+  <!-- Reference generator below multiplier -->
+  <rect x="78" y="72" width="128" height="22" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.1"/>
+  <text x="142" y="86" font-size="8.5" font-weight="700" fill="#b45309" text-anchor="middle">Копия s(t) + синхр.</text>
+  <line x1="142" y1="72" x2="142" y2="66" stroke="#d97706" stroke-width="1.3" marker-end="url(#q55-arr)"/>
+
+  <!-- Arrow multiplier -> integrator -->
+  <line x1="157" y1="50" x2="218" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q55-arr)"/>
+  <text x="188" y="43" font-size="8.2" fill="#475569" text-anchor="middle">u(t)·s(t)</text>
+
+  <!-- Integrator -->
+  <rect x="220" y="33" width="124" height="34" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="282" y="48" font-size="9" font-weight="700" fill="#1d4ed8" text-anchor="middle">Интегратор</text>
+  <text x="282" y="61" font-size="8.5" fill="#0f172a" text-anchor="middle">(2/N₀) ∫₀ᵀ (·) dt</text>
+
+  <!-- Arrow integrator -> sampler -->
+  <line x1="344" y1="50" x2="398" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q55-arr)"/>
+
+  <!-- Sampler t=T -->
+  <rect x="400" y="35" width="76" height="30" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="438" y="48" font-size="8.5" font-weight="700" fill="#6d28d9" text-anchor="middle">Ключ</text>
+  <text x="438" y="59" font-size="8.2" fill="#0f172a" text-anchor="middle">отсчёт t = T</text>
+
+  <!-- Arrow sampler -> PU -->
+  <line x1="476" y1="50" x2="520" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q55-arr)"/>
+  <text x="498" y="43" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">q</text>
+
+  <!-- Threshold device PU -->
+  <rect x="522" y="33" width="84" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="564" y="48" font-size="9" font-weight="700" fill="#047857" text-anchor="middle">ПУ</text>
+  <text x="564" y="61" font-size="8.2" fill="#0f172a" text-anchor="middle">q ≷ z₀</text>
+  <line x1="564" y1="84" x2="564" y2="69" stroke="#dc2626" stroke-width="1.2" marker-end="url(#q55-arr)"/>
+  <text x="564" y="94" font-size="8.3" font-weight="700" fill="#b91c1c" text-anchor="middle">порог z₀</text>
+
+  <!-- Output decision -->
+  <line x1="606" y1="50" x2="644" y2="50" stroke="#475569" stroke-width="1.4" marker-end="url(#q55-arr)"/>
+  <text x="650" y="46" font-size="9" font-weight="700" fill="#047857">γ₁ (H₁)</text>
+  <text x="650" y="59" font-size="9" font-weight="700" fill="#475569">γ₀ (H₀)</text>
+
+  <!-- Bottom panel: Time waveforms -->
+  <rect x="6" y="106" width="688" height="98" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="121" font-size="9.8" font-weight="700" fill="#0f172a">Временные эпюры работы коррелятора на интервале [0, T]</text>
+
+  <!-- Plot 1: Input u(t) and s(t) -->
+  <text x="22" y="135" font-size="8.5" font-weight="700" fill="#1d4ed8">1. Вход u(t) и эталон s(t)</text>
+  <line x1="22" y1="180" x2="210" y2="180" stroke="#475569" stroke-width="1" marker-end="url(#q55-arr)"/>
+  <line x1="34" y1="194" x2="34" y2="140" stroke="#475569" stroke-width="1"/>
+  <!-- Reference pulse s(t) -->
+  <path d="M34,180 L48,180 L48,154 L182,154 L182,180" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <!-- Noisy input u(t) -->
+  <polyline points="34,182 42,175 48,158 58,148 68,162 78,144 90,159 102,147 114,160 126,143 138,158 150,146 162,163 172,149 182,160 190,184 198,176" fill="none" stroke="#475569" stroke-width="1.1"/>
+  <text x="182" y="193" font-size="8" fill="#475569" text-anchor="middle">T</text>
+  <text x="206" y="191" font-size="8" fill="#475569">t</text>
+
+  <!-- Plot 2: Product u(t)*s(t) -->
+  <text x="242" y="135" font-size="8.5" font-weight="700" fill="#6d28d9">2. Произведение u(t)·s(t)</text>
+  <line x1="242" y1="180" x2="430" y2="180" stroke="#475569" stroke-width="1" marker-end="url(#q55-arr)"/>
+  <line x1="254" y1="194" x2="254" y2="140" stroke="#475569" stroke-width="1"/>
+  <!-- Mean level s^2(t) -->
+  <line x1="268" y1="154" x2="402" y2="154" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <polyline points="254,180 268,180 274,158 284,146 294,164 306,144 318,160 330,146 342,161 354,143 366,159 378,147 390,162 402,152 402,180 420,180" fill="none" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="402" y="193" font-size="8" fill="#475569" text-anchor="middle">T</text>
+  <text x="426" y="191" font-size="8" fill="#475569">t</text>
+
+  <!-- Plot 3: Integrator output q(t) -->
+  <text x="462" y="135" font-size="8.5" font-weight="700" fill="#047857">3. Накопление в интеграторе q(t)</text>
+  <line x1="462" y1="184" x2="674" y2="184" stroke="#475569" stroke-width="1" marker-end="url(#q55-arr)"/>
+  <line x1="474" y1="195" x2="474" y2="140" stroke="#475569" stroke-width="1"/>
+  <!-- Threshold z0 -->
+  <line x1="474" y1="162" x2="656" y2="162" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <text x="660" y="165" font-size="8" font-weight="700" fill="#dc2626">z₀</text>
+  <!-- H1 ramp + noise -->
+  <polyline points="474,184 494,181 514,175 534,171 554,164 574,158 594,152 614,147 634,143" fill="none" stroke="#059669" stroke-width="1.8"/>
+  <circle cx="634" cy="143" r="3" fill="#059669"/>
+  <text x="582" y="148" font-size="8" font-weight="700" fill="#047857">H₁ (сигнал)</text>
+  <!-- H0 noise around 0 -->
+  <polyline points="474,184 494,186 514,182 534,187 554,183 574,180 594,185 614,181 634,179" fill="none" stroke="#64748b" stroke-width="1.3"/>
+  <circle cx="634" cy="179" r="2.5" fill="#64748b"/>
+  <text x="582" y="177" font-size="8" fill="#64748b">H₀ (шум)</text>
+  <!-- Sampling moment T -->
+  <line x1="634" y1="143" x2="634" y2="186" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="634" y="196" font-size="8.2" font-weight="700" fill="#0f172a" text-anchor="middle">t = T</text>
+</svg>

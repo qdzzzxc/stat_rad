@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 205" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q53-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="q53-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5 Z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: Densities under H0 and H1 -->
+  <rect x="6" y="6" width="374" height="193" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="24" font-size="10" font-weight="700" fill="#0f172a">Плотности нормированной статистики z = q / √(2E/N₀)</text>
+
+  <!-- Shaded regions (threshold h at x=182, z0_norm=1.6; H0 mean x=118, H1 mean x=222, sigma=40px) -->
+  <!-- D region under H1 for x >= 182 -->
+  <path d="M182,162 L182,107 C194,89 208,68 222,68 C236,68 248,89 262,115 C276,141 294,158 326,161 L350,162 Z" fill="#059669" fill-opacity="0.18"/>
+  <!-- beta region under H1 for x <= 182 -->
+  <path d="M110,162 C136,158 156,144 170,124 C175,117 179,112 182,107 L182,162 Z" fill="#d97706" fill-opacity="0.22"/>
+  <!-- alpha (F) region under H0 for x >= 182 -->
+  <path d="M182,162 L182,135 C194,148 210,157 232,161 L252,162 Z" fill="#dc2626" fill-opacity="0.32"/>
+
+  <!-- Axes -->
+  <line x1="24" y1="162" x2="366" y2="162" stroke="#475569" stroke-width="1.2" marker-end="url(#q53-arr)"/>
+  <line x1="118" y1="170" x2="118" y2="38" stroke="#475569" stroke-width="1.1" marker-end="url(#q53-arr)"/>
+  <text x="358" y="176" font-size="9.5" fill="#0f172a">z</text>
+  <text x="124" y="46" font-size="9.5" fill="#0f172a">W(z)</text>
+
+  <!-- H0 curve: N(0,1) centered at x=118 -->
+  <path d="M30,161 C54,159 70,148 84,122 C96,97 107,68 118,68 C129,68 140,97 152,122 C166,148 184,159 224,161" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <!-- H1 curve: N(d,1) centered at x=222 -->
+  <path d="M116,161 C150,158 168,140 182,107 C194,89 208,68 222,68 C236,68 250,89 262,115 C276,142 296,158 344,161" fill="none" stroke="#059669" stroke-width="2"/>
+
+  <!-- Mean vertical dashed line for H1 -->
+  <line x1="222" y1="68" x2="222" y2="162" stroke="#059669" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Threshold line h -->
+  <line x1="182" y1="54" x2="182" y2="166" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="182" y="179" font-size="9.5" font-weight="700" fill="#dc2626" text-anchor="middle">h</text>
+  <text x="118" y="179" font-size="9" fill="#475569" text-anchor="middle">0</text>
+  <text x="222" y="179" font-size="9" font-weight="700" fill="#047857" text-anchor="middle">d = √(2E/N₀)</text>
+
+  <!-- Distance arrow between means -->
+  <line x1="122" y1="52" x2="218" y2="52" stroke="#1d4ed8" stroke-width="1.3" marker-start="url(#q53-arr-b)" marker-end="url(#q53-arr-b)"/>
+  <text x="170" y="46" font-size="9" font-weight="700" fill="#1d4ed8" text-anchor="middle">d = √ρ</text>
+
+  <!-- Curve & region labels -->
+  <text x="64" y="84" font-size="9.5" font-weight="700" fill="#2563eb">W(z|H₀)</text>
+  <text x="264" y="84" font-size="9.5" font-weight="700" fill="#059669">W(z|H₁)</text>
+  <text x="234" y="128" font-size="10.5" font-weight="700" fill="#047857">D</text>
+  <text x="164" y="151" font-size="9.5" font-weight="700" fill="#b45309">β</text>
+  <text x="197" y="156" font-size="9" font-weight="700" fill="#b91c1c">α (F)</text>
+
+  <!-- Decision regions indicator -->
+  <text x="62" y="191" font-size="8.5" fill="#475569" text-anchor="middle">← решение H₀</text>
+  <text x="288" y="191" font-size="8.5" fill="#047857" text-anchor="middle">решение H₁ →</text>
+
+  <!-- Right panel: Step-by-step calculation -->
+  <rect x="390" y="6" width="304" height="193" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="402" y="24" font-size="10" font-weight="700" fill="#0f172a">Методика расчёта α (F) и D через Φ(x)</text>
+
+  <!-- Step 1 -->
+  <rect x="402" y="34" width="280" height="31" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="410" y="47" font-size="8.8" font-weight="700" fill="#1d4ed8">1. Законы статистики q (ρ = 2E/N₀)</text>
+  <text x="410" y="59" font-size="8.3" fill="#0f172a">H₀: N(0, ρ)   |   H₁: N(ρ, ρ)  — гауссовские</text>
+
+  <line x1="542" y1="65" x2="542" y2="75" stroke="#475569" stroke-width="1.2" marker-end="url(#q53-arr)"/>
+
+  <!-- Step 2 -->
+  <rect x="402" y="77" width="280" height="31" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="410" y="90" font-size="8.8" font-weight="700" fill="#6d28d9">2. Нормировка к СКО шума: z = q / √ρ</text>
+  <text x="410" y="102" font-size="8.3" fill="#0f172a">H₀: N(0, 1)   |   H₁: N(d, 1),   d = √(2E/N₀)</text>
+
+  <line x1="542" y1="108" x2="542" y2="118" stroke="#475569" stroke-width="1.2" marker-end="url(#q53-arr)"/>
+
+  <!-- Step 3 -->
+  <rect x="402" y="120" width="280" height="31" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="410" y="133" font-size="8.8" font-weight="700" fill="#b91c1c">3. Выбор порога h по заданной α (F)</text>
+  <text x="410" y="145" font-size="8.3" fill="#0f172a">α = 1 − Φ(h)   ⇒   h = Φ⁻¹(1 − α) = z₀ / √ρ</text>
+
+  <line x1="542" y1="151" x2="542" y2="161" stroke="#475569" stroke-width="1.2" marker-end="url(#q53-arr)"/>
+
+  <!-- Step 4 -->
+  <rect x="402" y="163" width="280" height="30" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="410" y="176" font-size="8.8" font-weight="700" fill="#047857">4. Вероятность правильного обнаружения</text>
+  <text x="410" y="188" font-size="8.3" font-weight="700" fill="#0f172a">D = 1 − Φ(h − √(2E/N₀)),   β = 1 − D</text>
+</svg>

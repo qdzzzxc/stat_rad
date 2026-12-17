@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 195" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="q15-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,2 L9,5 L1,8 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Left panel: 1D Gaussian density W1 -->
+  <rect x="8" y="8" width="336" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="25" font-size="10" font-weight="700" fill="#0f172a">Одномерная плотность W₁(x; t)</text>
+
+  <!-- Axes -->
+  <line x1="32" y1="154" x2="328" y2="154" stroke="#475569" stroke-width="1.2" marker-end="url(#q15-arr)"/>
+  <line x1="56" y1="158" x2="56" y2="40" stroke="#475569" stroke-width="1.2" marker-end="url(#q15-arr)"/>
+  <text x="321" y="167" font-size="9" fill="#475569">x</text>
+  <text x="22" y="47" font-size="9" fill="#475569">W₁(x)</text>
+
+  <!-- Mean line -->
+  <line x1="184" y1="46" x2="184" y2="154" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="184" y="167" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">m</text>
+
+  <!-- Narrow Gaussian (sigma1) -->
+  <path d="M98,154 C128,154 146,136 160,92 C170,60 176,50 184,50 C192,50 198,60 208,92 C222,136 240,154 270,154" fill="#eff6ff" fill-opacity="0.7" stroke="#2563eb" stroke-width="2"/>
+  <text x="218" y="62" font-size="8.5" font-weight="700" fill="#1d4ed8">σ₁ (меньше)</text>
+
+  <!-- Wide Gaussian (sigma2 > sigma1) -->
+  <path d="M62,154 C96,153 118,140 144,118 C160,104 172,98 184,98 C196,98 208,104 224,118 C250,140 272,153 306,154" fill="#ecfdf5" fill-opacity="0.55" stroke="#059669" stroke-width="1.8"/>
+  <text x="242" y="114" font-size="8.5" font-weight="700" fill="#047857">σ₂ &gt; σ₁</text>
+
+  <!-- Sigma ticks -->
+  <line x1="158" y1="150" x2="158" y2="158" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="210" y1="150" x2="210" y2="158" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="150" y="167" font-size="8" fill="#1d4ed8" text-anchor="middle">m−σ₁</text>
+  <text x="218" y="167" font-size="8" fill="#1d4ed8" text-anchor="middle">m+σ₁</text>
+
+  <!-- Right panel: 2D contours + correlation matrix -->
+  <rect x="356" y="8" width="336" height="179" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="368" y="25" font-size="10" font-weight="700" fill="#0f172a">Двумерная W₂(x₁, x₂): контуры равной вероятности</text>
+
+  <!-- Axes for 2D -->
+  <line x1="376" y1="154" x2="548" y2="154" stroke="#475569" stroke-width="1.2" marker-end="url(#q15-arr)"/>
+  <line x1="392" y1="164" x2="392" y2="42" stroke="#475569" stroke-width="1.2" marker-end="url(#q15-arr)"/>
+  <text x="542" y="167" font-size="9" fill="#475569">x₁</text>
+  <text x="372" y="48" font-size="9" fill="#475569">x₂</text>
+
+  <!-- Center (m1, m2) -->
+  <line x1="468" y1="154" x2="468" y2="100" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <line x1="392" y1="100" x2="468" y2="100" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <text x="468" y="167" font-size="8.5" fill="#475569" text-anchor="middle">m₁</text>
+  <text x="380" y="103" font-size="8.5" fill="#475569" text-anchor="middle">m₂</text>
+
+  <!-- Uncorrelated circle (dashed) -->
+  <circle cx="468" cy="100" r="36" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="422" y="54" font-size="8" fill="#64748b">r₁₂ = 0 (круг)</text>
+
+  <!-- Correlated ellipses (r12 > 0) -->
+  <ellipse cx="468" cy="100" rx="54" ry="26" transform="rotate(-34 468 100)" fill="#f5f3ff" fill-opacity="0.5" stroke="#7c3aed" stroke-width="1.5"/>
+  <ellipse cx="468" cy="100" rx="34" ry="16" transform="rotate(-34 468 100)" fill="#ede9fe" fill-opacity="0.6" stroke="#7c3aed" stroke-width="1.5"/>
+  <ellipse cx="468" cy="100" rx="16" ry="7.5" transform="rotate(-34 468 100)" fill="#ddd6fe" fill-opacity="0.7" stroke="#6d28d9" stroke-width="1.5"/>
+  <circle cx="468" cy="100" r="2.5" fill="#6d28d9"/>
+  <text x="504" y="64" font-size="8.5" font-weight="700" fill="#6d28d9">r₁₂ &gt; 0</text>
+
+  <!-- Matrix card on the right -->
+  <rect x="558" y="44" width="124" height="124" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+  <text x="620" y="60" font-size="8.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">Параметры W_n</text>
+  <text x="620" y="76" font-size="8" fill="#1e3a8a" text-anchor="middle">m_i = M{x(t_i)}</text>
+  <text x="620" y="90" font-size="8" fill="#1e3a8a" text-anchor="middle">σ_i² = D_x(t_i)</text>
+  <text x="620" y="106" font-size="8" font-weight="700" fill="#1d4ed8" text-anchor="middle">Матрица ||r_ij||:</text>
+  <text x="620" y="122" font-size="8.5" fill="#0f172a" text-anchor="middle">| 1    r₁₂ … r₁n |</text>
+  <text x="620" y="135" font-size="8.5" fill="#0f172a" text-anchor="middle">| r₂₁  1   … r₂n |</text>
+  <text x="620" y="148" font-size="8.5" fill="#0f172a" text-anchor="middle">| …    …   ⋱  1  |</text>
+  <text x="620" y="162" font-size="8" font-weight="700" fill="#047857" text-anchor="middle">D = det||r_ij||</text>
+</svg>
